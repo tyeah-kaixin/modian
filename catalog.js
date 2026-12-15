@@ -9,7 +9,12 @@ const courses=[
   {folder:'probability', title:'概率论与数理统计', count:6, aliases:'概率 概统 概率统计 数理统计 概率论', color:'#ffdf9a', topics:'事件与分布、数字特征、抽样、参数估计与假设检验'},
   {folder:'circuits', title:'电路分析基础', count:7, aliases:'电路 电路原理 电路分析 电路基础', color:'#aedfcf', topics:'直流、交流、三相、暂态、复频域与传输线'},
   {folder:'c-language', title:'C 语言程序设计', count:6, aliases:'C C语言 C程序设计 编程 程序设计', color:'#cfcafa', topics:'输入输出、分支循环、递归、指针、数组和字符串'},
-  {folder:'control', title:'自动控制原理', count:7, aliases:'自控 自动控制 控制原理 自动化', color:'#ffccbd', topics:'数学模型、时域、根轨迹、频率响应、校正与离散系统'}
+  {folder:'control', title:'自动控制原理', count:7, aliases:'自控 自动控制 控制原理 自动化', color:'#ffccbd', topics:'数学模型、时域、根轨迹、频率响应、校正与离散系统'},
+  {folder:'structures', title:'数据结构', count:6, aliases:'数据结构与算法 算法 DS 链表 排序', color:'#bbebe1', topics:'线性表、栈与队列、二叉树、图、查找和排序'},
+  {folder:'discrete', title:'离散数学', count:6, aliases:'离散 数理逻辑 集合论 图论', color:'#ffdf9a', topics:'命题与谓词逻辑、集合、关系、图论和代数系统'},
+  {folder:'complex', title:'复变函数与积分变换', count:6, aliases:'复变 复变函数 复分析 积分变换', color:'#c2e2ff', topics:'复数、解析函数、洛朗级数、复积分、留数与积分变换'},
+  {folder:'mechanics', title:'理论力学', count:7, aliases:'理力 理论力学 工程力学 静力学', color:'#f9ccbe', topics:'受力图、平衡、桁架、摩擦、运动学与动力学'},
+  {folder:'dsp', title:'数字信号处理', count:7, aliases:'DSP 数字信号 数字滤波器 FFT DFT', color:'#d7d3ff', topics:'离散序列、Z 变换、DFT、FFT、IIR 与 FIR 滤波器'}
 ];
 const icons={cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17',book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21'};
 const icon=key=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[key]+'"/></svg>';

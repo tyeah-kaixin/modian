@@ -51,9 +51,13 @@ function reveal(){
  resume.onclick=()=>go(read.length)
 }
 if(typeof chapterGuides!=='undefined')applyGuides();
+function lessonLink(t){
+ if(!t.p)return '<span class="video">补充讲义</span>';
+ return '<a class="video" href="https://www.bilibili.com/video/'+document.body.dataset.video+'/?p='+t.p+'" target="_blank" rel="noopener">速成课 P'+t.p+' ↗</a>'
+}
 function study(i){
  const t=topics[i];
- return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small"><a class="video" href="https://www.bilibili.com/video/${document.body.dataset.video}/?p=${t.p}" target="_blank" rel="noopener">速成课 P${t.p} ↗</a></span></div>
+ return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">${lessonLink(t)}</span></div>
  <h1>${t.title}</h1><p class="lead">${t.intro}</p>
  ${studyFigure(i)}
  ${t.key?'<p class="lead">'+t.key+'</p>':''}
@@ -78,9 +82,9 @@ function refreshRead(){
  })
 }
 function outline(){
- show(chapterLabel+' · 题型速查','<p class="small">按速成课主题整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
+ show(chapterLabel+' · 题型速查','<p class="small">点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
 }
-function note(i){let t=topics[i];return '<div class="note"><p>'+(t.key||t.intro)+'</p><p style="margin:12px 0"><b>检查思路　</b>'+t.clue+'</p><p>'+t.trap+'</p><a href="https://www.bilibili.com/video/'+document.body.dataset.video+'/?p='+t.p+'" target="_blank" rel="noopener">回看速成课 P'+t.p+' ↗</a></div>'}
+function note(i){let t=topics[i];return '<div class="note"><p>'+(t.key||t.intro)+'</p><p style="margin:12px 0"><b>检查思路　</b>'+t.clue+'</p><p>'+t.trap+'</p>'+lessonLink(t)+'</div>'}
 el('book').onclick=()=>show(chapterLabel+' · 复习手册','<p class="small">按知识点展开，查看解题要点与速成课分集。</p>'+topics.slice(0,challenge?read.length+1:6).map((t,i)=>'<details class="review" '+(step===i?'open':'')+'><summary>0'+(i+1)+'　'+t.name+'</summary>'+note(i)+'</details>').join(''));
 function nav(){
 const n=read.length;

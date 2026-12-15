@@ -15,6 +15,11 @@
 | [电路分析基础](https://www.bilibili.com/video/BV1xDCPYqEeA/) | [逐节练习](circuits/index.html?mode=challenge) | [7 章讲义](circuits/index.html?mode=all) | [考前复习](circuits/review.html) |
 | [C 语言程序设计](https://www.bilibili.com/video/BV1e44y1z7RG/) | [逐节练习](c-language/index.html?mode=challenge) | [6 章讲义](c-language/index.html?mode=all) | [考前复习](c-language/review.html) |
 | [自动控制原理](https://www.bilibili.com/video/BV1da4y1C7fJ/) | [逐节练习](control/index.html?mode=challenge) | [7 章讲义](control/index.html?mode=all) | [考前复习](control/review.html) |
+| [数据结构](https://www.bilibili.com/video/BV1wQ4y1v7SF/) | [逐节练习](structures/index.html?mode=challenge) | [6 章讲义](structures/index.html?mode=all) | [考前复习](structures/review.html) |
+| [离散数学](https://www.bilibili.com/video/BV18R2uB8EUy/) | [逐节练习](discrete/index.html?mode=challenge) | [6 章讲义](discrete/index.html?mode=all) | [考前复习](discrete/review.html) |
+| [复变函数与积分变换](https://www.bilibili.com/video/BV13b4y1q7yg/) | [逐节练习](complex/index.html?mode=challenge) | [6 章讲义](complex/index.html?mode=all) | [考前复习](complex/review.html) |
+| [理论力学](https://www.bilibili.com/video/BV1U6T7zeEAA/) | [逐节练习](mechanics/index.html?mode=challenge) | [7 章讲义](mechanics/index.html?mode=all) | [考前复习](mechanics/review.html) |
+| [数字信号处理](https://www.bilibili.com/video/BV1T7VB6pEgU/) | [逐节练习](dsp/index.html?mode=challenge) | [7 章讲义](dsp/index.html?mode=all) | [考前复习](dsp/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -23,6 +28,8 @@
 新课程依据分集目录和抽样画面编写，例题、自测均为模拟题。大学物理按主题合并重复分集，高数的微分方程可按考试范围选学。
 
 闯关模式下，小题答对解锁，大题看完步骤点「我看懂了」直接继续。章末大题和总复习综合题均选做。大题按常见题型编写，未按特定学校试卷校准。新课程在 topics 中设置 guide，原六门通过各自 guides.js 补充带练。
+
+数据结构第 4–6 章、复变函数与积分变换第 4–6 章为补充讲义。五门新课按公开分集与抽样画面整理，模拟题为自主编写。每章含互动演示、六题自测及选做大题。
 
 ## 增加课程
 
