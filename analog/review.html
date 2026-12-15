@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模电期末速成 · 考前总复习</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#192f37;--sun:#ffda55;--green:#087964;--line:#dfe4dd;--cream:#f8f7ee;--teal:#c4efe1} body{margin:0;background:#f7f6ed;color:var(--ink);font:16px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;background-image:radial-gradient(#263b4314 .9px,transparent .9px);background-size:16px 16px}button,input{font:inherit;color:inherit}button,a{touch-action:manipulation;cursor:pointer}button{border:0;background:none;padding:0;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .14s,box-shadow .14s,background .14s}button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #276ae9;outline-offset:3px}button:disabled{cursor:default}button:not(:disabled):active{transform:translate(1px,2px);box-shadow:none}svg{display:block;overflow:visible}h1,h2,h3,p{margin:0}header{background:#fffef7;border-bottom:2px solid var(--ink)}.bar,main{width:min(1180px,94%);margin:auto}.bar,.row,.foot,.brand,.top,.tools,.stages{display:flex;align-items:center}.bar,.row,.foot,.top{justify-content:space-between;gap:14px}.bar{min-height:76px}.brand{gap:10px;font-weight:1000;font-size:23px;letter-spacing:-1px}.brand small{margin-left:10px;border-left:1px solid #c0c7bd;padding-left:20px;letter-spacing:1px;font-size:14px;color:#57706f}.tools{gap:15px}.icon{height:21px;width:21px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.btn,.opt,.circle{border:2px solid var(--ink);background:#fffef7;border-radius:12px;padding:9px 18px;box-shadow:0 3px var(--ink);font-size:15px;min-height:44px}.circle{border-radius:50%;padding:9px;min-height:42px}.btn:hover:not(:disabled),.opt:hover:not(:disabled),.circle:hover{transform:translateY(-2px);box-shadow:0 5px var(--ink)}.primary,.opt.sel{background:var(--sun)}.btn:disabled{border-color:#cfd6d2;background:#eef0ed;box-shadow:none;color:#7d898a}.bar .btn{padding:6px 15px;min-height:40px;font-size:14px}
+main{display:grid;grid-template-columns:285px minmax(0,1fr);gap:26px;align-items:start;padding:32px 0}.card,dialog{border:2px solid var(--ink);background:#fffef9;border-radius:23px;box-shadow:4px 5px 0 var(--ink)}aside{overflow:hidden}.cover{background:#afe5d9;position:relative;border-bottom:2px solid var(--ink);overflow:hidden}.cover svg{width:100%}.ch{position:absolute;top:18px;left:19px;background:#fffdf0;border:2px solid;border-radius:8px;padding:2px 9px;font-weight:900;font-size:13px;transform:rotate(-5deg)}.sidebody{padding:18px 16px 17px}.sidebody h2{font-size:19px;letter-spacing:-.4px;line-height:1.5;margin:0 4px 12px}.small{font-size:13px;color:#526568;font-weight:600}.mono{font-family:Consolas,"Cascadia Mono",monospace;font-weight:bold}.progress{height:9px;border-radius:10px;background:#e2e8e2;overflow:hidden;margin:7px 3px 17px}.progress div{height:100%;background:#23b692;border-radius:8px;transition:width .4s}nav{display:grid;gap:4px}nav button{border:2px solid transparent;font-size:15px;padding:8px;gap:11px;justify-content:flex-start;border-radius:12px;position:relative}nav button:hover{background:#edf3ea}nav button.on{background:#ffdf67;border-color:var(--ink);box-shadow:0 2px var(--ink)}nav .num{display:grid;place-items:center;border:1.6px solid #b8c3bd;background:white;border-radius:50%;width:29px;height:29px;font-size:14px;color:#5f7274}.on .num{color:var(--ink);border-color:var(--ink)}.num.won{background:#12866d;border-color:var(--ink);color:#fff}nav .icon:last-child{margin-left:auto;width:17px}nav button:last-child{margin-top:9px;background:#e8f2ed;border-color:#bfcdc7}nav button.on:last-child{background:var(--sun);border-color:var(--ink)}.divide{height:1px;background:var(--line);margin:8px 0 0}
+article{padding:26px 30px 23px;position:relative;min-width:0}.kicker{display:flex;gap:9px;align-items:center;font-size:13px;letter-spacing:1px;font-weight:800;color:#087964}.pill{background:#d6f3e8;padding:4px 12px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-weight:bold;font-size:14px;color:#086854}.energy{font:bold 15px Consolas,monospace;display:flex;align-items:center;gap:6px;white-space:nowrap}.energy svg{width:23px}h1{font-size:clamp(25px,2.6vw,34px);line-height:1.3;margin:10px 0 9px;font-weight:950;letter-spacing:-.8px}.lead{font-size:16px;color:#374f53;line-height:1.8}.lead b,.note b{color:var(--green)}.lead strong{background:linear-gradient(transparent 60%,#ffe27a 60%)}.how{display:flex;align-items:flex-start;gap:9px;margin:17px 0 14px;font-size:15px;font-weight:600}.how .icon{margin-top:2px}.how b{white-space:nowrap}.play{border:2px solid var(--ink);background:#dcf5ee;border-radius:17px;position:relative;overflow:hidden;isolation:isolate;background-image:radial-gradient(#1f76652b 1.2px,transparent 1.2px);background-size:18px 18px}.playtop{padding:14px 17px 0;position:relative;z-index:2}.counter,.plain{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:800}.counter{border:1.6px solid var(--ink);padding:4px 12px;background:#fffef8;border-radius:22px}.counter em{font:900 17px Consolas;color:#007862;font-style:normal}.plain{padding:5px}.plain:hover{color:#047764}.plain .icon{height:18px;width:18px}.board{width:100%;margin:auto;display:block}.legend{display:flex;justify-content:center;gap:26px;align-items:center;background:#ffffff8c;border-top:1px solid #96c4b8;padding:10px 5px;font-size:14px;font-weight:700}.legend span{display:inline-flex;align-items:center;gap:6px}.dot{border:1.6px solid var(--ink);border-radius:50%;width:19px;height:19px;display:inline-grid;place-items:center;font:bold 16px/1 Arial}.e{background:#62bafa}.h{background:#ff9983}.s{background:#fffef5;border-radius:5px;transform:rotate(45deg);width:15px;height:15px;margin-right:3px}.foot{margin-top:21px;flex-wrap:wrap}.foot .btn{min-width:134px}.foot .plain{gap:6px}.foot .tools{gap:17px}.foot .tools button:first-child{color:#986204}.tip,.feedback{padding:12px 16px;margin:14px 0 0;background:#fff3ce;border-radius:12px;line-height:1.65;font-size:15px}.feedback.ok{background:#d6f5e7;color:#075a49}.feedback.err{background:#ffe5dd;color:#923f28}.feedback:empty,.tip:empty{display:none}.under{text-align:center;color:#637575;font-size:12px;margin:18px 0 0}.under a{color:inherit}.hide{display:none!important}
+ .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;padding:13px 14px 17px;background:#ffffff99;border-top:1px solid #9bcfbf}.opt{padding:8px 15px;font-size:15px}.ask{text-align:center;font-weight:800;padding:12px 10px 10px}.range{width:min(380px,68%);accent-color:var(--green);cursor:pointer;min-height:32px}.chip{cursor:pointer;outline:none}.chip:hover .halo,.chip:focus-visible .halo{opacity:1}.halo{opacity:0;transition:opacity .15s}.float{animation:float 3s ease-in-out infinite}.flow{stroke-dasharray:6 14;animation:flow 1s linear infinite}.pop{animation:pop .28s ease}.spark{position:fixed;z-index:10;pointer-events:none;top:30%;animation:rain 1.3s forwards;width:9px;height:15px;background:#ffd344}.bands{display:flex;gap:7px;margin:19px 0}.bands i{background:#e2e9e3;height:7px;border-radius:8px;flex:1}.bands .active{background:#ffca34}.bands .good{background:#18ad88}.bands .bad{background:#ee8367}.ans{display:grid;gap:12px;margin:16px 0}.ans button{justify-content:flex-start;text-align:left;padding:13px 17px;box-shadow:0 2px var(--ink)}.ans .correct{background:#b9f3d9}.ans .wrong{background:#ffd8cc}.score{font:bold 58px/1.2 Consolas;margin:24px 0 9px}.review{padding:15px 0;border-bottom:1px dashed #bcc8c8;line-height:1.8}.review button{color:var(--green);font-size:14px}.note{margin:12px 0;font-size:16px;line-height:1.9}.note h3{font-size:17px;margin:16px 0 3px}dialog{color:var(--ink);width:min(560px,93%);max-height:85dvh;padding:23px}dialog::backdrop{background:#122e3a66;backdrop-filter:blur(3px)}dialog .row{margin-bottom:16px}dialog a{color:var(--green)}.mobile{display:none}.graph{background:#fffef7;border:1.5px solid;border-radius:12px;overflow:hidden;width:100%}.graph svg{width:100%;max-height:205px}.mute{color:#536b6b}
+@keyframes float{50%{transform:translateY(-5px)}}@keyframes flow{to{stroke-dashoffset:-40}}@keyframes pop{0%{transform:scale(.98);opacity:.6}}@keyframes rain{to{top:96%;transform:rotate(360deg);opacity:0}}
+@media(max-width:960px){main{grid-template-columns:227px minmax(0,1fr);gap:18px}.sidebody{padding:14px 10px}.sidebody h2{font-size:16px}article{padding:22px}.foot .tools{gap:6px}.legend{gap:15px}.foot .btn{min-width:110px}}@media(max-width:780px){.mobile{display:flex}main{display:block;padding:14px 0;width:94%}.bar{min-height:60px}.brand{font-size:19px;gap:6px}.bar .brand svg{width:32px}.bar .btn{font-size:13px;padding:5px 9px;min-height:34px}.bar .tools{gap:8px}.bar .circle{min-height:36px;padding:6px}.brand small,aside,.bar .icon.book{display:none}article{padding:17px 15px;border-radius:17px;box-shadow:3px 4px var(--ink)}.row.mobile{margin:0 2px 11px;font-size:14px}.lead,.how{font-size:14px}.how{margin:10px 0;gap:6px;line-height:1.6}.how b{display:none}.legend{font-size:12px;gap:13px;padding:8px 3px}.playtop{padding:9px 9px 0}.counter,.plain{font-size:13px}.counter{padding:2px 9px}.foot{gap:6px;margin-top:15px}.foot .btn{font-size:14px;padding:8px 10px;min-width:94px}.foot .tools{gap:2px}.foot .plain{padding:4px;gap:3px}.opt{padding:7px 11px;font-size:14px}.controls{padding:11px 6px 14px;gap:9px}.kicker{font-size:12px}.pill{padding:3px 8px;font-size:12px}.how .icon{width:18px}.chip .halo{opacity:.28}.play .ask{font-size:14px}.energy{font-size:14px}h1{font-size:24px}.under{font-size:11px}.small{font-size:12px}}@media(max-width:420px){.foot .plain .icon{display:none}.foot .tools{gap:5px}.legend{gap:10px}.bar .btn{gap:4px}.brand{font-size:17px}.legend span{gap:4px}.lead{line-height:1.65}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.spark{display:none}}
+/* 目录跟随阅读，窄屏保留顶部的章节入口 */
+aside.card{position:sticky;top:16px;max-height:calc(100dvh - 32px);overflow-y:auto;scrollbar-width:thin}
+#stage{min-width:0}
+article{scroll-margin-top:22px}
+article:focus{outline:none}
+.connector{display:flex;align-items:center;justify-content:center;gap:9px;color:var(--green);font-size:14px;height:68px;margin:auto}
+.connector .icon,.continue .icon{transform:rotate(90deg)}
+.connector:hover{color:var(--ink)}
+.connector::before,.connector::after{content:'';width:38px;border-top:2px dotted #8fa7a3}
+#nav nav button .num .icon,dialog nav button .num .icon{margin:auto}
+#reading{font-size:13px;font-weight:600;color:var(--green);gap:5px}
+#reading svg{transform:rotate(90deg);width:16px}
+.chapter-top{margin:0 3px 13px;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#50656a}
+.chapter-top strong{color:var(--ink)}
+.question{padding:23px 0 18px;border-top:1px dashed #b7c6c0;scroll-margin-top:68px}
+.question h3{font-size:18px;line-height:1.7;margin:8px 0}
+.question .ans{margin-bottom:0}
+.question .foot{margin:16px 0 4px}
+#report{scroll-margin-top:70px}
+#report:empty{display:none}
+#report .score{margin:8px 0}
+#report .review{padding:10px 0}
+
+@media(min-width:781px) and (max-height:805px){aside .cover{height:107px}aside .cover svg{height:100%}.sidebody{padding-top:12px;padding-bottom:12px}nav button{padding:6px 8px}.progress{margin-bottom:10px}}
+@media(min-width:781px) and (max-height:675px){aside .cover{display:none}nav button{padding:4px 7px}.sidebody h2{margin-bottom:5px}}
+@media(max-width:780px){.mobile.row{position:sticky;top:0;z-index:4;background:#f7f6ed;margin:0 -2px 10px;padding:10px 5px;border-bottom:1px solid #d5dfd6}main{padding-top:2px}.chapter-top{font-size:12px}.connector{height:54px;font-size:13px}article{scroll-margin-top:59px}.question h3{font-size:16px}#reading{font-size:12px}.question .ans button{font-size:14px}.question{padding:17px 0}}
+/* 期末讲义 */
+.chapter-top{flex-wrap:wrap;gap:5px}
+.chapter-top small{display:block;font-size:13px}
+.chapter-top button{color:var(--green)}
+#stage article{line-height:1.8}
+#stage h1{font-size:clamp(23px,2vw,30px);margin:14px 0 12px}
+.pair,.chain,figure,.modelgrid{margin:16px 0;background:#e5f6ef;border-radius:14px;border:1px solid #aed6c8}
+.pair{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding:14px 0;line-height:1.45;font-size:15px}
+.pair>div+div{border-left:1px dashed #84bba8}
+.pair svg{max-width:275px;margin:4px auto}
+.pair span{font-size:14px;color:#355652}
+.pair>div{padding:0 8px}
+.modelgrid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;overflow:hidden}
+.modelgrid>*{padding:8px 3px}
+.modelgrid b{background:#c5ecdd}
+.modelgrid span{border-top:1px solid #bedbce}
+.chain{display:flex;justify-content:space-evenly;text-align:center;align-items:center;padding:14px 5px;gap:4px}
+.chain b,.focus b,.result b,.tryit summary{color:#006552}
+figure{padding:10px 12px;text-align:center}
+figure svg{max-width:545px;margin:auto}
+figcaption{font-size:13px;color:#425c5b}
+.focus,.worked,.tryit{font-size:16px;line-height:1.8}
+.focus{padding:15px 19px;background:#fff5cd;border-radius:13px;margin:20px 0 22px}
+.tagrow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0 0 7px}
+.tagrow span{font-size:13px;background:#ffde69;border-radius:6px;padding:1px 9px;font-weight:bold}
+.tagrow small{color:#536765;margin-left:auto}
+.focus p+p{margin-top:6px}
+.problem{font-weight:600}
+.worked h4{margin:14px 0 5px;font-size:16px;color:#056851}
+.worked ol{margin:0;padding:0;list-style:none;counter-reset:lines}
+.worked li{counter-increment:lines;margin:7px 0;padding-left:34px;position:relative}
+.worked li::before{content:counter(lines);position:absolute;left:0;top:3px;text-align:center;background:#dcf2e9;color:var(--green);font:bold 15px/23px Consolas;width:23px;border-radius:50%}
+.result{margin-top:14px;background:#e5f6ee;padding:10px 15px;border-radius:9px}
+.trap{font-size:15px;margin-top:9px}
+.trap b{color:#a34216}
+.tryit{border-top:1px dashed #b3c9c1;margin-top:20px;padding:16px 0}
+.tryit h3{font-size:17px;margin-bottom:4px}
+summary{cursor:pointer;font-weight:700}
+.tryit summary{font-size:15px;margin:7px 0 0}
+.optional{background:#eff4f0;border-radius:13px;padding:11px 16px}
+.optional summary{display:flex;align-items:center;gap:8px;font-size:15px}
+.optional summary:after{margin-left:auto;content:'＋'}
+.optional[open] summary:after{content:'−'}
+.optional .game{margin:12px 0}
+.read svg{transform:rotate(90deg)}
+.game .top{margin-top:14px}
+.game .lead{font-size:15px;margin-top:6px}
+@media(max-width:780px){.focus,.worked,.tryit,.trap{font-size:14px}.pair,.pair span,.modelgrid,.chain{font-size:13px}.pair{padding:10px 0}.pair>div{padding:0 4px}.chapter-top small{font-size:12px}.chapter-top{margin-bottom:12px}#stage h1{font-size:22px}.focus{padding:12px}.tagrow{gap:5px}.tagrow span{font-size:12px;padding:1px 6px}.optional{padding:9px 8px}.optional summary{font-size:13px;gap:4px}.chain b{display:block}.chain br{display:none}.studyfoot .plain .icon{display:block}.worked li{padding-left:28px}.worked li:before{top:1px}.pair svg{margin:6px auto}.chain span{flex:1}figcaption{font-size:12px}.modelgrid>*{font-size:12px}.chapter-top strong{font-size:14px}}
+.course,.pager{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.course{margin:17px auto 0;width:min(1180px,94%);display:grid;grid-template-columns:repeat(8,1fr)}.course a,.pager a,.link{color:var(--ink);text-decoration:none;font-weight:700}.course a{border:1px solid #b5c9c1;background:#fffef9;padding:7px 3px;border-radius:10px;text-align:center;font-size:14px}.course a[aria-current],.course a:hover{background:var(--sun);box-shadow:0 2px;border:2px solid;padding:6px 2px}.course a:last-child:not([aria-current]){background:var(--teal)}.pager{margin:25px 0;justify-content:space-between}.link,.note a,.recap a,#report a{color:#06735e;text-underline-offset:4px;font-weight:bold}.demo{padding:12px}.demo input{display:block;width:100%;margin:17px 0;accent-color:#087964}.demo label{display:block;margin-top:12px}.demo output{font-weight:700}.recap{padding:16px 0;border-bottom:1px dashed #a7c2b6}.recap h3{font-size:17px}.recap p{margin:6px 0}.recap summary,.recap a{font-size:14px}.recap summary{color:var(--green)}.recap a{display:inline-block;margin-right:14px}.top .small{white-space:nowrap}main{padding-top:22px}.chapter-top small{width:100%}.tagrow h3{font-size:17px}.sidebody h2{font-size:17px}.score{overflow-wrap:anywhere}#nav .num{flex-shrink:0}.bands{grid-template-columns:repeat(auto-fit,minmax(5px,1fr))}figure svg text{font-family:"Microsoft YaHei",sans-serif}.review.row{flex-wrap:wrap}.review.row a{font-size:14px}
+@media(max-width:960px){.course{grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}.course a{font-size:13px}main{padding-top:15px}.pager a{font-size:13px;padding:8px}.top{gap:5px}.recap{font-size:14px}figure{padding:8px 3px}.recap h3{font-size:16px}.row.mobile{gap:4px;flex-wrap:wrap}.sidebody h2{font-size:16px}}
+@media(max-width:420px){.course a{font-size:12px}.course{gap:4px}.foot{flex-wrap:wrap}.mobile.row{font-size:13px}.studyfoot .btn{min-width:auto}.tagrow h3{font-size:15px}}
+.hands{margin:14px 0;padding:15px 18px;border-radius:15px;background:#e5f6ef;border:1px solid #a9d4c3;line-height:1.6}.hands .introline,.trybar,.checkline,.manip{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.hands .introline{font-size:15px;font-weight:700;gap:8px}.hands .introline b{background:#087964;color:white;border-radius:8px;padding:3px 10px;display:inline-flex;align-items:center;gap:6px;font-size:13px}.hands .introline .icon{width:16px;height:17px}.hands .introline button,.trybar button{margin-left:auto;color:#28645b;font-size:13px;padding:4px}.hands .diagram{max-width:555px;margin:10px auto 6px}.hands .diagram svg{max-height:218px}.hands .msg,.response{margin-top:8px;font-size:14px;font-weight:600;color:#286157}.hands .msg{text-align:center}.hands .msg.fail,.response.fail{color:#a34216}.hands .msg.win,.response.win{color:#00694e}.hands .hot{cursor:pointer;outline:none}.hands .hot rect{fill:#fffef7;stroke:#355c56;stroke-width:1.7}.hands .hot:hover rect,.hands .hot:focus-visible rect{fill:#ffec9b;stroke-width:3}.hands .hot.hit rect{fill:#a4ebc7}.hands .hot.miss rect{fill:#ffd4bc}.hands .hot text{pointer-events:none}.manip{justify-content:center;margin:8px 0 2px}.pulsebtn,.checkline button{background:#fffef9;border:1.5px solid var(--ink);border-radius:10px;box-shadow:0 2px var(--ink);padding:6px 13px;min-height:38px;font-size:14px}.pulsebtn:hover,.checkline button:hover{background:#fff6ce}.pulsebtn[aria-pressed=true],.checkline button.confirm{background:#ffdf6c}.checkline .right{background:#a5edc9}.checkline .miss{background:#ffdccd}.checkline{margin:12px 0 5px}.checkline input{width:126px;min-width:0;border:1.5px solid #819f96;background:white;border-radius:9px;padding:6px 10px;font-size:16px}.trybar{justify-content:space-between}.trybar h3{display:flex;gap:7px;align-items:center}.trybar h3:before{content:"";width:5px;height:17px;border-radius:6px;background:#0b977a}.tryit .response:empty{display:none}.hands input[type=range]{width:min(90%,350px);accent-color:#087964;cursor:pointer;display:block;margin:10px auto;height:24px}.hands output{font-weight:700}.hands .valuebar{display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;font-size:15px}.hands .valuebar b{color:#006c55}.hands .goal{font-size:14px;text-align:center;margin:8px 0 0}.hands .demo{padding:4px 0 0;text-align:center}.hands .demo label{margin-top:6px}.hands .demo .progress{max-width:350px;margin:6px auto 8px}.hands .demo p{font-size:14px}.hands .demo output{font-size:15px}.hands .demo input{margin:7px auto}.hands .goallabel{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:14px}.hands .goallabel strong{color:#087964}.hands .diagram svg{width:100%}.hands .diagram .board{overflow:visible}
+@media(max-width:780px){.hands{padding:12px 9px}.hands .introline{font-size:13px;gap:5px}.hands .introline b{font-size:12px;padding:3px 7px}.hands .msg,.hands .goal,.manip,.hands .valuebar,.hands .demo p{font-size:13px}.manip,.checkline{gap:7px}.pulsebtn,.checkline button{font-size:13px;padding:6px 10px}.checkline input{width:105px}.hands .diagram{margin:10px auto}.trybar h3{font-size:16px}}
+[hidden]{display:none!important}
+.switchline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.modes{display:inline-flex;gap:3px;background:#e1ebe5;padding:4px;border:1.5px solid #91afa6;border-radius:14px}
+.modes a{text-decoration:none;color:#405c58;display:flex;gap:7px;align-items:center;border-radius:10px;padding:7px 16px;font-size:14px;font-weight:700;border:1.5px solid transparent}
+.modes a[aria-current]{background:var(--ink);color:#fffdf3;border-color:var(--ink);box-shadow:0 2px #729488}
+.modes a:hover:not([aria-current]){background:white}.modes .icon{width:17px;height:17px}.modes a[aria-current] .icon{color:var(--sun)}
+#resume{font-size:14px;color:var(--green)}#resume .icon{width:16px}
+.gate{margin:23px 0 5px;padding:19px;border:1.5px solid #bccfc7;border-radius:16px;background:#f2f7f3;scroll-margin-top:72px}
+.gate.cleared{background:#ebf8f1;border-color:#65ad94}.gate .gatehead{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px;color:#355952}
+.gatehead b{display:flex;align-items:center;gap:7px;color:#006655}.gatehead .icon{height:18px;width:18px}
+.gate .prompt{margin:10px 0 14px;font-weight:700;line-height:1.65;font-size:17px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.picks button{background:#fffefa;border:1.5px solid #a1bab0;padding:11px;border-radius:12px;gap:10px;justify-content:start;text-align:left;line-height:1.5;font-size:15px;min-height:52px;box-shadow:0 2px #cadbd4}
+.picks em{font:700 15px/1.5 Consolas,monospace;background:#e8f1ed;display:grid;place-items:center;width:27px;height:27px;flex:none;border-radius:8px}
+@media(hover:hover){.picks button:not(:disabled):hover{border-color:#087964;background:#fff7d6;transform:translateY(-1px)}}
+.picks button.chosen{background:#fff5c7;border-color:#876900;box-shadow:0 2px #876900}.picks button.chosen em{background:var(--sun)}
+.picks button.wrongpick{border-color:#c6714d;background:#fff1e8;color:#863c1c}.picks button.wrongpick em{background:#ffd6c4}
+.picks button.rightpick{background:#d3f4e3;border-color:#087964;color:#005d4d}.picks button.rightpick em{color:white;background:#087964}
+.picks button:disabled:not(.rightpick){opacity:.67}.judgement{margin-top:13px;font-size:15px;line-height:1.6}
+.judgement.fail{background:#fff1e4;color:#8e4024;padding:10px 13px;border-radius:9px}.judgement.pass{color:#08604d}.judgement:empty{display:none}
+.gatefoot{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.gatefoot span{font-size:13px;font-weight:600;color:#47675f;display:flex;gap:6px;align-items:center}
+.gatefoot .icon{width:16px;height:16px}.gatefoot .btn{font-size:14px;padding:7px 16px;min-height:41px}.gatefoot .plain{font-size:14px}
+nav button:disabled{color:#61756f;background:#f0f3ef;border-color:transparent}
+nav button:disabled .num{background:transparent;border-color:transparent}
+nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;font-size:13px}.gated #noReview{margin-top:11px;justify-content:flex-start}
+.gated #noReview .read{display:none}.gate details{font-size:14px;color:#056851;margin-top:10px}
+@media(max-width:780px){.switchline{margin:0 0 11px;gap:7px}.modes a{padding:6px 10px;font-size:13px;gap:4px}.gate{padding:12px 10px}.gate .prompt{font-size:15px}.gate .gatehead,.gatefoot span{font-size:12px}.picks{grid-template-columns:1fr;gap:8px}.picks button{min-height:44px;font-size:14px;padding:8px}.gatefoot .btn{flex:1;min-width:105px;padding:6px 9px}.judgement{font-size:14px}#resume{font-size:12px}.gatefoot{gap:8px}.gatefoot span{flex:1 1 125px}.gatefoot .plain{padding:4px}}
+@media(prefers-reduced-motion:no-preference){.unfold{animation:unveil .33s ease-out}@keyframes unveil{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
+.bar .home{color:#006552;text-decoration:none;white-space:nowrap;font-weight:700;font-size:14px}
+.bar .home:hover{text-decoration:underline}
+@media(max-width:500px){.bar .brand svg{display:none}.bar .tools{gap:7px}.bar{gap:4px}.bar .brand{font-size:15px}.bar .btn{padding-inline:6px}.bar .circle{padding:5px;min-height:34px}.bar .home{font-size:13px}}
+@media(max-width:360px){.bar .circle{display:none}}
+</style>
+<header><div class="bar"><div class="brand"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>模电期末速成<small>总复习 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
+<div class="course" role="navigation" aria-label="全部章节"><a href="index.html"  title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html"  title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html"  title="直流电源">07 直流电源</a><a href="review.html" aria-current="page" title="考前总复习">★ 总复习</a></div>
+<main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>考前总复习</h2><div id="nav"></div></div></aside>
+<div><div class="mobile row"><button id="menu">☰　总复习 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>考前总复习 · 七章串讲</strong><button onclick="outline()">题型速查 ↗</button><small>总复习可自由浏览。先复盘七章考点，再拿纸笔做三道综合题，展开解析自评。最后完成七题自测，按错题回到对应章节。</small></div><div id="stage"></div><div class="pager"><a class="btn" href="chapter7.html">← 直流电源</a><a class="btn primary" href="index.html">回到第一章 →</a></div><div class="under">总复习 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=1" target="_blank" rel="noopener">速成课 P1–P20 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
+<dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
+<script>
+const el=id=>document.getElementById(id), ink='#192f37', gold='#ffda55', blue='#62bbfb', red='#ff9983',green='#087964';
+const paths={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',next:'M4 12H20M13 5L20 12L13 19',arrow:'M9 5L16 12L9 19',hint:'M9 18H15M10 22H14M9 15C9 13 5 12 5 8A7 7 0 0 1 19 8C19 12 15 13 15 15Z',again:'M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10',hand:'M7 12V4A2 2 0 1 1 11 4V10V8Q13 6 15 9Q17 8 18 11Q22 10 21 15L20 19Q19 22 16 22H10L3 14Q2 10 5 11L7 13Z',check:'M4 12L10 18L21 6',off:'M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15',on:'M3 9H7L13 4V20L7 15H3ZM16 9Q19 12 16 15M19 5Q25 12 19 19',cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17'};
+const icon=n=>'<svg aria-hidden="true" class="icon '+n+'" viewBox="0 0 24 24"><path d="'+paths[n]+'"/></svg>';
+const challenge=new URLSearchParams(location.search).get('mode')==='challenge';
+const modeQuery=challenge?'?mode=challenge':'?mode=all';
+document.body.classList.toggle('gated',challenge);
+paths.lock='M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17';
+el('switchline').innerHTML='<div class="modes" role="group" aria-label="学习模式">'+['challenge','all'].map((mode,i)=>'<a href="?mode='+mode+'" '+(challenge===(i===0)?'aria-current="page"':'')+'>'+icon(i?'book':'cup')+(i?'全部展示':'闯关模式')+'</a>').join('')+'</div><button id="resume" hidden></button>';
+document.querySelectorAll('.course a,.pager a').forEach(a=>{a.href=a.getAttribute('href')+modeQuery});
+document.title=(challenge?'闯关 · ':'全部展示 · ')+document.title;
+const sv=(s,w=720,h=286,label='互动图解')=>`<svg class="board" viewBox="0 0 ${w} ${h}" aria-label="${label}" xmlns="http://www.w3.org/2000/svg" fill="${ink}">${s}</svg>`;
+const path=(d,f='none',s=ink,w=3,ext='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${ext}/>`,rect=(x,y,w,h,r,f,s=ink,sw=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}"/>`,circ=(x,y,r,f,s=ink,w=3)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,txt=(x,y,t,size=21,c=ink,weight=750)=>`<text x="${x}" y="${y}" fill="${c}" font-weight="${weight}" font-size="${size}" text-anchor="middle">${t}</text>`,g=(x,y,s,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">${s}</g>`;
+// 章首插图和粒子使用同一套图形
+function face(x,y,r,c,s='−',smile=true){
+ return g(x,y,circ(0,3,29,'#192f37')+circ(0,0,29,c)+path('M-19 -12 Q-14 -21 -4 -22','none','#ffffffaa',5)+circ(-10,-1,3.2,ink,ink,1)+circ(10,-1,3.2,ink,ink,1)+path(smile?'M-5 6 Q0 13 5 6':'M-5 9 Q0 3 5 9','none',ink,2.7)+circ(21,-21,12,'#fffef7',ink,2.3)+txt(21,-14,s,21),r/30)
+}
+function robot(){
+return path('M-26 20Q-53 23 -56 35M26 20Q46 27 61 1','none',ink,9)+circ(-56,37,9,gold)+circ(61,0,9,gold)+rect(-29,9,58,42,14,gold)+path('M0 -32V-50')+circ(0,-51,7,red)+rect(-51,-21,102,29,10,'#f5b73e')+rect(-43,-35,86,59,19,'#fffef6')+rect(-34,-25,68,39,15,ink)+rect(-21,-15,7,13,3,'#8cf6dc','none')+rect(14,-15,7,13,3,'#8cf6dc','none')+path('M-6 2Q0 9 6 2','none','#8cf6dc',3)+path('M4 28L-7 39H0L-3 48L8 36H1Z',ink,ink,1)+rect(-30,46,21,10,5,ink)+rect(9,46,21,10,5,ink)
+}
+const star=(x,y,r=1)=>g(x,y,path('M0 -12Q2 -2 11 0Q2 2 0 12Q-2 2 -11 0Q-2 -2 0 -12Z',gold,ink,2),r);
+el('cover').innerHTML=sv(path('M-10 110H47L70 87H192L222 117H300M-10 124H49L74 100H178L223 138H300M213 0V23L237 46H295M-6 64H48','none','#63bcab',2)+[circ(48,64,5,'#fff','#63bcab',2),circ(213,23,4,'#fff','#63bcab',2)].join('')+'<ellipse cx="144" cy="139" rx="94" ry="8" fill="#70c7b3"/>'+star(92,66,.85)+star(241,75,.73)+star(182,24,.75)+g(142,86,'<g class="float">'+robot()+'</g>',.91)+face(51,105,23,blue)+face(232,111,21,red,'+')+path('M251 9L224 34H239L231 53L262 23H246Z',gold,ink,2.5),280,155,'电路游乐场机器人和两位载流子')+'<span class="ch">考前冲刺</span>';
+const chapters=[["二极管与稳压管","判断导通、分段作图、选限流电阻","先假设通断，画等效电路，再用电压或电流方向检验。稳压管支路电流等于限流电阻电流减负载电流。","正向恒压降模型取题给值，反向稳压还要核对最小和最大允许电流。",3,6],["三极管放大电路","求工作点、画负载线、判断削顶","直流时先把电容断开。放大区的集电极电流约等于基极电流乘放大倍数。中频增益计算要把负载接回来。","共射级集电极输出的上沿削平对应截止，下沿削平对应饱和。",4,5],["场效应管","判断工作区、用跨导计算增益","N 沟道增强管先算栅源电压减阈值。过驱动为正时，再用漏源电压与它比较。共源级的增益约为负的跨导乘交流负载。","源极未必接地。栅源与漏源电压都要减去源极电位。",2,6],["运放单元电路","拆分共模与差模、求双端输出、算功率","差模取两端之差，共模取平均值。两端各分到正负一半的差模量。正弦输出功率为峰值平方除以两倍负载电阻。","先确认输出是单端还是双端，再看题目规定的相减方向。",3,6],["运放应用电路","求比例、积分输出，画比较器波形","线性负反馈先写虚短和虚断，再列节点电流。反相比例增益为负的反馈电阻与输入电阻之比。比较器先找阈值再分段。","有滞回时必须保留前一状态。输入上升和下降用不同的翻转点。",2,6],["放大电路的反馈","判极性与组态、算闭环增益","先看反馈让净输入变大还是变小。再看输出采电压还是电流，输入是串联还是并联。中频负反馈闭环增益等于开环增益除以反馈深度。","深度负反馈用倒数近似前，先确认环路增益远大于 1。",5,6],["直流电源","找导通路径、估算纹波、算稳压范围","纯电阻无滤波时，理想半波和全桥平均值约为次级正弦有效值的 0.45 倍和 0.9 倍。电容滤波空载时接近峰值。","全波整流脉动频率翻倍。稳压前要检查纹波谷底能否留足调整管压降。",3,4]],mixed=[["工作点与两级放大","第 2、4 章 · 计算题","一级共射放大器的电源为 12 V，发射极接地，集电极电阻 3 kΩ，基极电流 20 μA，电流放大倍数 100。它经耦合电容接到第二级，第二级输入电阻 6 kΩ。第一级基极输入电阻取 2.5 kΩ，第二级带载增益为 −5。忽略管子输出电阻，求静态管压降、中频总增益及输入峰值 2 mV 时的最终输出峰值。",["直流时耦合电容断开。集电极电流为 2 mA，静态管压降为 12 − 2 × 3 = 6 V，符合放大区要求。","中频时 3 kΩ 与 6 kΩ 并联得到 2 kΩ。第一级带载增益约为 −100 × 2 ÷ 2.5 = −80。","总增益为 (−80) × (−5) = +400。若两级均在线性区，输出峰值为 400 × 2 mV = 0.8 V，与输入同相。"],"直流去掉下一级负载 3 分，交流并联与增益 4 分，输出及相位 3 分。"],["三角波经过比较器","第 5、6 章 · 作图题","运放同相端经正反馈取输出的四分之一，反相端输入三角波。输出限幅 ±8 V。输入从 0 ms 的 −4 V 匀速升至 4 ms 的 +4 V，再于 8 ms 回到 −4 V。画出一个周期的输出波形。",["初始输入低于两个阈值，输出为 +8 V。此时同相端为 +2 V。","上升段每毫秒增加 2 V，从 −4 V 到 +2 V 需要 3 ms，输出跳到 −8 V。新阈值随之变为 −2 V。","下降段从 4 ms 的 +4 V 到 −2 V 用时 3 ms，故在 7 ms 翻回 +8 V。水平平台依次为高、低、高。"],"两阈值 3 分，两个翻转时刻 4 分，初值、平台与标注 3 分。"],["从整流到稳压","第 1、7 章 · 综合题","50 Hz、次级有效值 12 V 的交流电经全桥整流与 1000 μF 电容滤波。每只硅管压降 0.7 V，负载电流近似恒为 0.1 A。后接最小压降 2 V 的串联稳压器。估算能否稳在 12 V。",["桥式整流每半周经过两只管，电容最高电压约为 12 × √2 − 1.4 = 15.57 V。","脉动频率为 100 Hz。纹波峰峰值约为 0.1 ÷ (100 × 0.001) = 1 V，谷底约为 14.57 V。","维持稳压至少需要 12 ＋ 2 = 14 V。谷底仍有约 0.57 V 余量，在本题近似条件下可稳压。实际还要考虑输入波动和元件误差。"],"峰值和两管压降 3 分，频率、纹波与谷底 4 分，压降判断与结论 3 分。"]],files=["index.html","chapter2.html","chapter3.html","chapter4.html","chapter5.html","chapter6.html","chapter7.html","review.html"],quiz=[["硅二极管正向串联 2 kΩ 接 4.7 V，压降取 0.7 V。电流为多少？",["2.35 mA","2 mA","0.35 mA"],1,"电阻分到 4 V，除以 2 kΩ 得到 2 mA。",0,3],["共射级静态集电极电位为 7 V，允许范围为 0.2～10 V。最大对称输出峰值为多少？",["6.8 V","6 V","3 V"],2,"向上只能摆 3 V，向下能摆 6.8 V。取较小者。",1,5],["N 沟道增强管的栅、源、漏电位分别为 5、1、2 V，阈值为 2 V。在哪一区？",["可变电阻区","截止区","饱和区"],0,"过驱动电压为 2 V，漏源电压只有 1 V，尚未达到饱和边界。",2,2],["差分对左端 7 mV，右端 3 mV，差模取左减右。差模和共模分别为多少？",["5 mV 和 4 mV","4 mV 和 5 mV","4 mV 和 10 mV"],1,"差模为两端之差 4 mV，共模为平均值 5 mV。",3,3],["理想反相积分器的电阻电容乘积为 2 ms，初值 1 V。输入 +2 V 持续 3 ms，未饱和，终值是多少？",["−2 V","−3 V","4 V"],0,"变化量为 −2 × 3 ÷ 2 = −3 V，加上初值 1 V。",4,4],["用负反馈提高输入电阻并降低输出电阻，应选哪种组态？",["电流并联","电流串联","电压串联"],2,"串联改善输入电阻，电压采样降低输出电阻。",5,5],["50 Hz 全桥整流后接 2000 μF 滤波电容，负载电流约 0.1 A。估计纹波峰峰值。",["1 V","0.5 V","2 V"],1,"全波脉动频率为 100 Hz，0.1 ÷ (100 × 0.002) = 0.5 V。",6,4]];
+const units=['七章考点速查','易混概念对照','两级放大计算','比较器作图','整流与稳压','交卷前检查','七章自测'];
+const recall=(i,u,label)=>'<a href="'+files[i]+modeQuery+'#unit'+u+'">'+label+' ↗</a>';
+function list(){return chapters.map(([name,type,rule,trap,u,w],i)=>'<div class="recap"><h3>0'+(i+1)+'　'+name+'</h3><p class="small">'+type+'</p><p>'+rule+'</p><details><summary>易错提醒与对应例题</summary><p>'+trap+'</p>'+recall(i,u,'看例题')+recall(i,w,'对照复习')+recall(i,7,'本章检测')+'</details></div>').join('')}
+function outline(){show('考前题型速查',chapters.map(([name,type],i)=>'<div class="recap"><h3>'+name+'</h3><p>'+type+'</p>'+recall(i,chapters[i][4],'回看讲义')+'</div>').join(''))}
+el('book').onclick=()=>show('七章速记',list());
+function plot(){return '<figure>'+sv(path('M55 50H455M55 153H455M55 8V197','none',ink,1.6)+path('M55 30H455M55 70H455M205 30V192M405 70V192','none','#829a92',1.6,'stroke-dasharray="5 5"')+path('M55 90L255 10L455 90','none',green,4)+path('M55 116H205V190H405V116H455','none','#b14f2c',4)+[30,70,116,190].map((y,j)=>txt(25,y+5,['+2 V','−2 V','+8 V','−8 V'][j],15)).join('')+[0,3,4,7,8].map(t=>txt(55+t*50,216,t+' ms',14)).join(''),485,225,'3 毫秒和 7 毫秒处各翻转一次')+'<figcaption>绿色为输入，橙色为输出。虚线对齐两次翻转的位置。</figcaption></figure>'}
+function hands(title,content,reset="resetHands()"){
+ return '<section class="hands"><div class="introline"><b>'+icon('hand')+'动手试试</b><span>'+title+'</span><button type="button" onclick="'+reset+'">重来 ↻</button></div>'+content+'</section>'
+}
+let cardNo=0,deck=[0,1,2,3,4,5,6],again=[];
+function cards(){
+let q=deck[cardNo];let box=el('flash');box.innerHTML=hands('考前抽背 · '+Math.min(cardNo+1,deck.length)+' / '+deck.length,'<div id="recite"></div>','newDeck()');
+el('recite').innerHTML=q===undefined?'<div class="goal">这轮完成了！'+(again.length?'还有 '+again.length+' 个考点需要回看。':'七章要点已过完。')+'</div><div class="manip"><button class="pulsebtn" onclick="newDeck(true)">'+(again.length?'只练没记住的':'再来一轮')+'</button></div>':'<h3 style="text-align:center;margin:16px 0 6px">'+prompts[q]+'</h3><p class="goal">先自己想一遍，再翻开核对。</p><div class="manip"><button class="pulsebtn" onclick="revealCard()">翻开答案</button></div>'
+}
+const prompts=['判断二极管通断后，怎样检验假设？','共射级上沿和下沿削平各对应什么失真？','怎样判断 N 沟道增强管进入饱和区？','差模和共模各怎么求？','反相比例电路的增益怎么算？','负反馈的组态要从哪两端判断？','全桥整流后，空载加电容和纯电阻无滤波的电压有什么区别？'];
+const shortAnswers=['假设导通时检查电流方向，假设截止时检查两端电位差是否足以让它导通。','看集电极输出。上沿接近电源时是截止，下沿接近最小管压降时是饱和。','栅源电压高于阈值，且漏源电压不小于栅源电压减去阈值。','差模按指定方向相减，共模取平均值。','在线性负反馈条件下，反馈电阻除以输入电阻，再取负号。','输出端看电压或电流采样，输入端看串联或并联混合。','理想全桥接电容空载时接近次级峰值，无滤波接纯电阻时平均值约为次级有效值的 0.9 倍。'];
+function revealCard(){let k=deck[cardNo];el('recite').innerHTML='<p class="goal">'+shortAnswers[k]+'</p><div class="manip"><button class="pulsebtn" onclick="rateCard(false)">再练一次</button><button class="pulsebtn" onclick="rateCard(true)">记住了 ✓</button>'+recall(k,[3,5,2,3,2,5,4][k],'看例题')+'</div>'}
+function rateCard(ok){if(!ok)again.push(deck[cardNo]);cardNo++;cards()}
+function newDeck(repeat=false){deck=repeat&&again.length?[...again]:[0,1,2,3,4,5,6];cardNo=0;again=[];cards()}
+
+function reviewCard(i){
+let body='';
+if(!i)body='<div id="flash"></div><p class="lead">先遮住答案，试着说出这类题的第一步。想不起来时，展开提醒回到对应例题。</p>'+list();
+if(i===1)body=[['同叫饱和，能不能放大？','三极管进入饱和区，两结正偏，线性放大会失真。增强型 MOS 管的饱和区是常用放大区。',1,1,2,2],['电容究竟断开还是短接？','求直流工作点时断开。中频下，容抗足够小的大电容近似短路。积分器和滤波器要分析充放电。',1,3,4,4],['虚短还是比大小？','先看反馈极性与输出范围。稳定线性负反馈可以用虚短。比较器在高低电平间翻转，要比较两端电位。',4,1,4,5],['有效值、峰值、平均值怎么选？','正弦峰值是有效值的 √2 倍。全桥无滤波用整流平均值，空载电容看峰值，检查稳压余量看谷底。',6,3,6,6]].map(([h,p,c,u,d,v])=>'<section class="recap"><h3>'+h+'</h3><p>'+p+'</p>'+recall(c,u,'例题 A')+recall(d,v,'例题 B')+'</section>').join('');
+if(i>=2&&i<=4){let [title,type,problem,steps,rubric]=mixed[i-2];body='<div class="focus"><b>'+type+'</b>　综合模拟题 · 10 分</div><p class="problem">'+problem+'</p><details class="tryit worked"><summary>做完后展开分步解析与自评标准</summary><ol>'+steps.map(a=>'<li>'+a+'</li>').join('')+'</ol>'+(i===3?plot():'')+'<p class="result"><b>自评　</b>'+rubric+'</p></details>'}
+if(i===5)body='<p class="lead">用刚才的三道综合题，逐项核对自己的答题纸。</p>'+['题目采用哪一种器件模型？有没有交代压降和工作区？','把 μA、mA、kΩ、μF 和毫秒换成一致的单位了吗？','交流负载计入了吗？输出有没有超过允许的摆幅？','波形的零线、单位、平台值和翻转时刻都标全了吗？','算完电流、电压后，有没有回代验证一开始的通断假设？'].map(t=>'<label style="display:block;padding:12px 0;border-bottom:1px dashed #bdccc1"><input type="checkbox"> '+t+'</label>').join('');
+return '<span class="pill">复习 0'+(i+1)+'</span><h1>'+(i>=2&&i<=4?mixed[i-2][0]:units[i])+'</h1>'+body+'<div class="foot studyfoot"><button class="plain" onclick="outline()">题型速查</button><button class="btn read" onclick="markRead('+i+')"></button></div>'
+}
+function markRead(i){
+ if(!read.includes(i))read.push(i);
+ refreshRead();nav();go(i+1)
+}
+function refreshRead(){
+ document.querySelectorAll('.read').forEach((button,i)=>{
+  button.innerHTML=(read.includes(i)?'已学 · ':'学完了，')+(i===5?'去检测':'下一节')+icon('next')
+ })
+}
+
+let step=0, done=[],read=[],results=[],locked=Array(7).fill(false),complete=false,aud,enabled=false;
+try{let save=JSON.parse(localStorage.getItem((challenge?'modian-gate-8':'diodeArcade8')));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=save.locked??locked.map((_,i)=>complete||i<save.cur||(i===save.cur&&save.submitted));complete=locked.every(Boolean)}}catch{}
+function saveProgress(){try{localStorage.setItem((challenge?'modian-gate-8':'diodeArcade8'),JSON.stringify({read,done,results,locked,complete}))}catch{}}
+function tone(win=false){if(!enabled||!window.AudioContext)return;aud??=new AudioContext();(win?[523,659,784]:[440]).forEach((hz,i)=>{let o=aud.createOscillator(),v=aud.createGain(),t=aud.currentTime+i*.095;o.frequency.value=hz;o.connect(v).connect(aud.destination);v.gain.setValueAtTime(.045,t);v.gain.exponentialRampToValueAtTime(.0001,t+.22);o.start(t);o.stop(t+.23)})}
+function yay(){tone(true);for(let i=0;i<25;i++){let a=document.createElement('i');a.className='spark';a.style.cssText='left:'+Math.random()*100+'%;background:'+[blue,red,green,gold][i%4]+';animation-delay:'+Math.random()*.35+'s';document.body.append(a);setTimeout(()=>a.remove(),1800)}}
+function show(title,content){el('mt').textContent=title;el('body').innerHTML=content;el('modal').showModal();el('modal').scrollTop=0}
+// 只有按下和点击都在遮罩上才关闭，避免拖选讲义内容时误关。
+{
+ const dialog=el('modal');
+ let startedOutside=false;
+ function onBackdrop(event){
+  if(event.target!==dialog)return false;
+  const rect=dialog.getBoundingClientRect();
+  return event.clientX<rect.left || event.clientX>=rect.right || event.clientY<rect.top || event.clientY>=rect.bottom;
+ }
+ dialog.addEventListener('pointerdown',event=>{startedOutside=onBackdrop(event)});
+ dialog.addEventListener('click',event=>{
+  if(startedOutside && onBackdrop(event))dialog.close();
+  startedOutside=false;
+ });
+}
+el('sound').innerHTML=icon('off');el('sound').onclick=()=>{enabled=!enabled;el('sound').innerHTML=icon(enabled?'on':'off');el('sound').setAttribute('aria-label',enabled?'关闭音效':'开启音效');tone()};
+el('book').innerHTML=icon('book')+'复习手册';
+
+function nav(){let n=read.length;el('mprogress').textContent=(step<6?'第 '+(step+1)+' 节':'七章自测')+' · 已学 '+n+'/6';el('nav').innerHTML=`<div class="row small" style="margin:0 4px"><span>考前复习进度</span><span>${n} / 6</span></div><div class="progress"><div style="width:${100*n/6}%"></div></div><nav>`+units.map((a,i)=>`<button onclick="go(${i})" aria-current="${step===i?'location':'false'}" class="${step===i?'on':''}"><span class="num mono ${read.includes(i)||i===6&&complete?'won':''}">${read.includes(i)||i===6&&complete?icon('check'):i===6?icon('cup'):'0'+(i+1)}</span>${a}${i===step?icon('arrow'):''}</button>`).join('')+'</nav>';saveProgress()}
+el('menu').onclick=()=>show('总复习 · 章节目录',el('nav').innerHTML);
+
+function exam(){
+ el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 七章自测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 7 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>`;
+ quiz.forEach((_,i)=>question(i));stats()
+}
+function question(i){
+ const q=quiz[i],v=results[i],lock=locked[i],ok=v===q[2];
+ el('q'+i).innerHTML=`<div class="kicker">第 0${i+1} 题</div><h3>${q[0]}</h3>
+ <div class="ans">${q[1].map((s,j)=>`<button class="opt ${lock?j===q[2]?'correct':v===j?'wrong':'':v===j?'sel':''}" aria-pressed="${v===j}" onclick="pick(${i},${j})" ${lock?'disabled':''}>${'ABC'[j]}　${s}</button>`).join('')}</div>
+ ${lock?`<div role="status" class="feedback ${ok?'ok':'err'}">${ok?'答对了！':'正确选项是 '+ 'ABC'[q[2]]+'。'}${q[3]}</div>`:`<div class="foot"><span class="small">按首次提交计分</span><button class="btn primary" onclick="submitAnswer(${i})" ${v==null?'disabled':''}>提交答案 ${icon('check')}</button></div>`}`
+}
+function pick(i,v){
+ if(locked[i])return;
+ results[i]=v;
+ const row=el('q'+i);
+ row.querySelectorAll('.opt').forEach((b,j)=>{b.classList.toggle('sel',v===j);b.setAttribute('aria-pressed',String(v===j))});
+ row.querySelector('.primary').disabled=false;tone();saveProgress()
+}
+function submitAnswer(i){
+ if(locked[i]||results[i]==null)return;
+ locked[i]=true;complete=locked.every(Boolean);
+ question(i);stats();nav();
+ if(complete)yay();else tone(results[i]===quiz[i][2]);
+ el('q'+i).querySelector('.feedback').scrollIntoView({block:'nearest'})
+}
+function stats(){
+ let n=quiz.filter((q,i)=>locked[i]&&results[i]===q[2]).length;
+ el('answered').textContent='已交 '+locked.filter(Boolean).length+' / 7';
+ el('bands').innerHTML=quiz.map((q,i)=>'<i class="'+(locked[i]?results[i]===q[2]?'good':'bad':'')+'"></i>').join('');
+ if(!complete){el('report').innerHTML='<div class="foot"><span class="small">课程自测 · 非校内原题</span><button class="plain" onclick="jump(el(\'q\'+locked.indexOf(false)))">定位未交题 ↑</button></div>';return}
+ el('report').innerHTML=`<div class="kicker">${icon('cup')}总复习 · 检测报告</div><div class="score">${n} / 7</div><h2>${n===7?'全部答对！':'还有 '+(7-n)+' 个知识点值得再练一次'}</h2><p class="small">这里仅统计七章自测，三道综合题请按解析自行评分。</p>
+ ${quiz.map((q,i)=>`<div class="review row"><b style="color:${results[i]===q[2]?green:'#ac4e34'}">${results[i]===q[2]?'✓':'✗'}　${chapters[q[4]][0]}</b>${recall(q[4],q[5],"回看例题")}</div>`).join('')}
+ <div class="foot"><button class="btn" onclick="go(0)">回到第一节</button><button class="btn primary" onclick="restart()">重新检测</button></div>`
+}
+function restart(){results=[];locked.fill(false);complete=false;exam();nav();go(6)}
+
+el('stage').innerHTML=units.map((name,i)=>(i?`<button class="connector" onclick="go(${i})">${icon('next')}${i===6?'七章自测':'第 0'+(i+1)+' 节 · '+name}</button>`:'')+`<article tabindex="-1" id="unit${i+1}" aria-label="${name}" class="card"></article>`).join('');
+const sections=Array.from(document.querySelectorAll('#stage article'));
+sections.slice(0,6).forEach((section,i)=>section.innerHTML=reviewCard(i));cards();
+refreshRead();
+function jump(target){
+ target.focus({preventScroll:true});
+ target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})
+}
+function go(i){el('modal').close();jump(sections[i])}
+function followReading(){
+ let index=0;
+ for(let i=1;i<sections.length;i++){
+  if(sections[i].getBoundingClientRect().top>innerHeight*.36)break;
+  index=i
+ }
+ if(step!==index){step=index;nav()}
+}
+exam();nav();followReading();
+let pending=false;
+function scheduleReading(){
+ if(pending)return;
+ pending=true;
+ requestAnimationFrame(()=>{followReading();pending=false})
+}
+window.addEventListener('scroll',scheduleReading,{passive:true});
+window.addEventListener('resize',scheduleReading);
+new ResizeObserver(scheduleReading).observe(el('stage'));
+if(/^#unit[1-7]$/.test(location.hash))requestAnimationFrame(()=>document.querySelector(location.hash).scrollIntoView());
+</script>
+</html>

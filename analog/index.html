@@ -1,0 +1,655 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>模电期末速成 · 第一章 半导体二极管及其应用电路</title>
+<style>
+*{box-sizing:border-box} :root{--ink:#192f37;--sun:#ffda55;--green:#087964;--line:#dfe4dd;--cream:#f8f7ee;--teal:#c4efe1} body{margin:0;background:#f7f6ed;color:var(--ink);font:16px/1.6 "Microsoft YaHei UI","PingFang SC",sans-serif;background-image:radial-gradient(#263b4314 .9px,transparent .9px);background-size:16px 16px}button,input{font:inherit;color:inherit}button,a{touch-action:manipulation;cursor:pointer}button{border:0;background:none;padding:0;font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:8px;transition:transform .14s,box-shadow .14s,background .14s}button:focus-visible,a:focus-visible,input:focus-visible,[tabindex]:focus-visible{outline:3px solid #276ae9;outline-offset:3px}button:disabled{cursor:default}button:not(:disabled):active{transform:translate(1px,2px);box-shadow:none}svg{display:block;overflow:visible}h1,h2,h3,p{margin:0}header{background:#fffef7;border-bottom:2px solid var(--ink)}.bar,main{width:min(1180px,94%);margin:auto}.bar,.row,.foot,.brand,.top,.tools,.stages{display:flex;align-items:center}.bar,.row,.foot,.top{justify-content:space-between;gap:14px}.bar{min-height:76px}.brand{gap:10px;font-weight:1000;font-size:23px;letter-spacing:-1px}.brand small{margin-left:10px;border-left:1px solid #c0c7bd;padding-left:20px;letter-spacing:1px;font-size:14px;color:#57706f}.tools{gap:15px}.icon{height:21px;width:21px;flex-shrink:0;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}.btn,.opt,.circle{border:2px solid var(--ink);background:#fffef7;border-radius:12px;padding:9px 18px;box-shadow:0 3px var(--ink);font-size:15px;min-height:44px}.circle{border-radius:50%;padding:9px;min-height:42px}.btn:hover:not(:disabled),.opt:hover:not(:disabled),.circle:hover{transform:translateY(-2px);box-shadow:0 5px var(--ink)}.primary,.opt.sel{background:var(--sun)}.btn:disabled{border-color:#cfd6d2;background:#eef0ed;box-shadow:none;color:#7d898a}.bar .btn{padding:6px 15px;min-height:40px;font-size:14px}
+main{display:grid;grid-template-columns:285px minmax(0,1fr);gap:26px;align-items:start;padding:32px 0}.card,dialog{border:2px solid var(--ink);background:#fffef9;border-radius:23px;box-shadow:4px 5px 0 var(--ink)}aside{overflow:hidden}.cover{background:#afe5d9;position:relative;border-bottom:2px solid var(--ink);overflow:hidden}.cover svg{width:100%}.ch{position:absolute;top:18px;left:19px;background:#fffdf0;border:2px solid;border-radius:8px;padding:2px 9px;font-weight:900;font-size:13px;transform:rotate(-5deg)}.sidebody{padding:18px 16px 17px}.sidebody h2{font-size:19px;letter-spacing:-.4px;line-height:1.5;margin:0 4px 12px}.small{font-size:13px;color:#526568;font-weight:600}.mono{font-family:Consolas,"Cascadia Mono",monospace;font-weight:bold}.progress{height:9px;border-radius:10px;background:#e2e8e2;overflow:hidden;margin:7px 3px 17px}.progress div{height:100%;background:#23b692;border-radius:8px;transition:width .4s}nav{display:grid;gap:4px}nav button{border:2px solid transparent;font-size:15px;padding:8px;gap:11px;justify-content:flex-start;border-radius:12px;position:relative}nav button:hover{background:#edf3ea}nav button.on{background:#ffdf67;border-color:var(--ink);box-shadow:0 2px var(--ink)}nav .num{display:grid;place-items:center;border:1.6px solid #b8c3bd;background:white;border-radius:50%;width:29px;height:29px;font-size:14px;color:#5f7274}.on .num{color:var(--ink);border-color:var(--ink)}.num.won{background:#12866d;border-color:var(--ink);color:#fff}nav .icon:last-child{margin-left:auto;width:17px}nav button:last-child{margin-top:9px;background:#e8f2ed;border-color:#bfcdc7}nav button.on:last-child{background:var(--sun);border-color:var(--ink)}.divide{height:1px;background:var(--line);margin:8px 0 0}
+article{padding:26px 30px 23px;position:relative;min-width:0}.kicker{display:flex;gap:9px;align-items:center;font-size:13px;letter-spacing:1px;font-weight:800;color:#087964}.pill{background:#d6f3e8;padding:4px 12px;border-radius:8px;display:inline-flex;align-items:center;gap:6px;font-weight:bold;font-size:14px;color:#086854}.energy{font:bold 15px Consolas,monospace;display:flex;align-items:center;gap:6px;white-space:nowrap}.energy svg{width:23px}h1{font-size:clamp(25px,2.6vw,34px);line-height:1.3;margin:10px 0 9px;font-weight:950;letter-spacing:-.8px}.lead{font-size:16px;color:#374f53;line-height:1.8}.lead b,.note b{color:var(--green)}.lead strong{background:linear-gradient(transparent 60%,#ffe27a 60%)}.how{display:flex;align-items:flex-start;gap:9px;margin:17px 0 14px;font-size:15px;font-weight:600}.how .icon{margin-top:2px}.how b{white-space:nowrap}.play{border:2px solid var(--ink);background:#dcf5ee;border-radius:17px;position:relative;overflow:hidden;isolation:isolate;background-image:radial-gradient(#1f76652b 1.2px,transparent 1.2px);background-size:18px 18px}.playtop{padding:14px 17px 0;position:relative;z-index:2}.counter,.plain{display:inline-flex;align-items:center;gap:7px;font-size:14px;font-weight:800}.counter{border:1.6px solid var(--ink);padding:4px 12px;background:#fffef8;border-radius:22px}.counter em{font:900 17px Consolas;color:#007862;font-style:normal}.plain{padding:5px}.plain:hover{color:#047764}.plain .icon{height:18px;width:18px}.board{width:100%;margin:auto;display:block}.legend{display:flex;justify-content:center;gap:26px;align-items:center;background:#ffffff8c;border-top:1px solid #96c4b8;padding:10px 5px;font-size:14px;font-weight:700}.legend span{display:inline-flex;align-items:center;gap:6px}.dot{border:1.6px solid var(--ink);border-radius:50%;width:19px;height:19px;display:inline-grid;place-items:center;font:bold 16px/1 Arial}.e{background:#62bafa}.h{background:#ff9983}.s{background:#fffef5;border-radius:5px;transform:rotate(45deg);width:15px;height:15px;margin-right:3px}.foot{margin-top:21px;flex-wrap:wrap}.foot .btn{min-width:134px}.foot .plain{gap:6px}.foot .tools{gap:17px}.foot .tools button:first-child{color:#986204}.tip,.feedback{padding:12px 16px;margin:14px 0 0;background:#fff3ce;border-radius:12px;line-height:1.65;font-size:15px}.feedback.ok{background:#d6f5e7;color:#075a49}.feedback.err{background:#ffe5dd;color:#923f28}.feedback:empty,.tip:empty{display:none}.under{text-align:center;color:#637575;font-size:12px;margin:18px 0 0}.under a{color:inherit}.hide{display:none!important}
+ .controls{display:flex;gap:10px;flex-wrap:wrap;align-items:center;justify-content:center;padding:13px 14px 17px;background:#ffffff99;border-top:1px solid #9bcfbf}.opt{padding:8px 15px;font-size:15px}.ask{text-align:center;font-weight:800;padding:12px 10px 10px}.range{width:min(380px,68%);accent-color:var(--green);cursor:pointer;min-height:32px}.chip{cursor:pointer;outline:none}.chip:hover .halo,.chip:focus-visible .halo{opacity:1}.halo{opacity:0;transition:opacity .15s}.float{animation:float 3s ease-in-out infinite}.flow{stroke-dasharray:6 14;animation:flow 1s linear infinite}.pop{animation:pop .28s ease}.spark{position:fixed;z-index:10;pointer-events:none;top:30%;animation:rain 1.3s forwards;width:9px;height:15px;background:#ffd344}.bands{display:flex;gap:7px;margin:19px 0}.bands i{background:#e2e9e3;height:7px;border-radius:8px;flex:1}.bands .active{background:#ffca34}.bands .good{background:#18ad88}.bands .bad{background:#ee8367}.ans{display:grid;gap:12px;margin:16px 0}.ans button{justify-content:flex-start;text-align:left;padding:13px 17px;box-shadow:0 2px var(--ink)}.ans .correct{background:#b9f3d9}.ans .wrong{background:#ffd8cc}.score{font:bold 58px/1.2 Consolas;margin:24px 0 9px}.review{padding:15px 0;border-bottom:1px dashed #bcc8c8;line-height:1.8}.review button{color:var(--green);font-size:14px}.note{margin:12px 0;font-size:16px;line-height:1.9}.note h3{font-size:17px;margin:16px 0 3px}dialog{color:var(--ink);width:min(560px,93%);max-height:85dvh;padding:23px}dialog::backdrop{background:#122e3a66;backdrop-filter:blur(3px)}dialog .row{margin-bottom:16px}dialog a{color:var(--green)}.mobile{display:none}.graph{background:#fffef7;border:1.5px solid;border-radius:12px;overflow:hidden;width:100%}.graph svg{width:100%;max-height:205px}.mute{color:#536b6b}
+@keyframes float{50%{transform:translateY(-5px)}}@keyframes flow{to{stroke-dashoffset:-40}}@keyframes pop{0%{transform:scale(.98);opacity:.6}}@keyframes rain{to{top:96%;transform:rotate(360deg);opacity:0}}
+@media(max-width:960px){main{grid-template-columns:227px minmax(0,1fr);gap:18px}.sidebody{padding:14px 10px}.sidebody h2{font-size:16px}article{padding:22px}.foot .tools{gap:6px}.legend{gap:15px}.foot .btn{min-width:110px}}@media(max-width:780px){.mobile{display:flex}main{display:block;padding:14px 0;width:94%}.bar{min-height:60px}.brand{font-size:19px;gap:6px}.bar .brand svg{width:32px}.bar .btn{font-size:13px;padding:5px 9px;min-height:34px}.bar .tools{gap:8px}.bar .circle{min-height:36px;padding:6px}.brand small,aside,.bar .icon.book{display:none}article{padding:17px 15px;border-radius:17px;box-shadow:3px 4px var(--ink)}.row.mobile{margin:0 2px 11px;font-size:14px}.lead,.how{font-size:14px}.how{margin:10px 0;gap:6px;line-height:1.6}.how b{display:none}.legend{font-size:12px;gap:13px;padding:8px 3px}.playtop{padding:9px 9px 0}.counter,.plain{font-size:13px}.counter{padding:2px 9px}.foot{gap:6px;margin-top:15px}.foot .btn{font-size:14px;padding:8px 10px;min-width:94px}.foot .tools{gap:2px}.foot .plain{padding:4px;gap:3px}.opt{padding:7px 11px;font-size:14px}.controls{padding:11px 6px 14px;gap:9px}.kicker{font-size:12px}.pill{padding:3px 8px;font-size:12px}.how .icon{width:18px}.chip .halo{opacity:.28}.play .ask{font-size:14px}.energy{font-size:14px}h1{font-size:24px}.under{font-size:11px}.small{font-size:12px}}@media(max-width:420px){.foot .plain .icon{display:none}.foot .tools{gap:5px}.legend{gap:10px}.bar .btn{gap:4px}.brand{font-size:17px}.legend span{gap:4px}.lead{line-height:1.65}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.spark{display:none}}
+/* 目录跟随阅读，窄屏保留顶部的章节入口 */
+aside.card{position:sticky;top:16px;max-height:calc(100dvh - 32px);overflow-y:auto;scrollbar-width:thin}
+#stage{min-width:0}
+article{scroll-margin-top:22px}
+article:focus{outline:none}
+.connector{display:flex;align-items:center;justify-content:center;gap:9px;color:var(--green);font-size:14px;height:68px;margin:auto}
+.connector .icon,.continue .icon{transform:rotate(90deg)}
+.connector:hover{color:var(--ink)}
+.connector::before,.connector::after{content:'';width:38px;border-top:2px dotted #8fa7a3}
+#nav nav button .num .icon,dialog nav button .num .icon{margin:auto}
+#reading{font-size:13px;font-weight:600;color:var(--green);gap:5px}
+#reading svg{transform:rotate(90deg);width:16px}
+.chapter-top{margin:0 3px 13px;display:flex;align-items:center;justify-content:space-between;font-size:14px;color:#50656a}
+.chapter-top strong{color:var(--ink)}
+.question{padding:23px 0 18px;border-top:1px dashed #b7c6c0;scroll-margin-top:68px}
+.question h3{font-size:18px;line-height:1.7;margin:8px 0}
+.question .ans{margin-bottom:0}
+.question .foot{margin:16px 0 4px}
+#report{scroll-margin-top:70px}
+#report:empty{display:none}
+#report .score{margin:8px 0}
+#report .review{padding:10px 0}
+
+@media(min-width:781px) and (max-height:805px){aside .cover{height:107px}aside .cover svg{height:100%}.sidebody{padding-top:12px;padding-bottom:12px}nav button{padding:6px 8px}.progress{margin-bottom:10px}}
+@media(min-width:781px) and (max-height:675px){aside .cover{display:none}nav button{padding:4px 7px}.sidebody h2{margin-bottom:5px}}
+@media(max-width:780px){.mobile.row{position:sticky;top:0;z-index:4;background:#f7f6ed;margin:0 -2px 10px;padding:10px 5px;border-bottom:1px solid #d5dfd6}main{padding-top:2px}.chapter-top{font-size:12px}.connector{height:54px;font-size:13px}article{scroll-margin-top:59px}.question h3{font-size:16px}#reading{font-size:12px}.question .ans button{font-size:14px}.question{padding:17px 0}}
+/* 期末讲义 */
+.chapter-top{flex-wrap:wrap;gap:5px}
+.chapter-top small{display:block;font-size:13px}
+.chapter-top button{color:var(--green)}
+#stage article{line-height:1.8}
+#stage h1{font-size:clamp(23px,2vw,30px);margin:14px 0 12px}
+.pair,.chain,figure,.modelgrid{margin:16px 0;background:#e5f6ef;border-radius:14px;border:1px solid #aed6c8}
+.pair{display:grid;grid-template-columns:1fr 1fr;text-align:center;padding:14px 0;line-height:1.45;font-size:15px}
+.pair>div+div{border-left:1px dashed #84bba8}
+.pair svg{max-width:275px;margin:4px auto}
+.pair span{font-size:14px;color:#355652}
+.pair>div{padding:0 8px}
+.modelgrid{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;overflow:hidden}
+.modelgrid>*{padding:8px 3px}
+.modelgrid b{background:#c5ecdd}
+.modelgrid span{border-top:1px solid #bedbce}
+.chain{display:flex;justify-content:space-evenly;text-align:center;align-items:center;padding:14px 5px;gap:4px}
+.chain b,.focus b,.result b,.tryit summary{color:#006552}
+figure{padding:10px 12px;text-align:center}
+figure svg{max-width:545px;margin:auto}
+figcaption{font-size:13px;color:#425c5b}
+.focus,.worked,.tryit{font-size:16px;line-height:1.8}
+.focus{padding:15px 19px;background:#fff5cd;border-radius:13px;margin:20px 0 22px}
+.tagrow{display:flex;align-items:center;flex-wrap:wrap;gap:9px;margin:0 0 7px}
+.tagrow span{font-size:13px;background:#ffde69;border-radius:6px;padding:1px 9px;font-weight:bold}
+.tagrow small{color:#536765;margin-left:auto}
+.focus p+p{margin-top:6px}
+.problem{font-weight:600}
+.worked h4{margin:14px 0 5px;font-size:16px;color:#056851}
+.worked ol{margin:0;padding:0;list-style:none;counter-reset:lines}
+.worked li{counter-increment:lines;margin:7px 0;padding-left:34px;position:relative}
+.worked li::before{content:counter(lines);position:absolute;left:0;top:3px;text-align:center;background:#dcf2e9;color:var(--green);font:bold 15px/23px Consolas;width:23px;border-radius:50%}
+.result{margin-top:14px;background:#e5f6ee;padding:10px 15px;border-radius:9px}
+.trap{font-size:15px;margin-top:9px}
+.trap b{color:#a34216}
+.tryit{border-top:1px dashed #b3c9c1;margin-top:20px;padding:16px 0}
+.tryit h3{font-size:17px;margin-bottom:4px}
+summary{cursor:pointer;font-weight:700}
+.tryit summary{font-size:15px;margin:7px 0 0}
+.optional{background:#eff4f0;border-radius:13px;padding:11px 16px}
+.optional summary{display:flex;align-items:center;gap:8px;font-size:15px}
+.optional summary:after{margin-left:auto;content:'＋'}
+.optional[open] summary:after{content:'−'}
+.optional .game{margin:12px 0}
+.read svg{transform:rotate(90deg)}
+.game .top{margin-top:14px}
+.game .lead{font-size:15px;margin-top:6px}
+@media(max-width:780px){.focus,.worked,.tryit,.trap{font-size:14px}.pair,.pair span,.modelgrid,.chain{font-size:13px}.pair{padding:10px 0}.pair>div{padding:0 4px}.chapter-top small{font-size:12px}.chapter-top{margin-bottom:12px}#stage h1{font-size:22px}.focus{padding:12px}.tagrow{gap:5px}.tagrow span{font-size:12px;padding:1px 6px}.optional{padding:9px 8px}.optional summary{font-size:13px;gap:4px}.chain b{display:block}.chain br{display:none}.studyfoot .plain .icon{display:block}.worked li{padding-left:28px}.worked li:before{top:1px}.pair svg{margin:6px auto}.chain span{flex:1}figcaption{font-size:12px}.modelgrid>*{font-size:12px}.chapter-top strong{font-size:14px}}
+.course,.pager{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.course{margin:17px auto 0;width:min(1180px,94%);display:grid;grid-template-columns:repeat(8,1fr)}.course a,.pager a,.link{color:var(--ink);text-decoration:none;font-weight:700}.course a{border:1px solid #b5c9c1;background:#fffef9;padding:7px 3px;border-radius:10px;text-align:center;font-size:14px}.course a[aria-current],.course a:hover{background:var(--sun);box-shadow:0 2px;border:2px solid;padding:6px 2px}.course a:last-child:not([aria-current]){background:var(--teal)}.pager{margin:25px 0;justify-content:space-between}.link,.note a,.recap a,#report a{color:#06735e;text-underline-offset:4px;font-weight:bold}.demo{padding:12px}.demo input{display:block;width:100%;margin:17px 0;accent-color:#087964}.demo label{display:block;margin-top:12px}.demo output{font-weight:700}.recap{padding:16px 0;border-bottom:1px dashed #a7c2b6}.recap h3{font-size:17px}.recap p{margin:6px 0}.recap summary,.recap a{font-size:14px}.recap summary{color:var(--green)}.recap a{display:inline-block;margin-right:14px}.top .small{white-space:nowrap}main{padding-top:22px}.chapter-top small{width:100%}.tagrow h3{font-size:17px}.sidebody h2{font-size:17px}.score{overflow-wrap:anywhere}#nav .num{flex-shrink:0}.bands{grid-template-columns:repeat(auto-fit,minmax(5px,1fr))}figure svg text{font-family:"Microsoft YaHei",sans-serif}.review.row{flex-wrap:wrap}.review.row a{font-size:14px}
+@media(max-width:960px){.course{grid-template-columns:repeat(4,1fr);gap:6px;margin-top:12px}.course a{font-size:13px}main{padding-top:15px}.pager a{font-size:13px;padding:8px}.top{gap:5px}.recap{font-size:14px}figure{padding:8px 3px}.recap h3{font-size:16px}.row.mobile{gap:4px;flex-wrap:wrap}.sidebody h2{font-size:16px}}
+@media(max-width:420px){.course a{font-size:12px}.course{gap:4px}.foot{flex-wrap:wrap}.mobile.row{font-size:13px}.studyfoot .btn{min-width:auto}.tagrow h3{font-size:15px}}
+.hands{margin:14px 0;padding:15px 18px;border-radius:15px;background:#e5f6ef;border:1px solid #a9d4c3;line-height:1.6}.hands .introline,.trybar,.checkline,.manip{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.hands .introline{font-size:15px;font-weight:700;gap:8px}.hands .introline b{background:#087964;color:white;border-radius:8px;padding:3px 10px;display:inline-flex;align-items:center;gap:6px;font-size:13px}.hands .introline .icon{width:16px;height:17px}.hands .introline button,.trybar button{margin-left:auto;color:#28645b;font-size:13px;padding:4px}.hands .diagram{max-width:555px;margin:10px auto 6px}.hands .diagram svg{max-height:218px}.hands .msg,.response{margin-top:8px;font-size:14px;font-weight:600;color:#286157}.hands .msg{text-align:center}.hands .msg.fail,.response.fail{color:#a34216}.hands .msg.win,.response.win{color:#00694e}.hands .hot{cursor:pointer;outline:none}.hands .hot rect{fill:#fffef7;stroke:#355c56;stroke-width:1.7}.hands .hot:hover rect,.hands .hot:focus-visible rect{fill:#ffec9b;stroke-width:3}.hands .hot.hit rect{fill:#a4ebc7}.hands .hot.miss rect{fill:#ffd4bc}.hands .hot text{pointer-events:none}.manip{justify-content:center;margin:8px 0 2px}.pulsebtn,.checkline button{background:#fffef9;border:1.5px solid var(--ink);border-radius:10px;box-shadow:0 2px var(--ink);padding:6px 13px;min-height:38px;font-size:14px}.pulsebtn:hover,.checkline button:hover{background:#fff6ce}.pulsebtn[aria-pressed=true],.checkline button.confirm{background:#ffdf6c}.checkline .right{background:#a5edc9}.checkline .miss{background:#ffdccd}.checkline{margin:12px 0 5px}.checkline input{width:126px;min-width:0;border:1.5px solid #819f96;background:white;border-radius:9px;padding:6px 10px;font-size:16px}.trybar{justify-content:space-between}.trybar h3{display:flex;gap:7px;align-items:center}.trybar h3:before{content:"";width:5px;height:17px;border-radius:6px;background:#0b977a}.tryit .response:empty{display:none}.hands input[type=range]{width:min(90%,350px);accent-color:#087964;cursor:pointer;display:block;margin:10px auto;height:24px}.hands output{font-weight:700}.hands .valuebar{display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;font-size:15px}.hands .valuebar b{color:#006c55}.hands .goal{font-size:14px;text-align:center;margin:8px 0 0}.hands .demo{padding:4px 0 0;text-align:center}.hands .demo label{margin-top:6px}.hands .demo .progress{max-width:350px;margin:6px auto 8px}.hands .demo p{font-size:14px}.hands .demo output{font-size:15px}.hands .demo input{margin:7px auto}.hands .goallabel{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:14px}.hands .goallabel strong{color:#087964}.hands .diagram svg{width:100%}.hands .diagram .board{overflow:visible}
+@media(max-width:780px){.hands{padding:12px 9px}.hands .introline{font-size:13px;gap:5px}.hands .introline b{font-size:12px;padding:3px 7px}.hands .msg,.hands .goal,.manip,.hands .valuebar,.hands .demo p{font-size:13px}.manip,.checkline{gap:7px}.pulsebtn,.checkline button{font-size:13px;padding:6px 10px}.checkline input{width:105px}.hands .diagram{margin:10px auto}.trybar h3{font-size:16px}}
+[hidden]{display:none!important}
+.switchline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.modes{display:inline-flex;gap:3px;background:#e1ebe5;padding:4px;border:1.5px solid #91afa6;border-radius:14px}
+.modes a{text-decoration:none;color:#405c58;display:flex;gap:7px;align-items:center;border-radius:10px;padding:7px 16px;font-size:14px;font-weight:700;border:1.5px solid transparent}
+.modes a[aria-current]{background:var(--ink);color:#fffdf3;border-color:var(--ink);box-shadow:0 2px #729488}
+.modes a:hover:not([aria-current]){background:white}.modes .icon{width:17px;height:17px}.modes a[aria-current] .icon{color:var(--sun)}
+#resume{font-size:14px;color:var(--green)}#resume .icon{width:16px}
+.gate{margin:23px 0 5px;padding:19px;border:1.5px solid #bccfc7;border-radius:16px;background:#f2f7f3;scroll-margin-top:72px}
+.gate.cleared{background:#ebf8f1;border-color:#65ad94}.gate .gatehead{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px;color:#355952}
+.gatehead b{display:flex;align-items:center;gap:7px;color:#006655}.gatehead .icon{height:18px;width:18px}
+.gate .prompt{margin:10px 0 14px;font-weight:700;line-height:1.65;font-size:17px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.picks button{background:#fffefa;border:1.5px solid #a1bab0;padding:11px;border-radius:12px;gap:10px;justify-content:start;text-align:left;line-height:1.5;font-size:15px;min-height:52px;box-shadow:0 2px #cadbd4}
+.picks em{font:700 15px/1.5 Consolas,monospace;background:#e8f1ed;display:grid;place-items:center;width:27px;height:27px;flex:none;border-radius:8px}
+@media(hover:hover){.picks button:not(:disabled):hover{border-color:#087964;background:#fff7d6;transform:translateY(-1px)}}
+.picks button.chosen{background:#fff5c7;border-color:#876900;box-shadow:0 2px #876900}.picks button.chosen em{background:var(--sun)}
+.picks button.wrongpick{border-color:#c6714d;background:#fff1e8;color:#863c1c}.picks button.wrongpick em{background:#ffd6c4}
+.picks button.rightpick{background:#d3f4e3;border-color:#087964;color:#005d4d}.picks button.rightpick em{color:white;background:#087964}
+.picks button:disabled:not(.rightpick){opacity:.67}.judgement{margin-top:13px;font-size:15px;line-height:1.6}
+.judgement.fail{background:#fff1e4;color:#8e4024;padding:10px 13px;border-radius:9px}.judgement.pass{color:#08604d}.judgement:empty{display:none}
+.gatefoot{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.gatefoot span{font-size:13px;font-weight:600;color:#47675f;display:flex;gap:6px;align-items:center}
+.gatefoot .icon{width:16px;height:16px}.gatefoot .btn{font-size:14px;padding:7px 16px;min-height:41px}.gatefoot .plain{font-size:14px}
+nav button:disabled{color:#61756f;background:#f0f3ef;border-color:transparent}
+nav button:disabled .num{background:transparent;border-color:transparent}
+nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;font-size:13px}.gated .studyfoot{margin-top:11px;justify-content:flex-start}
+.gated .studyfoot .read{display:none}.gate details{font-size:14px;color:#056851;margin-top:10px}
+@media(max-width:780px){.switchline{margin:0 0 11px;gap:7px}.modes a{padding:6px 10px;font-size:13px;gap:4px}.gate{padding:12px 10px}.gate .prompt{font-size:15px}.gate .gatehead,.gatefoot span{font-size:12px}.picks{grid-template-columns:1fr;gap:8px}.picks button{min-height:44px;font-size:14px;padding:8px}.gatefoot .btn{flex:1;min-width:105px;padding:6px 9px}.judgement{font-size:14px}#resume{font-size:12px}.gatefoot{gap:8px}.gatefoot span{flex:1 1 125px}.gatefoot .plain{padding:4px}}
+@media(prefers-reduced-motion:no-preference){.unfold{animation:unveil .33s ease-out}@keyframes unveil{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
+.bar .home{color:#006552;text-decoration:none;white-space:nowrap;font-weight:700;font-size:14px}
+.bar .home:hover{text-decoration:underline}
+@media(max-width:500px){.bar .brand svg{display:none}.bar .tools{gap:7px}.bar{gap:4px}.bar .brand{font-size:15px}.bar .btn{padding-inline:6px}.bar .circle{padding:5px;min-height:34px}.bar .home{font-size:13px}}
+@media(max-width:360px){.bar .circle{display:none}}
+</style>
+<header><div class="bar"><div class="brand"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>模电期末速成<small>第一章 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
+<div class="course" role="navigation" aria-label="全部章节"><a href="index.html" aria-current="page" title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html"  title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html"  title="直流电源">07 直流电源</a><a href="review.html"  title="考前总复习">★ 总复习</a></div>
+<main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>半导体二极管及其应用电路</h2><div id="nav"></div></div></aside>
+<div><div class="mobile row"><button id="menu">☰　第一章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第一章 · 半导体二极管及其应用电路</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。每节有一道四选一练习，章末检测单独计分。</small></div><div id="stage"></div><div class="pager"><a class="link" href="review.html">考前总复习</a><a class="btn primary" href="chapter2.html">下一章 · 三极管 →</a></div><div class="under">第一章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/" target="_blank" rel="noopener">速成课 P1–P2 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
+<dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
+<script>
+const el=id=>document.getElementById(id), ink='#192f37', gold='#ffda55', blue='#62bbfb', red='#ff9983',green='#087964';
+const paths={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',next:'M4 12H20M13 5L20 12L13 19',arrow:'M9 5L16 12L9 19',hint:'M9 18H15M10 22H14M9 15C9 13 5 12 5 8A7 7 0 0 1 19 8C19 12 15 13 15 15Z',again:'M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10',hand:'M7 12V4A2 2 0 1 1 11 4V10V8Q13 6 15 9Q17 8 18 11Q22 10 21 15L20 19Q19 22 16 22H10L3 14Q2 10 5 11L7 13Z',check:'M4 12L10 18L21 6',off:'M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15',on:'M3 9H7L13 4V20L7 15H3ZM16 9Q19 12 16 15M19 5Q25 12 19 19',cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17'};
+const icon=n=>'<svg aria-hidden="true" class="icon '+n+'" viewBox="0 0 24 24"><path d="'+paths[n]+'"/></svg>';
+const challenge=new URLSearchParams(location.search).get('mode')==='challenge';
+const modeQuery=challenge?'?mode=challenge':'?mode=all';
+document.body.classList.toggle('gated',challenge);
+paths.lock='M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17';
+el('switchline').innerHTML='<div class="modes" role="group" aria-label="学习模式">'+['challenge','all'].map((mode,i)=>'<a href="?mode='+mode+'" '+(challenge===(i===0)?'aria-current="page"':'')+'>'+icon(i?'book':'cup')+(i?'全部展示':'闯关模式')+'</a>').join('')+'</div><button id="resume" hidden></button>';
+document.querySelectorAll('.course a,.pager a').forEach(a=>{a.href=a.getAttribute('href')+modeQuery});
+document.title=(challenge?'闯关 · ':'全部展示 · ')+document.title;
+const sv=(s,w=720,h=286,label='互动图解')=>`<svg class="board" viewBox="0 0 ${w} ${h}" aria-label="${label}" xmlns="http://www.w3.org/2000/svg" fill="${ink}">${s}</svg>`;
+const path=(d,f='none',s=ink,w=3,ext='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${ext}/>`,rect=(x,y,w,h,r,f,s=ink,sw=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}"/>`,circ=(x,y,r,f,s=ink,w=3)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,txt=(x,y,t,size=21,c=ink,weight=750)=>`<text x="${x}" y="${y}" fill="${c}" font-weight="${weight}" font-size="${size}" text-anchor="middle">${t}</text>`,g=(x,y,s,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">${s}</g>`;
+// 章首插图和粒子使用同一套图形
+function face(x,y,r,c,s='−',smile=true){
+ return g(x,y,circ(0,3,29,'#192f37')+circ(0,0,29,c)+path('M-19 -12 Q-14 -21 -4 -22','none','#ffffffaa',5)+circ(-10,-1,3.2,ink,ink,1)+circ(10,-1,3.2,ink,ink,1)+path(smile?'M-5 6 Q0 13 5 6':'M-5 9 Q0 3 5 9','none',ink,2.7)+circ(21,-21,12,'#fffef7',ink,2.3)+txt(21,-14,s,21),r/30)
+}
+function robot(){
+return path('M-26 20Q-53 23 -56 35M26 20Q46 27 61 1','none',ink,9)+circ(-56,37,9,gold)+circ(61,0,9,gold)+rect(-29,9,58,42,14,gold)+path('M0 -32V-50')+circ(0,-51,7,red)+rect(-51,-21,102,29,10,'#f5b73e')+rect(-43,-35,86,59,19,'#fffef6')+rect(-34,-25,68,39,15,ink)+rect(-21,-15,7,13,3,'#8cf6dc','none')+rect(14,-15,7,13,3,'#8cf6dc','none')+path('M-6 2Q0 9 6 2','none','#8cf6dc',3)+path('M4 28L-7 39H0L-3 48L8 36H1Z',ink,ink,1)+rect(-30,46,21,10,5,ink)+rect(9,46,21,10,5,ink)
+}
+const star=(x,y,r=1)=>g(x,y,path('M0 -12Q2 -2 11 0Q2 2 0 12Q-2 2 -11 0Q-2 -2 0 -12Z',gold,ink,2),r);
+el('cover').innerHTML=sv(path('M-10 110H47L70 87H192L222 117H300M-10 124H49L74 100H178L223 138H300M213 0V23L237 46H295M-6 64H48','none','#63bcab',2)+[circ(48,64,5,'#fff','#63bcab',2),circ(213,23,4,'#fff','#63bcab',2)].join('')+'<ellipse cx="144" cy="139" rx="94" ry="8" fill="#70c7b3"/>'+star(92,66,.85)+star(241,75,.73)+star(182,24,.75)+g(142,86,'<g class="float">'+robot()+'</g>',.91)+face(51,105,23,blue)+face(232,111,21,red,'+')+path('M251 9L224 34H239L231 53L262 23H246Z',gold,ink,2.5),280,155,'电路游乐场机器人和两位载流子')+'<span class="ch">第 01 章</span>';
+const lessons=[
+['寻找多数载流子','哪种小球是硅片里的主力？','能在材料里移动、搬运电荷的叫<b>载流子</b>。自由电子带负电，电子留下的空位叫空穴，表现得像正电荷。<strong>N 型电子多，P 型空穴多</strong>，数量更多的那种叫「多子」。','点出这块 N 型硅片里所有的多子。再点一下可以取消，选好后点「检查答案」。','N 型的多子带负电。看看小球头顶的符号，别漏掉角落里的。','图中只画出一部分能移动的电荷，数量用于示意。在纯净的硅里，电子受热离开原来的位置，就留下一只空穴。自由电子和空穴成对产生，也能复合消失。掺入少量五价元素，硅中自由电子变多，形成 N 型。掺入三价元素，空穴变多，形成 P 型。两种材料整体都保持电中性。','P1 · 00:00–07:40'],
+['接通 PN 结','让电流穿过这扇单向门','把 P 型和 N 型接在一起，交界处就会形成<b>耗尽层</b>。它像一道门槛。<strong>P 端接正、N 端接负</strong>时，门槛降低，电流容易通过，叫正向偏置。反过来接，电流很小。','切换下方的电源极性，让中间的耗尽层变窄，点亮右侧指示灯。','先找 P 区在左还是在右，再让电源的正极接到 P 区。','交界处的电子和空穴会从多的地方向少的地方扩散、复合，留下不能移动的离子，形成内电场。内电场从 N 区指向 P 区，推动载流子漂移。无外加电压、达到平衡时，漂移电流与扩散电流相抵。反向偏置未击穿时，只有很小的反向电流。','P1 · 07:40–21:14'],
+['分配电压','给电阻留下刚好的电压','电源、电阻和正向连接的二极管串成一圈。二极管的 P 侧叫阳极，N 侧叫阴极。用<b>恒压降模型</b>算，硅管导通会占去 0.7 V，剩下的电压都落在电阻上。换成<b>理想模型</b>，导通压降就是 0 V。','拖动电源滑块，让电阻分到 3.0 V。点「检查答案」达标后会自动切换模型，完成第二轮。','第一轮把 3.0 V 和 0.7 V 加起来。第二轮理想管导通后像一根导线。','电压用伏（V）表示，1 V 等于 1000 毫伏（mV）。电阻 1 千欧（kΩ）等于 1000 欧姆（Ω）。先假设二极管断开，比较阳极和阴极的电位。阳极比阴极高出足够的电压，才按导通计算。导通后，本题电流等于电阻两端的电压除以电阻。例如 3 V 除以 1 kΩ 得 3 mA。0.7 V 是题设近似，真实硅管的压降会随电流和温度而变。','P2 · 00:00–06:40'],
+['拆分小信号','把微弱的振动单独找出来','给二极管加一份稳定的直流，再叠上一点微小波动。电流用毫安（mA）表示，电阻用欧姆（Ω）表示。先看稳定时的电流，确定<b>静态工作点</b>。室温下，把 <strong>26 mV 除以静态电流</strong>，就能估算它对小波动表现出的电阻。','调节静态电流，让小信号电阻达到 13 Ω。观察曲线上工作点的移动。','毫伏除以毫安得到欧姆。想一想，26 除以几等于 13？','分析直流时，把交流电压源置零，求出稳定的电流。分析小信号时，把理想直流电压源短路，用工作点附近的切线近似曲线。这里取理想因子为 1，室温热电压约 26 mV。静态电流越大，曲线越陡，小信号电阻越小。','P2 · 06:40–13:30'],
+['修剪波形','给波形装一道天花板','<b>整流</b>能让交流电只留下一个方向。<b>限幅</b>能削掉过高的部分。本关输入经电阻接输出，硅管阳极接输出，阴极接 2 V 参考电源。输出升到 <strong>2 V + 0.7 V</strong> 时就会被限制住。','选择每段波形的处理方式，把正半周和负半周拼成正确的输出。','比 2.7 V 高的部分才要削平。低于这个上限的部分照原样通过，包括整个负半周。','半波整流时，理想二极管正向接在信号源与负载之间。正半周导通，负半周截止，负载电压为零。本关的二极管接在旁路，导通时输出被限制在参考电位加导通压降，截止时输出跟随输入。开关电路也利用导通和截止两种状态。','P2 · 13:30–20:50'],
+['稳压电源','让两种负载都能稳定工作','反向接入的<b>稳压管</b>进入稳压区后，可以把输出维持在 6 V。输入 12 V，串联电阻分去 6 V。流过电阻的电流先供给负载，剩下的流过稳压管，必须在 <strong>5～15 mA</strong> 内。','选一只电阻，确保轻载和重载时都在绿区。两行仪表会同时更新。','用 6000 除以电阻的欧姆数，得到总毫安数。轻载减 4，重载减 10，两个结果都要合格。','电阻越小，流过的总电流越大。轻载时，留给稳压管的电流最多，注意上限。重载时，留给稳压管的电流最少，注意下限。这里按输出为 6 V 试算，若超出范围，就不能保证稳压。稳压管最大允许功耗还限制了最大工作电流。','P2 · 20:50–27:00']
+];
+// 讲义依次给出概念、题型、审题线索和书面解法。游戏单独收在节末。
+const topics=[
+{
+ name:'半导体与载流子',title:'电子和空穴，谁是多数载流子？',
+ intro:'硅原子和邻居共用电子。一个电子受热离开原位，就留下一个空位，叫<b>空穴</b>。旁边的电子填进来，空位便移到了旁边。这样，自由电子和空穴都能传递电荷，统称为<b>载流子</b>。',
+ key:'纯硅里两者成对产生，数量相等。掺入杂质后，数量多的叫多子，少的叫少子。',
+ types:['填空题','判断题'],ask:'给出掺入的元素，要求写出半导体类型、多子和少子。也可能追问整块材料是否带电。',
+ clue:'先圈出“三价”或“五价”。硅有 4 个价电子，比 4 多一个就多出电子，少一个就留下空穴。',
+ kind:'填空题',problem:'在纯硅中掺入少量五价磷，得到 ____ 型半导体。多子为 ____，少子为 ____，整块材料呈 ____ 性。',
+ steps:['磷有 5 个价电子，其中 4 个参与成键，剩下的 1 个很容易变成自由电子。','自由电子更多，材料为 N 型。此时空穴仍然存在，只是数量较少。','磷原子失去电子后留下固定的正离子，正负电荷相抵。'],
+ answer:'N 型　／　自由电子　／　空穴　／　电中性',trap:'“N 型”说明自由电子更多。不能据此判断整块材料带负电。',
+ practice:'在硅中掺入三价硼后，哪项描述正确？',solution:'三价硼使空穴成为多子，硅中仍有少量自由电子。'
+},
+{
+ name:'PN 结与偏置',title:'两端都有电压，怎样判断正偏和反偏？',
+ intro:'把 P 型和 N 型接在一起，交界处的电子和空穴相遇并复合，使这里能自由移动的载流子变少。这个区域叫<b>耗尽层</b>。它越宽，多数载流子就越难通过。',
+ key:'正偏时耗尽层变窄，电流更容易通过。反偏且未击穿时，只有很小的反向电流。',
+ types:['判断题','简答题'],ask:'给出两端电位，判断偏置方向，再解释耗尽层宽度、内电场或电流如何变化。',
+ clue:'用 P 端电位减去 N 端电位。结果为正是正偏，为负是反偏，为零表示无外加偏压。',
+ kind:'简答题',problem:'P 端为 −1 V，N 端为 −3 V。判断偏置方向，并说明耗尽层的变化。',
+ steps:['先算差值，−1 − (−3) = +2 V。两个负号相减时要带括号。','P 端电位更高，属于正偏。外加电场与内电场方向相反，势垒降低。'],
+ answer:'正向偏置，耗尽层变窄，多数载流子更容易扩散通过。',trap:'P 端电位是负数也可能正偏。要比较两端的高低。',
+ practice:'如果 P 端和 N 端分别为 2 V 和 4 V，且未击穿，哪个方向的电流仍然存在？',solution:'2 − 4 = −2 V，属于反偏。此时仍有微小的反向电流，主要由少数载流子漂移形成。'
+},
+{
+ name:'二极管与直流计算',title:'什么时候该减去 0.7 V？',
+ intro:'二极管的 P 侧叫<b>阳极</b>，N 侧叫<b>阴极</b>。正向接入时，电流容易从阳极流向阴极。做题时用简化模型描述它，先看题干规定的导通压降。',
+ key:'电流等于电阻两端的电压除以电阻。用伏（V）除以千欧（kΩ），结果就是毫安（mA）。',
+ types:['计算题','通断判断'],ask:'给电源、电阻、二极管方向和模型，判断通断，再求支路电流或电阻两端的电压。',
+ clue:'先假设二极管断开，比较两端电位。若正向电位差超过题设导通压降，就按导通重算，并检查电流方向。',
+ kind:'计算题',problem:'电源正端依次接 2 kΩ 电阻、硅管阳极。阴极接电源负端。电源为 5.7 V，恒压降取 0.7 V。求回路电流。',
+ steps:['假设截止，电流为零，电阻就不分压。阳极比阴极高 5.7 V，超过 0.7 V，因此应导通。','硅管分去 0.7 V，电阻两端剩 5.7 − 0.7 = 5 V。','用欧姆定律，5 V ÷ 2 kΩ = 2.5 mA。方向从阳极到阴极，与假设一致。'],
+ answer:'二极管导通，电流为 2.5 mA。',trap:'只有在题目指定恒压降为 0.7 V 且二极管导通时才减 0.7 V。',
+ practice:'保持接法和数值不变，改用理想二极管，电流为多少？',solution:'理想管正向导通时压降为零。5.7 V ÷ 2 kΩ = 2.85 mA。'
+},
+{
+ name:'小信号等效电阻',title:'为什么同一只二极管会有不同的电阻？',
+ intro:'先接上稳定的直流电源，电压和电流会在曲线上确定一个位置，叫<b>静态工作点</b>。如果再叠加很小的波动，可以把附近的一小段曲线近似看成直线，用它估算电压变化会带来多大电流变化。',
+ key:'室温、理想因子取 1 时，小信号电阻约等于 26 mV 除以正向静态电流。毫伏除以毫安，得到欧姆（Ω）。',
+ types:['计算题','等效电路题'],ask:'先求静态电流，再算小信号电阻。若题目要求画交流等效电路，还要替换电源和二极管。',
+ clue:'看到“微变”“小信号”就把直流和交流分开。计算直流时令交流电压源为零，分析微小变化时将理想直流电压源短路。',
+ kind:'计算题',problem:'3.3 V 直流电源、1 kΩ 电阻与正向硅管串联。直流压降取 0.7 V，室温热电压取 26 mV，理想因子为 1。求小信号电阻。',
+ steps:['先求直流。电阻分到 3.3 − 0.7 = 2.6 V，静态电流为 2.6 V ÷ 1 kΩ = 2.6 mA。','再求微变电阻。26 mV ÷ 2.6 mA = 10 Ω。画交流等效电路时用这个电阻替代二极管。'],
+ answer:'静态电流为 2.6 mA，小信号电阻约为 10 Ω。',trap:'用 0.7 V 除以静态电流得到直流电阻。微变电阻要看工作点附近的变化。',practice:'如果静态电流减半，其他条件不变，小信号电阻会怎样变化？',solution:'电流降至 1.3 mA，电阻变为 26 mV ÷ 1.3 mA = 20 Ω，刚好加倍。'
+},
+{
+ name:'整流与限幅波形',title:'画输出波形时，哪一段要削平？',
+ intro:'<b>半波整流</b>让一个方向的电流通过，另一个方向被阻断。<b>限幅</b>只限制越过某个电平的部分。先看二极管接在电流必经的路上，还是从输出端分出去的一条支路上。',
+ key:'本例为上限幅。输入经电阻连到输出，二极管阳极接输出、阴极接固定电位。导通后，输出被限制在阴极电位加上导通压降。',
+ types:['波形作图题','区间分析题'],ask:'给出输入波形、接法与参考电位，要求标出转折点，画一周期输出，并写出最大值与最小值。',
+ clue:'先假设截止，求出这时的输出。再找出刚好能使二极管导通的输入值，按交点把波形分段。',
+ kind:'作图题',problem:'按上面的接法，输入是峰值 5 V、以 0 V 为中心的正弦波。阴极固定在 2 V，硅管压降取 0.7 V，输出端空载。画一周期输出。',
+ steps:['定界线。输出升到 2 + 0.7 = 2.7 V 就会被限制，先标出这个高度。','找交点。在上升段和下降段各找一个输入等于 2.7 V 的点，两个点之间画水平线。','补其余部分。截止时电阻中没有电流，输出跟随输入，整个负半周原样保留。'],
+ answer:'正峰削平至 2.7 V，负峰仍为 −5 V。',trap:'不要把负半周直接擦掉。只有在对应的半波整流接法下，截止时负载电压才为零。',
+ practice:'换成理想二极管串联在信号源与负载之间，阳极接输入，阴极接负载，负载另一端接地。负半周如何画？',solution:'负半周二极管截止，负载电流为零，输出沿 0 V 水平线。正半周导通，输出跟随输入。'
+},
+{
+ name:'稳压管与限流电阻',title:'选多大的电阻，才能一直稳压？',
+ intro:'把稳压管反向接在负载两端，输入端串联一个限流电阻。电阻送来的总电流分成两路，一路给负载，另一路流过稳压管。只有稳压管电流落在允许区间，才能按题设稳压值计算。',
+ key:'试算时先用输入电压减去稳压值，再除以限流电阻，得到总电流。总电流减去负载电流，才是稳压管电流。',
+ types:['范围计算题','设计题'],ask:'给出稳压值、允许电流和负载范围，判断能否稳压，或求限流电阻的取值范围。',
+ clue:'输入固定时，轻载留给稳压管的电流最多，要查上限。重载留得最少，要查下限。两个条件必须同时满足。',
+ kind:'范围计算题',problem:'输入 12 V，稳压值 6 V，稳压管允许电流为 5～15 mA，负载电流在 4～10 mA 间变化。求限流电阻的范围。',
+ steps:['重载时负载需要 10 mA，稳压管至少要 5 mA。总电流至少为 15 mA，电阻最多为 6 V ÷ 0.015 A = 400 Ω。','轻载时负载只要 4 mA，稳压管最多承受 15 mA。总电流最多为 19 mA，电阻至少为 6 V ÷ 0.019 A ≈ 315.79 Ω。','取两个条件的交集。若只取整数欧姆，下限向上取整到 316 Ω。'],
+ answer:'取整数时为 316～400 Ω，例如 360 Ω。',trap:'用伏除以安得到欧姆。15 mA 要先写成 0.015 A，不能直接当成 15 A。',practice:'如果换成 300 Ω，轻载和重载时都能稳压吗？',solution:'不能。总电流为 20 mA。轻载时稳压管分到 16 mA，超过 15 mA 上限。即便重载时合格，这个电阻也不能选。'
+}
+];
+function studyFigure(i){
+ if(i===0||i===1){
+  return '<div class="pair">'+[0,1].map(j=>{
+   let drawing='',heading,sub;
+   if(i===0){
+    heading=j?'P 型 · 掺三价元素':'N 型 · 掺五价元素';
+    sub=j?'空穴多，电子少':'电子多，空穴少';
+    for(let k=0;k<5;k++){
+     const hole=j?k!==3:k===3;
+     drawing+=face(36+56*k,38,20,hole?red:blue,hole?'+':'−')
+    }
+   }else{
+    heading=j?'反偏 · P 端电位低':'正偏 · P 端电位高';
+    sub=j?'耗尽层变宽，电流很小':'耗尽层变窄，电流更容易通过';
+    const w=j?80:22;
+    drawing=rect(34,12,228,50,8,red,ink,2)+rect(148,12,114,50,8,blue,ink,2)+rect(148-w/2,12,w,50,0,'#fffce2',ink,2)+txt(71,44,'P')+txt(225,44,'N')+txt(15,44,j?'−':'+',24)+txt(282,44,j?'+':'−',24)
+   }
+   return '<div><b>'+heading+'</b>'+sv(drawing,296,72,sub)+'<span>'+sub+'</span></div>'
+  }).join('')+'</div>'
+ }
+ if(i===2)return '<div class="modelgrid"><b>题设模型</b><b>导通时</b><b>截止时</b><span>理想模型</span><span>压降 0 V</span><span>电流为零</span><span>恒压降模型</span><span>扣除题设压降</span><span>电流为零</span></div>';
+ if(i===3)return '<div class="chain"><span>静态电流 <b>1 mA</b><br>约 26 Ω</span>→<span>电流加倍至 <b>2 mA</b><br>约 13 Ω</span>→<span>再加倍至 <b>4 mA</b><br>约 6.5 Ω</span></div>';
+ if(i===4){
+  let lines=path('M60 12V190M47 101H592M585 96L592 101L585 106','none',ink,2)+txt(557,90,'时间',16)+txt(28,32,'5 V',16)+txt(28,66,'2.7 V',16)+txt(28,108,'0 V',16)+txt(28,183,'−5 V',16)+path('M59 60.5H573','none','#a0541a',2,'stroke-dasharray="5 6"');
+  let src='',cut='';
+  for(let n=0;n<=360;n++){let x=60+n*1.38,y=101-75*Math.sin(n*Math.PI/180);src+=(n?'L':'M')+x+' '+y;cut+=(n?'L':'M')+x+' '+Math.max(y,60.5)}
+  lines+=path(src,'none','#7a8996',3,'stroke-dasharray="6 6"')+path(cut,'none',green,4);
+  for(let x of [105.1,263.3])lines+=circ(x,60.5,5,gold,ink,1.5);
+  return '<figure>'+sv(lines,610,202,'输入波形超过 2.7 V 的部分被削平，负半周保留')+'<figcaption>上限幅示意 · 灰虚线是输入，绿实线是输出。两者重合处只看到绿线。</figcaption></figure>'
+ }
+ return '<div class="chain"><span>限流电阻<br><b>总电流</b></span>＝<span>负载支路<br><b>负载电流</b></span>＋<span>稳压管支路<br><b>稳压管电流</b></span></div>'
+}
+function hands(title,content,reset="resetHands()"){
+ return '<section class="hands"><div class="introline"><b>'+icon('hand')+'动手试试</b><span>'+title+'</span><button type="button" onclick="'+reset+'">重来 ↻</button></div>'+content+'</section>'
+}
+function announce(str,state=''){let e=el('instant');e.textContent=str;e.className='msg '+state;if(state==='win')tone(true)}
+function buttons(labels){return '<div class="manip">'+labels.map((a,i)=>'<button class="pulsebtn" onclick="tryHands('+i+')" aria-pressed="false">'+a+'</button>').join('')+'</div>'}
+function highlight(i){document.querySelectorAll('#unit1 .pulsebtn').forEach((b,j)=>b.setAttribute('aria-pressed',String(j===i)))}
+function board(body,info){return hands(task,body+'<div class="msg" id="instant" role="status">'+info+'</div>')}
+function resetHands(){el('experiment').innerHTML=makeHands();initHands()}
+
+const task='换一种掺杂，看看谁变多';
+function makeHands(){return board('<div class="diagram" id="charge"></div>'+buttons(['掺五价磷','掺三价硼']),'选一种元素，让空穴成为多数载流子。')}
+function initHands(){showCharges(0)}
+function showCharges(j){highlight(j);el('charge').innerHTML=sv(Array.from({length:8},(_,k)=>{let hole=j?k!==5:k===2;return face(30+k*55,41,20,hole?red:blue,hole?'+':'−')}).join('')+txt(222,99,j?'P 型 · 空穴多，电子少':'N 型 · 电子多，空穴少',18),444,108,'掺杂后的载流子比例示意')}
+function tryHands(j){showCharges(j);announce(j?'✓ 三价硼少一个价电子，留下的空穴成为多子。':'五价磷多一个价电子。试试另一种掺杂。',j?'win':'')}
+const practiceSet=[
+ {
+  "choices": [
+   "只有空穴，没有自由电子",
+   "电子为主，空穴为少数",
+   "空穴为主，仍有少量电子",
+   "电子和空穴一样多"
+  ],
+  "correct": 2,
+  "hints": [
+   "“多数”不代表“全部”，热激发仍能产生电子。",
+   "三价硼比硅少一个价电子，想想共价键缺什么。",
+   "",
+   "数量相等一般对应未掺杂的本征半导体。"
+  ]
+ },
+ {
+  "choices": [
+   "从 P 端到 N 端的微小电流",
+   "从 N 端到 P 端的微小电流",
+   "完全没有电流",
+   "从 N 端到 P 端的大电流"
+  ],
+  "correct": 1,
+  "hints": [
+   "注意这里问的是电流方向，先看哪一端电位更高。",
+   "",
+   "只有理想模型才把反向电流忽略为零。",
+   "题干说明尚未击穿，反向电流由少数载流子贡献。"
+  ]
+ },
+ {
+  "choices": [
+   "2.50 mA",
+   "5.70 mA",
+   "3.20 mA",
+   "2.85 mA"
+  ],
+  "correct": 3,
+  "hints": [
+   "这里已换成理想管，不能再扣 0.7 V。",
+   "电阻是 2 kΩ，记得把电压除以电阻。",
+   "正向压降不应加到电源上。理想管的压降是多少？",
+   ""
+  ]
+ },
+ {
+  "choices": [
+   "20 Ω，变成两倍",
+   "5 Ω，变成一半",
+   "10 Ω，保持不变",
+   "约 538 Ω，变成原来的几十倍"
+  ],
+  "correct": 0,
+  "hints": [
+   "",
+   "静态电流在分母，电流减小会让商增大。",
+   "小信号电阻会随直流工作点移动。",
+   "你算的是直流电阻，小信号模型的分子要用热电压。"
+  ]
+ },
+ {
+  "choices": [
+   "沿着 0 V 水平线",
+   "照搬输入的负半周",
+   "把负半周翻到正侧",
+   "钳在 −0.7 V"
+  ],
+  "correct": 0,
+  "hints": [
+   "",
+   "输入为负时，阳极电位能高于阴极吗？",
+   "只有单只串联管，没有全桥的另一条电流通路。",
+   "这是理想二极管的串联整流电路，先判断负载电流。"
+  ]
+ },
+ {
+  "choices": [
+   "轻载、重载都符合",
+   "只有轻载时符合要求",
+   "只有重载时符合要求",
+   "两种负载都超出范围"
+  ],
+  "correct": 2,
+  "hints": [
+   "轻载时分给稳压管的电流更多，要查上限。",
+   "限流电阻电流固定时，负载越轻，稳压管承担的电流越大。",
+   "",
+   "重载时要从总电流中扣掉负载电流再比较。"
+  ]
+ }
+];
+const chosen=[],mistake=[],solved=[];
+function openAt(i){return !challenge||i<=read.length}
+function quick(i){
+const q=practiceSet[i],t=topics[i],passed=challenge?read.includes(i):solved[i],selected=passed?q.correct:chosen[i],miss=mistake[i];
+const msg=passed?'<b>答对了！</b> '+t.solution:miss!=null?'<b>再想一想　</b>'+q.hints[miss]:'';
+const label=i===5?'章末检测':'第 '+(i+2)+' 节';
+const picks=q.choices.map((ans,k)=>{
+ let state=passed&&k===q.correct?'rightpick':miss===k?'wrongpick':selected===k?'chosen':'';
+ return '<button class="'+state+'" aria-pressed="'+(selected===k)+'" '+(passed?'disabled':'')+' onclick="selectPick('+i+','+k+')"><em>'+('ABCD'[k])+'</em>'+ans+'</button>'
+}).join('');
+let action='<button class="btn primary confirm" onclick="checkGate('+i+')" '+(selected==null||miss===selected?'disabled':'')+'>确认答案 '+icon('check')+'</button>';
+if(passed)action=challenge?'<button class="btn primary advance" onclick="go('+(i+1)+')">继续学习 '+icon('next')+'</button>':'<button class="plain" onclick="resetGate('+i+')">再练一次 ↻</button>';
+return '<section class="gate '+(passed?'cleared':'')+'" id="practice'+i+'" tabindex="-1"><div class="gatehead"><b>'+icon(passed?'check':challenge?'cup':'hint')+(challenge?'第 0'+(i+1)+' 关':'随堂练习')+'</b><span>'+(passed?(challenge?'已过关':'已答对'):'单选 · 4 选 1')+'</span></div><h3 class="prompt">'+t.practice+'</h3><div class="picks">'+picks+'</div><div tabindex="-1" role="status" class="judgement '+(passed?'pass':miss!=null?'fail':'')+'">'+msg+'</div><div class="gatefoot"><span>'+(challenge?icon(passed?'check':'lock')+(passed?'已解锁':'答对解锁')+' · '+label:passed?'不计入章末成绩':'选好后确认，可重试')+'</span>'+action+'</div>'+(!challenge&&!passed?'<details><summary>查看解答</summary><p>'+t.solution+'</p></details>':'')+'</section>'
+}
+function selectPick(i,k){
+ if(!openAt(i)||solved[i]||challenge&&read.includes(i))return;
+ chosen[i]=k;
+ let box=el('practice'+i);
+ box.querySelectorAll('.picks button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(k===j));b.classList.toggle('chosen',k===j&&mistake[i]!==k)});
+ box.querySelector('.confirm').disabled=k===mistake[i];tone()
+}
+function resetGate(i){
+ if(challenge)return;
+ solved[i]=false;mistake[i]=chosen[i]=null;
+ el('practice'+i).outerHTML=quick(i);el('practice'+i).querySelector('button').focus({preventScroll:true})
+}
+function checkGate(i){
+ if(!openAt(i)||solved[i]||challenge&&i!==read.length||chosen[i]==null)return;
+ const ok=chosen[i]===practiceSet[i].correct;
+ if(ok){
+  solved[i]=true;mistake[i]=null;
+  if(challenge){read.push(i);reveal();nav();sections[i+1].classList.add('unfold')}
+ }else mistake[i]=chosen[i];
+ el('practice'+i).outerHTML=quick(i);
+ const box=el('practice'+i),message=box.querySelector('.judgement');
+ message.focus({preventScroll:true});
+ if(box.getBoundingClientRect().bottom>innerHeight-10)box.scrollIntoView({block:'end',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+ if(ok&&challenge&&i===5)yay();else tone(ok)
+}
+function reveal(){
+ sections.forEach((node,i)=>{
+  node.hidden=!openAt(i);
+  if(i)node.previousElementSibling.hidden=node.hidden;
+ });
+ document.querySelector('.pager').hidden=challenge&&read.length<6;
+ const resume=el('resume');
+ resume.hidden=!challenge||read.length===0;
+ resume.innerHTML=(read.length===6?'去章末检测':'继续第 '+(read.length+1)+' 关')+icon('next');
+ resume.onclick=()=>go(read.length)
+}
+function study(i){
+ const t=topics[i];
+ return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">${lessons[i][6].split(' · ')[0]}</span></div>
+ <h1>${t.title}</h1><p class="lead">${t.intro}</p>
+ ${i===0?'<div id="experiment">'+makeHands()+'</div>':studyFigure(i)}
+ <p class="lead">${t.key}</p>
+ <section class="focus"><div class="tagrow"><h3>可能怎么考</h3>${t.types.map(k=>'<span>'+k+'</span>').join('')}</div>
+ <p>${t.ask}</p><p><b>审题要点　</b>${t.clue}</p></section>
+ <section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
+ <p class="problem">${t.problem}</p><h4>解题步骤</h4><ol>${t.steps.map(s=>'<li>'+s+'</li>').join('')}</ol>
+ <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>
+ <details class="optional"><summary>${icon('hand')} 选做互动 · ${lessons[i][0]} <span class="small">${done.includes(i)?'已完成':''}</span></summary><div class="game"></div></details>
+ ${quick(i)}
+ <div class="foot studyfoot"><button class="plain" onclick="show(topics[${i}].name,note(${i}))">${icon('book')}补充讲义</button><button class="btn read" onclick="markRead(${i})"></button></div>`
+}
+function markRead(i){
+ if(challenge){go(i+1);return}
+ if(!read.includes(i))read.push(i);
+ refreshRead();nav();go(i+1)
+}
+function refreshRead(){
+ document.querySelectorAll('.read').forEach((button,i)=>{
+  button.innerHTML=(read.includes(i)?'已学 · ':'学完了，')+(i===5?'去检测':'下一节')+icon('next')
+ })
+}
+function outline(){
+ show('第一章 · 题型速查','<p class="small">按速成课内容整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
+}
+let step=0, done=[],read=[],results=[],locked=Array(6).fill(false),complete=false,aud,enabled=false;
+try{let save=JSON.parse(localStorage.getItem((challenge?'modian-gate-1':'diodeArcade1')));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=save.locked??locked.map((_,i)=>complete||i<save.cur||(i===save.cur&&save.submitted));complete=locked.every(Boolean)}}catch{}
+function saveProgress(){try{localStorage.setItem((challenge?'modian-gate-1':'diodeArcade1'),JSON.stringify({read,done,results,locked,complete}))}catch{}}
+function tone(win=false){if(!enabled||!window.AudioContext)return;aud??=new AudioContext();(win?[523,659,784]:[440]).forEach((hz,i)=>{let o=aud.createOscillator(),v=aud.createGain(),t=aud.currentTime+i*.095;o.frequency.value=hz;o.connect(v).connect(aud.destination);v.gain.setValueAtTime(.045,t);v.gain.exponentialRampToValueAtTime(.0001,t+.22);o.start(t);o.stop(t+.23)})}
+function yay(){tone(true);for(let i=0;i<25;i++){let a=document.createElement('i');a.className='spark';a.style.cssText='left:'+Math.random()*100+'%;background:'+[blue,red,green,gold][i%4]+';animation-delay:'+Math.random()*.35+'s';document.body.append(a);setTimeout(()=>a.remove(),1800)}}
+function show(title,content){el('mt').textContent=title;el('body').innerHTML=content;el('modal').showModal();el('modal').scrollTop=0}
+// 只有按下和点击都在遮罩上才关闭，避免拖选讲义内容时误关。
+{
+ const dialog=el('modal');
+ let startedOutside=false;
+ function onBackdrop(event){
+  if(event.target!==dialog)return false;
+  const rect=dialog.getBoundingClientRect();
+  return event.clientX<rect.left || event.clientX>=rect.right || event.clientY<rect.top || event.clientY>=rect.bottom;
+ }
+ dialog.addEventListener('pointerdown',event=>{startedOutside=onBackdrop(event)});
+ dialog.addEventListener('click',event=>{
+  if(startedOutside && onBackdrop(event))dialog.close();
+  startedOutside=false;
+ });
+}
+el('sound').innerHTML=icon('off');el('sound').onclick=()=>{enabled=!enabled;el('sound').innerHTML=icon(enabled?'on':'off');el('sound').setAttribute('aria-label',enabled?'关闭音效':'开启音效');tone()};
+el('book').innerHTML=icon('book')+'复习手册';
+function note(i){let a=lessons[i],p=i<2?1:2;return `<div class="note"><div class="small">${a[6]} · 课件位置约略</div><p>${a[2]}</p><p style="margin:12px 0">${a[5]}</p><a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=${p}&t=${[0,460,0,400,810,1250][i]}" target="_blank" rel="noopener">回看这段速成课 ↗</a></div>`}
+el('book').onclick=()=>show('第一章 · 复习手册','<p class="small">根据速成课课件整理，练习为原创，未对照本校试卷。点击标题展开。</p>'+lessons.slice(0,challenge?read.length+1:6).map((a,i)=>`<details class="review" ${step===i?'open':''}><summary style="cursor:pointer;font-weight:bold">0${i+1}　${topics[i].name}</summary>${note(i)}</details>`).join('')+'<details class="review"><summary style="cursor:pointer;font-weight:bold">补充　容易混淆的考点</summary><div class="note">结电容来自耗尽层两侧电荷随电压变化，反偏时尤其明显。扩散电容来自注入的少数载流子随电压变化，正偏时尤其明显。<br><br>二极管选型时，最大整流电流看长期允许的正向平均电流，最大反向工作电压看允许承受的反向电压。反向电流一般随温度上升而增大。工作频率过高，结电容等因素会影响开关。<br><br>稳压管的动态电阻是稳压区内电压变化量除以电流变化量。这个值越小，相同电流变化引起的电压波动越小。</div></details>');
+function nav(){
+const n=read.length;
+el('mprogress').textContent=(step<6?'第 '+(step+1)+' 节':'章末检测')+(challenge?' · 已过 ':' · 已学 ')+n+'/6';
+el('nav').innerHTML='<div class="row small" style="margin:0 4px"><span>'+(challenge?'本章已过关':'讲义学习进度')+'</span><span>'+n+' / 6</span></div><div class="progress"><div style="width:'+100*n/6+'%"></div></div><nav>'+units.map((a,i)=>{
+const available=openAt(i),won=read.includes(i)||i===6&&complete;
+return '<button '+(available?'onclick="go('+i+')"':'disabled title="通过前一关解锁"')+' aria-current="'+(i===step?'location':'false')+'" class="'+(i===step?'on':'')+'"><span class="num mono '+(won?'won':'')+'">'+(!available?icon('lock'):won?icon('check'):i===6?icon('cup'):'0'+(i+1))+'</span>'+a+(i===step?icon('arrow'):'')+'</button>'
+}).join('')+'</nav>';
+saveProgress()
+}
+el('menu').onclick=()=>show('第一章 · 章节目录',el('nav').innerHTML);
+const zap='<svg viewBox="0 0 24 28"><path d="M15 1L2 17H11L9 27L22 10H13Z" stroke="#192f37" stroke-linejoin="round" stroke-width="2" fill="#ffda55"/></svg>';
+// 每一关独立维护操作、提示和反馈，滚动只改变目录的高亮。
+function createLesson(step,root){
+ const part=name=>root.querySelector('[data-part="'+name+'"]');
+ let state;
+ function reset(){
+ const i=step;
+ state={chosen:[],forward:false,model:0,volt:20,current:1,pos:-1,neg:-1,r:240,win:false};
+ let a=lessons[i];
+ root.innerHTML=`<div class="top"><b>${a[1]}</b><div class="energy">${zap}${done.includes(step)?'已通过':' +1'}</div></div><p class="lead">${a[2]}</p><div class="how">${icon('hand')}<b>怎么玩</b><span data-part="action">${a[3]}</span></div>
+ <div class="play"><div class="row playtop"><div class="counter" data-part="count"></div><button class="plain" onclick="games[${step}].reset()">${icon('again')}重置</button></div><div data-part="drawing"></div><div data-part="ctrl"></div></div>
+ <div class="tip" data-part="tip"></div><div role="status" data-part="msg" class="feedback"></div><div class="foot"><div class="tools"><button class="plain" onclick="games[${step}].hint()">${icon('hint')}看提示</button><button class="plain" onclick="show(lessons[${step}][0],note(${step}))">${icon('book')}知识卡</button></div><button data-part="check" class="btn primary" onclick="games[${step}].check()">检查答案 ${icon('next')}</button></div>`;
+ render();
+}
+function hint(){part('tip').textContent=part('tip').textContent?'':lessons[step][4]}
+function change(key,v){if(state.win)return;state[key]=v;if(key==='volt'||key==='current')part('meter').value=v;part('msg').innerHTML='';render(key==='volt'||key==='current');if(key!=='volt'&&key!=='current')tone()}
+function choose(i){let a=state.chosen;change('chosen',a.includes(i)?a.filter(k=>k!==i):a.concat(i))}
+function opt(key,v,label){const sel=state[key]===v;return `<button aria-pressed="${sel}" class="opt ${sel?'sel':''}" onclick="games[${step}].change('${key}',${v})">${label}</button>`}
+function slider(key,min,max){return `<button class="opt" aria-label="减小" onclick="games[${step}].change('${key}',Math.max(${min},+this.parentNode.querySelector('input').value-1))">−</button><input aria-label="${key==='volt'?'电源电压，单位为十分之一伏':'静态电流，单位为毫安'}" data-part="meter" type="range" min="${min}" max="${max}" step="1" value="${state[key]}" class="range" oninput="games[${step}].change('${key}',+this.value)"><button class="opt" aria-label="增大" onclick="games[${step}].change('${key}',Math.min(${max},+this.parentNode.querySelector('input').value+1))">＋</button>`}
+const particles=[0,1,0,0,1,0,0,1,0,0];
+function silicon(){
+ let s=rect(49,44,622,216,26,'#559f91')+rect(49,33,622,216,26,'#fffbec');
+ for(let i=0;i<10;i++){let x=95+59*i;s+=path('M'+x+' 33v-14M'+x+' 260v14','none',ink,12)+path('M'+x+' 31v-11M'+x+' 263v10','none','#f6c351',7)}
+ for(let i=0;i<5;i++){let y=64+38*i;s+=path('M49 '+y+'h-18M671 '+y+'h18','none',ink,12)+path('M46 '+y+'h-14M674 '+y+'h14','none','#f6c351',7)}
+ for(let i=0;i<4;i++)s+=circ(i%2?652:68,i<2?53:228,5,'#b4d6c7',ink,2);
+ for(let i=0;i<4;i++){let x=180+120*i,y=141;s+=path(`M${x-60} ${y-49}l60 49 60 -49M${x-60} ${y+49}l60 -49 60 49`,'none','#d8daca',3)+g(x,y,path('M0 -13L13 0L0 13L-13 0Z','#dbebdf','#79958c',2))}
+ particles.forEach((hole,i)=>{let x=120+i%5*120,y=i<5?91:190,sel=state.chosen.includes(i);
+ s+=g(x,y,`<g tabindex="0" role="button" aria-label="${hole?'空穴':'自由电子'} ${i+1}" aria-pressed="${sel}" class="chip" onclick="games[${step}].choose(${i})" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();games[${step}].choose(${i});document.querySelectorAll('.chip')[${i}].focus()}"><circle r="47" fill="transparent"/><circle class="halo" r="43" fill="#ffda55"/>${sel?circ(0,0,43,'#ffe37e',green,4):''}${face(0,0,33,hole?red:blue,hole?'＋':'−')}${sel?circ(-28,24,14,green,'white',2)+path('M-35 24l5 5 9 -10','none','white',3):''}</g>`)});
+ return sv(s,720,298,'N 型硅片，点击带符号的小球进行选择')
+}
+function junction(f){
+ let w=f?46:152,wire='M260 231H66V107H648V231H460';
+ let s=path(wire,'none',ink,6)+(f?path(wire,'none',gold,4,'class="flow"'):'')+rect(124,44,422,126,16,'#ffbdab')+path('M335 45H530Q545 45 545 60V154Q545 169 530 169H335Z','#91d0ff',ink,2)+rect(335-w/2,45,w,124,0,'#fff9db',ink,2)+txt(335,28,'耗尽层',20)+txt(202,80,'P 区',24)+txt(469,80,'N 区',24);
+ for(let j=0;j<3;j++)s+=txt(335-w*.26,78+j*38,'−',22)+txt(335+w*.26,78+j*38,'+',22);
+ for(let i=0;i<(f?3:2);i++)s+=face(165+i*56,126,19,red,'+')+face(494-i*56,126,19,blue);
+ s+=rect(244,199,232,63,12,ink)+txt(276,241,f?'＋':'−',32,red)+txt(445,241,f?'−':'＋',32,blue)+txt(360,239,'电源',23,'white')+circ(648,107,32,f?gold:'#d7e3dd')+path('M629 88l38 38M667 88l-38 38')+(f?star(607,67)+star(688,72):'')+txt(587,177,f?'亮了':'未亮',20);
+ return sv(s,720,282,'PN 结偏置示意图')
+}
+function voltage(){
+ let v=state.volt,drop=state.model?0:Math.min(v,7),rest=v-drop;
+ let s=rect(42,36,636,196,23,'#fffdf4')+txt(155,86,'电源',22)+txt(375,86,'二极管',22)+txt(564,86,'电阻',22)+txt(155,136,(v/10).toFixed(1)+' V',35)+txt(267,135,'=',32)+txt(375,136,(drop/10).toFixed(1)+' V',35,'#b75132')+txt(470,135,'+',32)+txt(564,136,(rest/10).toFixed(1)+' V',35,green)+rect(85,166,550,30,8,'#dce5dd',ink,2)+rect(85,166,drop*11,30,5,red,'none')+rect(85+drop*11,166,rest*11,30,5,'#2eb597','none')+path('M'+(85+11*(30+(state.model?0:7)))+' 157v49','none',ink,3)+txt(360,268,'目标　电阻分到 3.0 V',23);
+ return sv(s,720,288,'电源电压在二极管和电阻之间的分配')
+}
+function smallSignal(){
+ let i=state.current,x=307+66*Math.log(i/4),y=216-i*33,d='',arm=Math.min(46,(y-32)*2/i);
+ for(let j=0;j<265;j++)d+=(j?'L':'M')+(63+j)+' '+(216-132*Math.exp((63+j-307)/66));
+ return sv(rect(24,19,672,246,18,'#fffef7')+path('M62 44V216H373M55 53L62 43L69 53M363 210L374 216L363 222')+txt(102,55,'电流',19)+txt(350,244,'电压',19)+path(d,'none',green,5)+path(`M${x-46} ${y+23*i}l${46+arm} ${-(46+arm)*i/2}`,'none','#ee744d',4)+circ(x,y,8,gold)+txt(535,83,'静态电流　'+i+' mA',24)+txt(535,135,'小信号电阻',20)+txt(535,192,Number((26/i).toFixed(2))+' Ω',42,green)+txt(535,232,'橙线表示局部斜率',18),720,282,'工作点和小信号电阻')
+}
+function wave(){
+ let s=rect(20,8,680,254,18,'#fffef6')+path('M103 26V243M84 135H673M666 129L673 135L666 141M97 35L103 26L109 35','none',ink,2)+txt(58,45,'5 V',19)+txt(58,91,'2.7 V',18,'#ae451d')+txt(58,142,'0 V',19)+txt(58,238,'−5 V',19)+txt(637,120,'时间',19)+path('M104 83.7H664','none','#ca5f32',2,'stroke-dasharray="7 6"');
+ for(let k=0;k<2;k++){let orig='',out='',choice=k?state.neg:state.pos;
+ for(let j=0;j<=140;j++){let t=k*140+j,v=5*Math.sin(t*Math.PI/140),x=103+t*1.94;
+ orig+=(j?'L':'M')+x+' '+(135-v*19);out+=(j?'L':'M')+x+' '+(135-(choice===2?0:choice===1?Math.min(2.7,v):v)*19)}
+ s+=path(orig,'none','#7692ac',4,'stroke-dasharray="7 6"');if(choice!==-1)s+=path(out,'none',green,5)}
+ return sv(s+txt(230,194,'正半周',19)+txt(502,60,'负半周',19),720,280,'虚线为输入，绿色实线为选择的输出')
+}
+function regulator(){
+ let total=6000/state.r,s=rect(21,11,678,260,18,'#fffff8')+txt(360,54,'按 6 V 输出试算，总电流 '+Number(total.toFixed(2))+' mA',25);
+ [4,10].forEach((a,i)=>{let y=109+i*90,n=total-a,ok=n>=5&&n<=15,x=229+16*n;
+ s+=txt(112,y+5,(i?'重载':'轻载')+' '+a+' mA',21)+rect(197,y-13,400,22,8,'#ffd0bc',ink,2)+rect(309,y-12,160,20,2,'#64d6ae','none')+path(`M${x-10} ${y-32}h20l-10 17Z`,ink)+txt(309,y+34,'5',18)+txt(469,y+34,'15',18)+txt(643,y+3,ok?'合格':n<5?'偏低':'偏高',19,ok?green:'#b94826')+txt(393,y+34,Number(n.toFixed(2))+' mA',18,ink)})
+ return sv(s,720,283,'两种负载下稳压管的试算电流')
+}
+function render(only=false){
+ let a=state,c,d,buttons='',extra='',k=a.chosen.length;
+ switch(step){
+ case 0:c='N 型硅片　已选 <em>'+k+'</em> / 7';d=silicon();extra='<div class="legend"><span><i class="dot e">−</i>自由电子</span><span><i class="dot h">+</i>空穴</span><span><i class="dot s"></i>晶格示意</span></div>';break;
+ case 1:c=a.forward?'正向偏置 · 已导通':'反向偏置 · 近似截止';d=junction(a.forward);buttons=opt('forward',false,'左负　右正')+opt('forward',true,'左正　右负');break;
+ case 2:c=a.model?'第 2 轮 · 理想模型':'第 1 轮 · 恒压降模型';d=voltage();buttons=slider('volt',0,50);break;
+ case 3:c='目标电阻　<em>13 Ω</em>';d=smallSignal();buttons=slider('current',1,5);break;
+ case 4:c='虚线为输入，实线为输出';d=wave();extra='<div class="controls">正半周'+opt('pos',0,'保留')+opt('pos',1,'削平到 2.7 V')+opt('pos',2,'归零')+'</div>';buttons='负半周'+opt('neg',0,'保留')+opt('neg',2,'归零');break;
+ case 5:c='稳压管电流 · 绿区 5～15 mA';d=regulator();buttons=[240,300,360,500].map(v=>opt('r',v,v+' Ω')).join('');break
+ }
+ part('count').innerHTML=c;part('drawing').innerHTML=d;
+ if(!only)part('ctrl').innerHTML=extra+(buttons?'<div class="controls">'+buttons+'</div>':'');
+}
+function message(ok,msg){part('msg').className='feedback pop '+(ok?'ok':'err');part('msg').innerHTML=msg;part('msg').scrollIntoView({block:'nearest',behavior:'smooth'})}
+function check(){
+ let a=state;if(a.win){if(challenge&&!openAt(step+1))jump(el('practice'+step));else go(step+1);return}
+ let wrong='',why='';
+ if(step===0){
+ let n=a.chosen.filter(k=>particles[k]).length;
+ if(n)wrong='你选中了 '+n+' 个空穴。空穴在 N 型里是少子，点一下橙色小球就能取消选择。';
+ else if(a.chosen.length<7)wrong='还差 '+(7-a.chosen.length)+' 个自由电子。看看哪些负号小球还没有打勾。';
+ why='7 个自由电子比 3 个空穴多，所以电子是多子。换成 P 型，多子就变成空穴。'
+ }else if(step===1){if(!a.forward)wrong='现在 P 端接负，耗尽层变宽。把正极换到左边，观察交界处和灯泡。';why='正向偏置使耗尽层变窄，电流容易通过。图中用亮灯表示导通，忽略反向漏电流。'
+ }else if(step===2){let v=Math.max(0,a.volt-(a.model?0:7));
+ if(v!==30)wrong='电阻现在分到 '+(v/10).toFixed(1)+' V，'+(v>30?'高于':'低于')+'目标。'+(a.model?'理想管导通不分走电压。':'导通后电源要额外供给二极管 0.7 V。');
+ else if(!a.model){a.model=1;render();part('action').textContent='第二轮换成了理想二极管。重新调节电源，让电阻仍分到 3.0 V。';message(true,'第一轮通过！3.7 − 0.7 = 3.0 V。现在二极管不再分走电压了。');tone(true);return}
+ why='目标都是 3 V，恒压降模型下要供 3.7 V，理想模型下只要 3 V。计算前先看清题设模型。'
+ }else if(step===3){if(a.current!==2)wrong='目前电阻'+(a.current<2?'偏大，试着增大':'偏小，试着减小')+'静态电流。电阻和静态电流成反比。';why='26 mV ÷ 2 mA = 13 Ω。这个电阻只适用于工作点附近的小变化。'
+ }else if(step===4){if(a.pos===-1||a.neg===-1)wrong='还有半个周期没拼好。正、负半周各选一种处理方式。';else if(a.pos!==1)wrong='正半周超过 2.7 V 后，二极管才导通。对照橙色虚线看看波峰。';else if(a.neg!==0)wrong='负半周时二极管截止，输出仍通过电阻连着输入。负半周也会跟着变化。';why='输出最高为 2.7 V，最低仍是 −5 V。限幅只削去超过上限的部分。'
+ }else{if(a.r!==360)wrong=a.r===500?'重载时只剩 2 mA 给稳压管。换小一点的电阻，增加总电流。':'轻载时超过 15 mA。试着增大电阻，减少总电流。';why='6 V ÷ 360 Ω ≈ 16.67 mA。轻载还剩 12.67 mA，重载还剩 6.67 mA，两种情况都合格。'}
+ if(wrong){message(false,wrong);return}
+ a.win=true;root.closest('details').querySelector('summary .small').textContent='已完成';if(!done.includes(step))done.push(step);nav();yay();part('tip').textContent='';root.querySelector('.energy').innerHTML=zap+'已通过';part('check').classList.add('continue');part('check').innerHTML=(challenge&&!openAt(step+1)?'去闯关':step===5?'章末检测':'往下学')+icon('next');part('ctrl').querySelectorAll('button,input').forEach(v=>v.disabled=true);message(true,'<b>过关！</b> '+why);
+ part('check').scrollIntoView({block:'nearest'})
+}
+ reset();
+ return {reset,hint,check,choose,change}
+}
+const quiz=[
+['在纯硅中掺入少量三价元素，哪种载流子的数量更多？',['自由电子','空穴','两者一样多'],1,'三价元素参与成键时少一个电子，容易形成空穴。这是 P 型半导体。',0],
+['PN 结的 P 端接 1 V，N 端接 3 V。假设未击穿，哪种情况符合实际？',['正偏，耗尽层变窄','反偏，耗尽层变窄','反偏，耗尽层变宽'],2,'先比较两端的电位。P 端比 N 端低 2 V，属于反偏，耗尽层变宽。',1],
+['4.7 V 电源、正向硅管和 2 kΩ 电阻串联。按 0.7 V 恒压降模型，电流有多大？',['2 mA','2.35 mA','4 mA'],0,'电阻分到 4.7 − 0.7 = 4 V。4 V ÷ 2 kΩ = 2 mA。',2],
+['室温下静态电流从 1 mA 增加到 4 mA。按本章的小信号模型，新的小信号电阻约为多少？',['26 Ω','104 Ω','6.5 Ω'],2,'26 mV ÷ 4 mA = 6.5 Ω。静态电流变为原来的 4 倍，小信号电阻就变为原来的四分之一。',3],
+['输入经电阻接到输出。硅管阳极接输出，阴极接 3 V 参考电源，导通压降取 0.7 V。输入在 −6 V 至 6 V 之间变化，输出范围是多少？',['0 至 3.7 V','−6 至 3.7 V','−6 至 3 V'],1,'超过 3 + 0.7 = 3.7 V 时才限幅。负半周二极管截止，输出跟随输入。',4],
+['稳压管与负载并联，输入 10 V，经 250 Ω 电阻供电。试按输出 5 V、负载电流 8 mA 计算，稳压管电流是多少？',['12 mA','20 mA','28 mA'],0,'电阻电流为 (10 − 5) V ÷ 250 Ω = 20 mA。减去负载的 8 mA，剩下 12 mA。',5]
+];
+// 六题在同一页依次展开，提交一题只更新该题。
+function exam(){
+ el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 章末检测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 6 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>`;
+ quiz.forEach((_,i)=>question(i));stats()
+}
+function question(i){
+ const q=quiz[i],v=results[i],lock=locked[i],ok=v===q[2];
+ el('q'+i).innerHTML=`<div class="kicker">第 0${i+1} 题</div><h3>${q[0]}</h3>
+ <div class="ans">${q[1].map((s,j)=>`<button class="opt ${lock?j===q[2]?'correct':v===j?'wrong':'':v===j?'sel':''}" aria-pressed="${v===j}" onclick="pick(${i},${j})" ${lock?'disabled':''}>${'ABC'[j]}　${s}</button>`).join('')}</div>
+ ${lock?`<div role="status" class="feedback ${ok?'ok':'err'}">${ok?'答对了！':'正确选项是 '+ 'ABC'[q[2]]+'。'}${q[3]}</div>`:`<div class="foot"><span class="small">按首次提交计分</span><button class="btn primary" onclick="submitAnswer(${i})" ${v==null?'disabled':''}>提交答案 ${icon('check')}</button></div>`}`
+}
+function pick(i,v){
+ if(locked[i])return;
+ results[i]=v;
+ const row=el('q'+i);
+ row.querySelectorAll('.opt').forEach((b,j)=>{b.classList.toggle('sel',v===j);b.setAttribute('aria-pressed',String(v===j))});
+ row.querySelector('.primary').disabled=false;tone();saveProgress()
+}
+function submitAnswer(i){
+ if(locked[i]||results[i]==null)return;
+ locked[i]=true;complete=locked.every(Boolean);
+ question(i);stats();nav();
+ if(complete)yay();else tone(results[i]===quiz[i][2]);
+ el('q'+i).querySelector('.feedback').scrollIntoView({block:'nearest'})
+}
+function stats(){
+ let n=quiz.filter((q,i)=>locked[i]&&results[i]===q[2]).length;
+ el('answered').textContent='已交 '+locked.filter(Boolean).length+' / 6';
+ el('bands').innerHTML=quiz.map((q,i)=>'<i class="'+(locked[i]?results[i]===q[2]?'good':'bad':'')+'"></i>').join('');
+ if(!complete){el('report').innerHTML='<div class="foot"><span class="small">课程自测 · 非校内原题</span><button class="plain" onclick="jump(el(\'q\'+locked.indexOf(false)))">定位未交题 ↑</button></div>';return}
+ el('report').innerHTML=`<div class="kicker">${icon('cup')}第一章 · 检测报告</div><div class="score">${n} / 6</div><h2>${n===6?'全部答对！':'还有 '+(6-n)+' 个知识点值得再练一次'}</h2><p class="small">本次仅统计章末题。回看讲义时，检测成绩会保留。</p>
+ ${quiz.map((q,i)=>`<div class="review row"><b style="color:${results[i]===q[2]?green:'#ac4e34'}">${results[i]===q[2]?'✓':'✗'}　${topics[q[4]].name}</b><button onclick="go(${q[4]})">回看例题 ↑</button></div>`).join('')}
+ <div class="foot"><button class="btn" onclick="go(0)">回到第一节</button><button class="btn primary" onclick="restart()">重新检测</button></div>`
+}
+function restart(){results=[];locked.fill(false);complete=false;exam();nav();go(6)}
+const units=[...topics.map(t=>t.name),'章末检测'];
+el('stage').innerHTML=units.map((name,i)=>(i?`<button class="connector" onclick="go(${i})">${icon('next')}${i===6?'章末检测':'第 0'+(i+1)+' 节 · '+name}</button>`:'')+`<article tabindex="-1" id="unit${i+1}" aria-label="${name}" class="card"></article>`).join('');
+const sections=Array.from(document.querySelectorAll('#stage article'));
+const games=lessons.map((_,i)=>{
+ sections[i].innerHTML=study(i);
+ return createLesson(i,sections[i].querySelector('.game'))
+});
+refreshRead();
+function jump(target){
+ target.focus({preventScroll:true});
+ target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})
+}
+function go(i){el('modal').close();if(!openAt(i)){jump(el('practice'+read.length));return}jump(sections[i])}
+function followReading(){
+ let index=0;
+ for(let i=1;i<sections.length;i++){
+  if(sections[i].hidden||sections[i].getBoundingClientRect().top>innerHeight*.36)break;
+  index=i
+ }
+ if(step!==index){step=index;nav()}
+}
+if(challenge)document.querySelector('.chapter-top small').textContent='每次学一个知识点。选好答案并确认，答对后向下滑动，答错可按提示重试。各章单独闯关。';
+initHands();exam();reveal();nav();followReading();
+let pending=false;
+function scheduleReading(){
+ if(pending)return;
+ pending=true;
+ requestAnimationFrame(()=>{followReading();pending=false})
+}
+window.addEventListener('scroll',scheduleReading,{passive:true});
+window.addEventListener('resize',scheduleReading);
+new ResizeObserver(scheduleReading).observe(el('stage'));
+function visitUnit(){if(/^#unit[1-7]$/.test(location.hash)){const i=Number(location.hash.slice(-1))-1;requestAnimationFrame(()=>sections[openAt(i)?i:read.length].scrollIntoView())}}
+visitUnit();window.addEventListener('hashchange',visitUnit);
+</script>
+</html>
