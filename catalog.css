@@ -11,7 +11,7 @@ h1 span{background:linear-gradient(transparent 66%,var(--sun) 66% 92%, transpare
 p,footer{color:#47615e}
 #catalog{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:30px;margin:34px 0 26px}
 article{background:var(--paper);border:2.5px solid;border-radius:23px;overflow:hidden;box-shadow:4px 5px var(--ink);display:flex;flex-direction:column}
-img{display:block;width:100%;height:auto;border-bottom:2px solid}
+#catalog img{display:block;width:100%;height:auto;border-bottom:2px solid}
 section{padding:22px 26px 28px;flex:1;display:flex;flex-direction:column}
 .meta,.actions{display:flex;align-items:center;gap:12px;justify-content:space-between}
 .meta{font-size:14px;font-weight:700}
@@ -29,7 +29,7 @@ section p{font-size:15px;margin-bottom:24px}
 .actions svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
 footer{font-size:13px;text-align:center;margin-bottom:36px}
 @media(max-width:740px){
-  header .wrap{font-size:19px;min-height:60px}header svg{width:33px}
+  header .wrap{font-size:19px;min-height:60px}
   .wrap{width:min(90%,490px)}
   #catalog{grid-template-columns:1fr;gap:23px;margin-top:22px}
   section{padding:17px 16px 22px}

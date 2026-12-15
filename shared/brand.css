@@ -1,0 +1,23 @@
+/* 目录、章节和总复习共用的品牌页头 */
+header .site-logo{display:block;width:116px;height:auto;flex:none;margin-right:6px}
+header .site-name{line-height:1.3;white-space:nowrap}
+header .creator{margin-top:4px;font-size:13px;font-weight:500;letter-spacing:0;color:#49605e}
+header .creator b{font-family:Arial,sans-serif;font-weight:700;color:#bc3227}
+@media(max-width:960px){
+  header .site-logo{width:96px}
+  header .brand small{display:none}
+}
+@media(max-width:620px){
+  header .bar{display:grid;grid-template-columns:1fr auto;gap:5px 8px;padding:7px 0 9px}
+  header .bar .brand,header .bar .site-name{display:contents}
+  header .bar .site-logo{grid-area:1/1;width:82px}
+  header .bar .creator{grid-area:1/2;text-align:right;margin:0}
+  header .bar .tools{grid-area:2/2;justify-content:flex-end}
+  header .wrap{min-height:68px;gap:10px}
+  header .wrap span{margin-left:auto;padding-left:10px;white-space:nowrap;font-size:12px}
+}
+@media(max-width:370px){
+  header .wrap span{display:none}
+  header .bar .tools{gap:4px}
+  header .bar .brand{font-size:14px}
+}
