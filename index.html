@@ -88,16 +88,52 @@ summary{cursor:pointer;font-weight:700}
 @media(max-width:420px){.course a{font-size:12px}.course{gap:4px}.foot{flex-wrap:wrap}.mobile.row{font-size:13px}.studyfoot .btn{min-width:auto}.tagrow h3{font-size:15px}}
 .hands{margin:14px 0;padding:15px 18px;border-radius:15px;background:#e5f6ef;border:1px solid #a9d4c3;line-height:1.6}.hands .introline,.trybar,.checkline,.manip{display:flex;gap:10px;align-items:center;flex-wrap:wrap}.hands .introline{font-size:15px;font-weight:700;gap:8px}.hands .introline b{background:#087964;color:white;border-radius:8px;padding:3px 10px;display:inline-flex;align-items:center;gap:6px;font-size:13px}.hands .introline .icon{width:16px;height:17px}.hands .introline button,.trybar button{margin-left:auto;color:#28645b;font-size:13px;padding:4px}.hands .diagram{max-width:555px;margin:10px auto 6px}.hands .diagram svg{max-height:218px}.hands .msg,.response{margin-top:8px;font-size:14px;font-weight:600;color:#286157}.hands .msg{text-align:center}.hands .msg.fail,.response.fail{color:#a34216}.hands .msg.win,.response.win{color:#00694e}.hands .hot{cursor:pointer;outline:none}.hands .hot rect{fill:#fffef7;stroke:#355c56;stroke-width:1.7}.hands .hot:hover rect,.hands .hot:focus-visible rect{fill:#ffec9b;stroke-width:3}.hands .hot.hit rect{fill:#a4ebc7}.hands .hot.miss rect{fill:#ffd4bc}.hands .hot text{pointer-events:none}.manip{justify-content:center;margin:8px 0 2px}.pulsebtn,.checkline button{background:#fffef9;border:1.5px solid var(--ink);border-radius:10px;box-shadow:0 2px var(--ink);padding:6px 13px;min-height:38px;font-size:14px}.pulsebtn:hover,.checkline button:hover{background:#fff6ce}.pulsebtn[aria-pressed=true],.checkline button.confirm{background:#ffdf6c}.checkline .right{background:#a5edc9}.checkline .miss{background:#ffdccd}.checkline{margin:12px 0 5px}.checkline input{width:126px;min-width:0;border:1.5px solid #819f96;background:white;border-radius:9px;padding:6px 10px;font-size:16px}.trybar{justify-content:space-between}.trybar h3{display:flex;gap:7px;align-items:center}.trybar h3:before{content:"";width:5px;height:17px;border-radius:6px;background:#0b977a}.tryit .response:empty{display:none}.hands input[type=range]{width:min(90%,350px);accent-color:#087964;cursor:pointer;display:block;margin:10px auto;height:24px}.hands output{font-weight:700}.hands .valuebar{display:flex;justify-content:space-around;flex-wrap:wrap;gap:8px;font-size:15px}.hands .valuebar b{color:#006c55}.hands .goal{font-size:14px;text-align:center;margin:8px 0 0}.hands .demo{padding:4px 0 0;text-align:center}.hands .demo label{margin-top:6px}.hands .demo .progress{max-width:350px;margin:6px auto 8px}.hands .demo p{font-size:14px}.hands .demo output{font-size:15px}.hands .demo input{margin:7px auto}.hands .goallabel{display:flex;gap:8px;align-items:center;flex-wrap:wrap;justify-content:center;font-size:14px}.hands .goallabel strong{color:#087964}.hands .diagram svg{width:100%}.hands .diagram .board{overflow:visible}
 @media(max-width:780px){.hands{padding:12px 9px}.hands .introline{font-size:13px;gap:5px}.hands .introline b{font-size:12px;padding:3px 7px}.hands .msg,.hands .goal,.manip,.hands .valuebar,.hands .demo p{font-size:13px}.manip,.checkline{gap:7px}.pulsebtn,.checkline button{font-size:13px;padding:6px 10px}.checkline input{width:105px}.hands .diagram{margin:10px auto}.trybar h3{font-size:16px}}
+[hidden]{display:none!important}
+.switchline{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:0 0 14px;flex-wrap:wrap}
+.modes{display:inline-flex;gap:3px;background:#e1ebe5;padding:4px;border:1.5px solid #91afa6;border-radius:14px}
+.modes a{text-decoration:none;color:#405c58;display:flex;gap:7px;align-items:center;border-radius:10px;padding:7px 16px;font-size:14px;font-weight:700;border:1.5px solid transparent}
+.modes a[aria-current]{background:var(--ink);color:#fffdf3;border-color:var(--ink);box-shadow:0 2px #729488}
+.modes a:hover:not([aria-current]){background:white}.modes .icon{width:17px;height:17px}.modes a[aria-current] .icon{color:var(--sun)}
+#resume{font-size:14px;color:var(--green)}#resume .icon{width:16px}
+.gate{margin:23px 0 5px;padding:19px;border:1.5px solid #bccfc7;border-radius:16px;background:#f2f7f3;scroll-margin-top:72px}
+.gate.cleared{background:#ebf8f1;border-color:#65ad94}.gate .gatehead{display:flex;justify-content:space-between;align-items:center;gap:6px;font-size:14px;color:#355952}
+.gatehead b{display:flex;align-items:center;gap:7px;color:#006655}.gatehead .icon{height:18px;width:18px}
+.gate .prompt{margin:10px 0 14px;font-weight:700;line-height:1.65;font-size:17px}
+.picks{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.picks button{background:#fffefa;border:1.5px solid #a1bab0;padding:11px;border-radius:12px;gap:10px;justify-content:start;text-align:left;line-height:1.5;font-size:15px;min-height:52px;box-shadow:0 2px #cadbd4}
+.picks em{font:700 15px/1.5 Consolas,monospace;background:#e8f1ed;display:grid;place-items:center;width:27px;height:27px;flex:none;border-radius:8px}
+@media(hover:hover){.picks button:not(:disabled):hover{border-color:#087964;background:#fff7d6;transform:translateY(-1px)}}
+.picks button.chosen{background:#fff5c7;border-color:#876900;box-shadow:0 2px #876900}.picks button.chosen em{background:var(--sun)}
+.picks button.wrongpick{border-color:#c6714d;background:#fff1e8;color:#863c1c}.picks button.wrongpick em{background:#ffd6c4}
+.picks button.rightpick{background:#d3f4e3;border-color:#087964;color:#005d4d}.picks button.rightpick em{color:white;background:#087964}
+.picks button:disabled:not(.rightpick){opacity:.67}.judgement{margin-top:13px;font-size:15px;line-height:1.6}
+.judgement.fail{background:#fff1e4;color:#8e4024;padding:10px 13px;border-radius:9px}.judgement.pass{color:#08604d}.judgement:empty{display:none}
+.gatefoot{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:16px;flex-wrap:wrap}
+.gatefoot span{font-size:13px;font-weight:600;color:#47675f;display:flex;gap:6px;align-items:center}
+.gatefoot .icon{width:16px;height:16px}.gatefoot .btn{font-size:14px;padding:7px 16px;min-height:41px}.gatefoot .plain{font-size:14px}
+nav button:disabled{color:#61756f;background:#f0f3ef;border-color:transparent}
+nav button:disabled .num{background:transparent;border-color:transparent}
+nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;font-size:13px}.gated .studyfoot{margin-top:11px;justify-content:flex-start}
+.gated .studyfoot .read{display:none}.gate details{font-size:14px;color:#056851;margin-top:10px}
+@media(max-width:780px){.switchline{margin:0 0 11px;gap:7px}.modes a{padding:6px 10px;font-size:13px;gap:4px}.gate{padding:12px 10px}.gate .prompt{font-size:15px}.gate .gatehead,.gatefoot span{font-size:12px}.picks{grid-template-columns:1fr;gap:8px}.picks button{min-height:44px;font-size:14px;padding:8px}.gatefoot .btn{flex:1;min-width:105px;padding:6px 9px}.judgement{font-size:14px}#resume{font-size:12px}.gatefoot{gap:8px}.gatefoot span{flex:1 1 125px}.gatefoot .plain{padding:4px}}
+@media(prefers-reduced-motion:no-preference){.unfold{animation:unveil .33s ease-out}@keyframes unveil{from{opacity:.3;transform:translateY(10px)}to{opacity:1;transform:translateY(0)}}}
 </style>
 <header><div class="bar"><div class="brand"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>模电期末速成<small>第一章 · 复习讲义</small></div><div class="tools"><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
 <div class="course" role="navigation" aria-label="全部章节"><a href="index.html" aria-current="page" title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html"  title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html"  title="直流电源">07 直流电源</a><a href="review.html"  title="考前总复习">★ 总复习</a></div>
 <main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>半导体二极管及其应用电路</h2><div id="nav"></div></div></aside>
-<div><div class="mobile row"><button id="menu">☰　第一章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="chapter-top"><strong>第一章 · 半导体二极管及其应用电路</strong><button onclick="outline()">题型速查 ↗</button><small>读完知识点就能动手试。变式题点选或填数，答错可重试，章末检测单独计分。</small></div><div id="stage"></div><div class="pager"><a class="link" href="review.html">考前总复习</a><a class="btn primary" href="chapter2.html">下一章 · 三极管 →</a></div><div class="under">第一章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/" target="_blank" rel="noopener">速成课 P1–P2 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
+<div><div class="mobile row"><button id="menu">☰　第一章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第一章 · 半导体二极管及其应用电路</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。每节有一道四选一练习，章末检测单独计分。</small></div><div id="stage"></div><div class="pager"><a class="link" href="review.html">考前总复习</a><a class="btn primary" href="chapter2.html">下一章 · 三极管 →</a></div><div class="under">第一章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/" target="_blank" rel="noopener">速成课 P1–P2 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
 <script>
 const el=id=>document.getElementById(id), ink='#192f37', gold='#ffda55', blue='#62bbfb', red='#ff9983',green='#087964';
 const paths={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',next:'M4 12H20M13 5L20 12L13 19',arrow:'M9 5L16 12L9 19',hint:'M9 18H15M10 22H14M9 15C9 13 5 12 5 8A7 7 0 0 1 19 8C19 12 15 13 15 15Z',again:'M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10',hand:'M7 12V4A2 2 0 1 1 11 4V10V8Q13 6 15 9Q17 8 18 11Q22 10 21 15L20 19Q19 22 16 22H10L3 14Q2 10 5 11L7 13Z',check:'M4 12L10 18L21 6',off:'M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15',on:'M3 9H7L13 4V20L7 15H3ZM16 9Q19 12 16 15M19 5Q25 12 19 19',cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17'};
 const icon=n=>'<svg aria-hidden="true" class="icon '+n+'" viewBox="0 0 24 24"><path d="'+paths[n]+'"/></svg>';
+const challenge=new URLSearchParams(location.search).get('mode')==='challenge';
+const modeQuery=challenge?'?mode=challenge':'?mode=all';
+document.body.classList.toggle('gated',challenge);
+paths.lock='M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17';
+el('switchline').innerHTML='<div class="modes" role="group" aria-label="学习模式">'+['challenge','all'].map((mode,i)=>'<a href="?mode='+mode+'" '+(challenge===(i===0)?'aria-current="page"':'')+'>'+icon(i?'book':'cup')+(i?'全部展示':'闯关模式')+'</a>').join('')+'</div><button id="resume" hidden></button>';
+document.querySelectorAll('.course a,.pager a').forEach(a=>{a.href=a.getAttribute('href')+modeQuery});
+document.title=(challenge?'闯关 · ':'全部展示 · ')+document.title;
 const sv=(s,w=720,h=286,label='互动图解')=>`<svg class="board" viewBox="0 0 ${w} ${h}" aria-label="${label}" xmlns="http://www.w3.org/2000/svg" fill="${ink}">${s}</svg>`;
 const path=(d,f='none',s=ink,w=3,ext='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${ext}/>`,rect=(x,y,w,h,r,f,s=ink,sw=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}"/>`,circ=(x,y,r,f,s=ink,w=3)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,txt=(x,y,t,size=21,c=ink,weight=750)=>`<text x="${x}" y="${y}" fill="${c}" font-weight="${weight}" font-size="${size}" text-anchor="middle">${t}</text>`,g=(x,y,s,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">${s}</g>`;
 // 章首插图和粒子使用同一套图形
@@ -128,7 +164,7 @@ const topics=[
  kind:'填空题',problem:'在纯硅中掺入少量五价磷，得到 ____ 型半导体。多子为 ____，少子为 ____，整块材料呈 ____ 性。',
  steps:['磷有 5 个价电子，其中 4 个参与成键，剩下的 1 个很容易变成自由电子。','自由电子更多，材料为 N 型。此时空穴仍然存在，只是数量较少。','磷原子失去电子后留下固定的正离子，正负电荷相抵。'],
  answer:'N 型　／　自由电子　／　空穴　／　电中性',trap:'“N 型”说明自由电子更多。不能据此判断整块材料带负电。',
- practice:'换成三价硼以后，有同学说“这里已经没有自由电子了”。这句话对吗？',solution:'错。三价硼使空穴成为多子，硅中仍有少量自由电子。'
+ practice:'在硅中掺入三价硼后，哪项描述正确？',solution:'三价硼使空穴成为多子，硅中仍有少量自由电子。'
 },
 {
  name:'PN 结与偏置',title:'两端都有电压，怎样判断正偏和反偏？',
@@ -230,25 +266,147 @@ function makeHands(){return board('<div class="diagram" id="charge"></div>'+butt
 function initHands(){showCharges(0)}
 function showCharges(j){highlight(j);el('charge').innerHTML=sv(Array.from({length:8},(_,k)=>{let hole=j?k!==5:k===2;return face(30+k*55,41,20,hole?red:blue,hole?'+':'−')}).join('')+txt(222,99,j?'P 型 · 空穴多，电子少':'N 型 · 电子多，空穴少',18),444,108,'掺杂后的载流子比例示意')}
 function tryHands(j){showCharges(j);announce(j?'✓ 三价硼少一个价电子，留下的空穴成为多子。':'五价磷多一个价电子。试试另一种掺杂。',j?'win':'')}
-const practiceSet=[{"choices":["不对","对"],"correct":0,"hint":"多子和少子可以同时存在，想想“多数”是什么意思。"},{"choices":["较大正向电流","微小反向电流","完全没有电流"],"correct":1,"hint":"先算 P 端电位减去 N 端电位，再想想少数载流子。"},{"number":"2.85","unit":"mA","hint":"理想管导通时压降为零，把全部电压分给电阻。"},{"choices":["减半","加倍","不变"],"correct":1,"hint":"把静态电流写在分母上，再看看这个比值。"},{"choices":["贴着零轴","保留负半波","翻到正半周"],"correct":0,"hint":"二极管截止时，负载上还有电流吗？"},{"choices":["都能","不能"],"correct":1,"hint":"检查轻载时的稳压管电流是否超过上限。"}];
+const practiceSet=[
+ {
+  "choices": [
+   "只有空穴，没有自由电子",
+   "电子为主，空穴为少数",
+   "空穴为主，仍有少量电子",
+   "电子和空穴一样多"
+  ],
+  "correct": 2,
+  "hints": [
+   "“多数”不代表“全部”，热激发仍能产生电子。",
+   "三价硼比硅少一个价电子，想想共价键缺什么。",
+   "",
+   "数量相等一般对应未掺杂的本征半导体。"
+  ]
+ },
+ {
+  "choices": [
+   "从 P 端到 N 端的微小电流",
+   "从 N 端到 P 端的微小电流",
+   "完全没有电流",
+   "从 N 端到 P 端的大电流"
+  ],
+  "correct": 1,
+  "hints": [
+   "注意这里问的是电流方向，先看哪一端电位更高。",
+   "",
+   "只有理想模型才把反向电流忽略为零。",
+   "题干说明尚未击穿，反向电流由少数载流子贡献。"
+  ]
+ },
+ {
+  "choices": [
+   "2.50 mA",
+   "5.70 mA",
+   "3.20 mA",
+   "2.85 mA"
+  ],
+  "correct": 3,
+  "hints": [
+   "这里已换成理想管，不能再扣 0.7 V。",
+   "电阻是 2 kΩ，记得把电压除以电阻。",
+   "正向压降不应加到电源上。理想管的压降是多少？",
+   ""
+  ]
+ },
+ {
+  "choices": [
+   "20 Ω，变成两倍",
+   "5 Ω，变成一半",
+   "10 Ω，保持不变",
+   "约 538 Ω，变成原来的几十倍"
+  ],
+  "correct": 0,
+  "hints": [
+   "",
+   "静态电流在分母，电流减小会让商增大。",
+   "小信号电阻会随直流工作点移动。",
+   "你算的是直流电阻，小信号模型的分子要用热电压。"
+  ]
+ },
+ {
+  "choices": [
+   "沿着 0 V 水平线",
+   "照搬输入的负半周",
+   "把负半周翻到正侧",
+   "钳在 −0.7 V"
+  ],
+  "correct": 0,
+  "hints": [
+   "",
+   "输入为负时，阳极电位能高于阴极吗？",
+   "只有单只串联管，没有全桥的另一条电流通路。",
+   "这是理想二极管的串联整流电路，先判断负载电流。"
+  ]
+ },
+ {
+  "choices": [
+   "轻载、重载都符合",
+   "只有轻载时符合要求",
+   "只有重载时符合要求",
+   "两种负载都超出范围"
+  ],
+  "correct": 2,
+  "hints": [
+   "轻载时分给稳压管的电流更多，要查上限。",
+   "限流电阻电流固定时，负载越轻，稳压管承担的电流越大。",
+   "",
+   "重载时要从总电流中扣掉负载电流再比较。"
+  ]
+ }
+];
+const chosen=[],mistake=[],solved=[];
+function openAt(i){return !challenge||i<=read.length}
 function quick(i){
-const t=topics[i],q=practiceSet[i];
-const control=q.choices?q.choices.map((v,j)=>'<button type="button" onclick="judgeQuick('+i+','+j+')" aria-pressed="false">'+v+'</button>').join(''):'<input aria-label="填写数值，单位为'+q.unit+'" placeholder="填数值" autocomplete="off" required> '+q.unit+'<button type="submit" class="confirm">核对</button>';
-return '<section class="tryit" id="practice'+i+'"><div class="trybar"><h3>换个条件，自己试试</h3><button type="button" onclick="clearQuick('+i+')">重试 ↻</button></div><p>'+t.practice+'</p><form class="checkline" onsubmit="event.preventDefault();judgeQuick('+i+')">'+control+'</form><div class="response" role="status"></div><details><summary>查看解答</summary><p>'+t.solution+'</p></details></section>'
+const q=practiceSet[i],t=topics[i],passed=challenge?read.includes(i):solved[i],selected=passed?q.correct:chosen[i],miss=mistake[i];
+const msg=passed?'<b>答对了！</b> '+t.solution:miss!=null?'<b>再想一想　</b>'+q.hints[miss]:'';
+const label=i===5?'章末检测':'第 '+(i+2)+' 节';
+const picks=q.choices.map((ans,k)=>{
+ let state=passed&&k===q.correct?'rightpick':miss===k?'wrongpick':selected===k?'chosen':'';
+ return '<button class="'+state+'" aria-pressed="'+(selected===k)+'" '+(passed?'disabled':'')+' onclick="selectPick('+i+','+k+')"><em>'+('ABCD'[k])+'</em>'+ans+'</button>'
+}).join('');
+let action='<button class="btn primary confirm" onclick="checkGate('+i+')" '+(selected==null||miss===selected?'disabled':'')+'>确认答案 '+icon('check')+'</button>';
+if(passed)action=challenge?'<button class="btn primary advance" onclick="go('+(i+1)+')">继续学习 '+icon('next')+'</button>':'<button class="plain" onclick="resetGate('+i+')">再练一次 ↻</button>';
+return '<section class="gate '+(passed?'cleared':'')+'" id="practice'+i+'" tabindex="-1"><div class="gatehead"><b>'+icon(passed?'check':challenge?'cup':'hint')+(challenge?'第 0'+(i+1)+' 关':'随堂练习')+'</b><span>'+(passed?(challenge?'已过关':'已答对'):'单选 · 4 选 1')+'</span></div><h3 class="prompt">'+t.practice+'</h3><div class="picks">'+picks+'</div><div tabindex="-1" role="status" class="judgement '+(passed?'pass':miss!=null?'fail':'')+'">'+msg+'</div><div class="gatefoot"><span>'+(challenge?icon(passed?'check':'lock')+(passed?'已解锁':'答对解锁')+' · '+label:passed?'不计入章末成绩':'选好后确认，可重试')+'</span>'+action+'</div>'+(!challenge&&!passed?'<details><summary>查看解答</summary><p>'+t.solution+'</p></details>':'')+'</section>'
 }
-function clearQuick(i){let box=el('practice'+i);box.outerHTML=quick(i);el('practice'+i).querySelector('form input,form button').focus({preventScroll:true})}
-function judgeQuick(i,j){
-const q=practiceSet[i],box=el('practice'+i),out=box.querySelector('.response');
-let ok;
-if(q.choices){
- ok=j===q.correct;
- box.querySelectorAll('form button').forEach((b,k)=>{b.className=j===k?(ok?'right':'miss'):'';b.setAttribute('aria-pressed',String(j===k))})
-}else{
- const a=box.querySelector('input').value.normalize('NFKC').replace(/[−–]/g,'-').trim(),target=Number(q.number);
- if(!/^[+-]?(?:\d+\.?\d*|\.\d+)$/.test(a)){out.className='response fail';out.textContent='只填数字和正负号，单位已经写在框外了。';return}
- ok=Math.abs(Number(a)-target)<(target===251.3 ? .05 : [3.18,15.57].includes(target) ? .005 : .00001);
+function selectPick(i,k){
+ if(!openAt(i)||solved[i]||challenge&&read.includes(i))return;
+ chosen[i]=k;
+ let box=el('practice'+i);
+ box.querySelectorAll('.picks button').forEach((b,j)=>{b.setAttribute('aria-pressed',String(k===j));b.classList.toggle('chosen',k===j&&mistake[i]!==k)});
+ box.querySelector('.confirm').disabled=k===mistake[i];tone()
 }
-out.className='response '+(ok?'win':'fail');out.textContent=ok?'✓ 答对了！'+topics[i].solution:'再想想 · '+q.hint;box.querySelector('details').open=false;tone(ok)
+function resetGate(i){
+ if(challenge)return;
+ solved[i]=false;mistake[i]=chosen[i]=null;
+ el('practice'+i).outerHTML=quick(i);el('practice'+i).querySelector('button').focus({preventScroll:true})
+}
+function checkGate(i){
+ if(!openAt(i)||solved[i]||challenge&&i!==read.length||chosen[i]==null)return;
+ const ok=chosen[i]===practiceSet[i].correct;
+ if(ok){
+  solved[i]=true;mistake[i]=null;
+  if(challenge){read.push(i);reveal();nav();sections[i+1].classList.add('unfold')}
+ }else mistake[i]=chosen[i];
+ el('practice'+i).outerHTML=quick(i);
+ const box=el('practice'+i),message=box.querySelector('.judgement');
+ message.focus({preventScroll:true});
+ if(box.getBoundingClientRect().bottom>innerHeight-10)box.scrollIntoView({block:'end',behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'instant':'smooth'});
+ if(ok&&challenge&&i===5)yay();else tone(ok)
+}
+function reveal(){
+ sections.forEach((node,i)=>{
+  node.hidden=!openAt(i);
+  if(i)node.previousElementSibling.hidden=node.hidden;
+ });
+ document.querySelector('.pager').hidden=challenge&&read.length<6;
+ const resume=el('resume');
+ resume.hidden=!challenge||read.length===0;
+ resume.innerHTML=(read.length===6?'去章末检测':'继续第 '+(read.length+1)+' 关')+icon('next');
+ resume.onclick=()=>go(read.length)
 }
 function study(i){
  const t=topics[i];
@@ -261,11 +419,12 @@ function study(i){
  <section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
  <p class="problem">${t.problem}</p><h4>解题步骤</h4><ol>${t.steps.map(s=>'<li>'+s+'</li>').join('')}</ol>
  <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>
- ${quick(i)}
  <details class="optional"><summary>${icon('hand')} 选做互动 · ${lessons[i][0]} <span class="small">${done.includes(i)?'已完成':''}</span></summary><div class="game"></div></details>
+ ${quick(i)}
  <div class="foot studyfoot"><button class="plain" onclick="show(topics[${i}].name,note(${i}))">${icon('book')}补充讲义</button><button class="btn read" onclick="markRead(${i})"></button></div>`
 }
 function markRead(i){
+ if(challenge){go(i+1);return}
  if(!read.includes(i))read.push(i);
  refreshRead();nav();go(i+1)
 }
@@ -275,11 +434,11 @@ function refreshRead(){
  })
 }
 function outline(){
- show('第一章 · 题型速查','<p class="small">按速成课内容整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
+ show('第一章 · 题型速查','<p class="small">按速成课内容整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
 }
 let step=0, done=[],read=[],results=[],locked=Array(6).fill(false),complete=false,aud,enabled=false;
-try{let save=JSON.parse(localStorage.getItem('diodeArcade1'));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=save.locked??locked.map((_,i)=>complete||i<save.cur||(i===save.cur&&save.submitted));complete=locked.every(Boolean)}}catch{}
-function saveProgress(){try{localStorage.setItem('diodeArcade1',JSON.stringify({read,done,results,locked,complete}))}catch{}}
+try{let save=JSON.parse(localStorage.getItem((challenge?'modian-gate-1':'diodeArcade1')));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=save.locked??locked.map((_,i)=>complete||i<save.cur||(i===save.cur&&save.submitted));complete=locked.every(Boolean)}}catch{}
+function saveProgress(){try{localStorage.setItem((challenge?'modian-gate-1':'diodeArcade1'),JSON.stringify({read,done,results,locked,complete}))}catch{}}
 function tone(win=false){if(!enabled||!window.AudioContext)return;aud??=new AudioContext();(win?[523,659,784]:[440]).forEach((hz,i)=>{let o=aud.createOscillator(),v=aud.createGain(),t=aud.currentTime+i*.095;o.frequency.value=hz;o.connect(v).connect(aud.destination);v.gain.setValueAtTime(.045,t);v.gain.exponentialRampToValueAtTime(.0001,t+.22);o.start(t);o.stop(t+.23)})}
 function yay(){tone(true);for(let i=0;i<25;i++){let a=document.createElement('i');a.className='spark';a.style.cssText='left:'+Math.random()*100+'%;background:'+[blue,red,green,gold][i%4]+';animation-delay:'+Math.random()*.35+'s';document.body.append(a);setTimeout(()=>a.remove(),1800)}}
 function show(title,content){el('mt').textContent=title;el('body').innerHTML=content;el('modal').showModal();el('modal').scrollTop=0}
@@ -301,8 +460,16 @@ function show(title,content){el('mt').textContent=title;el('body').innerHTML=con
 el('sound').innerHTML=icon('off');el('sound').onclick=()=>{enabled=!enabled;el('sound').innerHTML=icon(enabled?'on':'off');el('sound').setAttribute('aria-label',enabled?'关闭音效':'开启音效');tone()};
 el('book').innerHTML=icon('book')+'复习手册';
 function note(i){let a=lessons[i],p=i<2?1:2;return `<div class="note"><div class="small">${a[6]} · 课件位置约略</div><p>${a[2]}</p><p style="margin:12px 0">${a[5]}</p><a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=${p}&t=${[0,460,0,400,810,1250][i]}" target="_blank" rel="noopener">回看这段速成课 ↗</a></div>`}
-el('book').onclick=()=>show('第一章 · 复习手册','<p class="small">根据速成课课件整理，练习为原创，未对照本校试卷。点击标题展开。</p>'+lessons.map((a,i)=>`<details class="review" ${step===i?'open':''}><summary style="cursor:pointer;font-weight:bold">0${i+1}　${topics[i].name}</summary>${note(i)}</details>`).join('')+'<details class="review"><summary style="cursor:pointer;font-weight:bold">补充　容易混淆的考点</summary><div class="note">结电容来自耗尽层两侧电荷随电压变化，反偏时尤其明显。扩散电容来自注入的少数载流子随电压变化，正偏时尤其明显。<br><br>二极管选型时，最大整流电流看长期允许的正向平均电流，最大反向工作电压看允许承受的反向电压。反向电流一般随温度上升而增大。工作频率过高，结电容等因素会影响开关。<br><br>稳压管的动态电阻是稳压区内电压变化量除以电流变化量。这个值越小，相同电流变化引起的电压波动越小。</div></details>');
-function nav(){let n=read.length;el('mprogress').textContent=(step<6?'第 '+(step+1)+' 节':'章末检测')+' · 已学 '+n+'/6';el('nav').innerHTML=`<div class="row small" style="margin:0 4px"><span>讲义学习进度</span><span>${n} / 6</span></div><div class="progress"><div style="width:${100*n/6}%"></div></div><nav>`+units.map((a,i)=>`<button onclick="go(${i})" aria-current="${step===i?'location':'false'}" class="${step===i?'on':''}"><span class="num mono ${read.includes(i)||i===6&&complete?'won':''}">${read.includes(i)||i===6&&complete?icon('check'):i===6?icon('cup'):'0'+(i+1)}</span>${a}${i===step?icon('arrow'):''}</button>`).join('')+'</nav>';saveProgress()}
+el('book').onclick=()=>show('第一章 · 复习手册','<p class="small">根据速成课课件整理，练习为原创，未对照本校试卷。点击标题展开。</p>'+lessons.slice(0,challenge?read.length+1:6).map((a,i)=>`<details class="review" ${step===i?'open':''}><summary style="cursor:pointer;font-weight:bold">0${i+1}　${topics[i].name}</summary>${note(i)}</details>`).join('')+'<details class="review"><summary style="cursor:pointer;font-weight:bold">补充　容易混淆的考点</summary><div class="note">结电容来自耗尽层两侧电荷随电压变化，反偏时尤其明显。扩散电容来自注入的少数载流子随电压变化，正偏时尤其明显。<br><br>二极管选型时，最大整流电流看长期允许的正向平均电流，最大反向工作电压看允许承受的反向电压。反向电流一般随温度上升而增大。工作频率过高，结电容等因素会影响开关。<br><br>稳压管的动态电阻是稳压区内电压变化量除以电流变化量。这个值越小，相同电流变化引起的电压波动越小。</div></details>');
+function nav(){
+const n=read.length;
+el('mprogress').textContent=(step<6?'第 '+(step+1)+' 节':'章末检测')+(challenge?' · 已过 ':' · 已学 ')+n+'/6';
+el('nav').innerHTML='<div class="row small" style="margin:0 4px"><span>'+(challenge?'本章已过关':'讲义学习进度')+'</span><span>'+n+' / 6</span></div><div class="progress"><div style="width:'+100*n/6+'%"></div></div><nav>'+units.map((a,i)=>{
+const available=openAt(i),won=read.includes(i)||i===6&&complete;
+return '<button '+(available?'onclick="go('+i+')"':'disabled title="通过前一关解锁"')+' aria-current="'+(i===step?'location':'false')+'" class="'+(i===step?'on':'')+'"><span class="num mono '+(won?'won':'')+'">'+(!available?icon('lock'):won?icon('check'):i===6?icon('cup'):'0'+(i+1))+'</span>'+a+(i===step?icon('arrow'):'')+'</button>'
+}).join('')+'</nav>';
+saveProgress()
+}
 el('menu').onclick=()=>show('第一章 · 章节目录',el('nav').innerHTML);
 const zap='<svg viewBox="0 0 24 28"><path d="M15 1L2 17H11L9 27L22 10H13Z" stroke="#192f37" stroke-linejoin="round" stroke-width="2" fill="#ffda55"/></svg>';
 // 每一关独立维护操作、提示和反馈，滚动只改变目录的高亮。
@@ -381,7 +548,7 @@ function render(only=false){
 }
 function message(ok,msg){part('msg').className='feedback pop '+(ok?'ok':'err');part('msg').innerHTML=msg;part('msg').scrollIntoView({block:'nearest',behavior:'smooth'})}
 function check(){
- let a=state;if(a.win){go(step+1);return}
+ let a=state;if(a.win){if(challenge&&!openAt(step+1))jump(el('practice'+step));else go(step+1);return}
  let wrong='',why='';
  if(step===0){
  let n=a.chosen.filter(k=>particles[k]).length;
@@ -397,7 +564,7 @@ function check(){
  }else if(step===4){if(a.pos===-1||a.neg===-1)wrong='还有半个周期没拼好。正、负半周各选一种处理方式。';else if(a.pos!==1)wrong='正半周超过 2.7 V 后，二极管才导通。对照橙色虚线看看波峰。';else if(a.neg!==0)wrong='负半周时二极管截止，输出仍通过电阻连着输入。负半周也会跟着变化。';why='输出最高为 2.7 V，最低仍是 −5 V。限幅只削去超过上限的部分。'
  }else{if(a.r!==360)wrong=a.r===500?'重载时只剩 2 mA 给稳压管。换小一点的电阻，增加总电流。':'轻载时超过 15 mA。试着增大电阻，减少总电流。';why='6 V ÷ 360 Ω ≈ 16.67 mA。轻载还剩 12.67 mA，重载还剩 6.67 mA，两种情况都合格。'}
  if(wrong){message(false,wrong);return}
- a.win=true;root.closest('details').querySelector('summary .small').textContent='已完成';if(!done.includes(step))done.push(step);nav();yay();part('tip').textContent='';root.querySelector('.energy').innerHTML=zap+'已通过';part('check').classList.add('continue');part('check').innerHTML=(step===5?'章末检测':'往下学')+icon('next');part('ctrl').querySelectorAll('button,input').forEach(v=>v.disabled=true);message(true,'<b>过关！</b> '+why);
+ a.win=true;root.closest('details').querySelector('summary .small').textContent='已完成';if(!done.includes(step))done.push(step);nav();yay();part('tip').textContent='';root.querySelector('.energy').innerHTML=zap+'已通过';part('check').classList.add('continue');part('check').innerHTML=(challenge&&!openAt(step+1)?'去闯关':step===5?'章末检测':'往下学')+icon('next');part('ctrl').querySelectorAll('button,input').forEach(v=>v.disabled=true);message(true,'<b>过关！</b> '+why);
  part('check').scrollIntoView({block:'nearest'})
 }
  reset();
@@ -458,16 +625,17 @@ function jump(target){
  target.focus({preventScroll:true});
  target.scrollIntoView({behavior:matchMedia('(prefers-reduced-motion: reduce)').matches?'instant':'smooth',block:'start'})
 }
-function go(i){el('modal').close();jump(sections[i])}
+function go(i){el('modal').close();if(!openAt(i)){jump(el('practice'+read.length));return}jump(sections[i])}
 function followReading(){
  let index=0;
  for(let i=1;i<sections.length;i++){
-  if(sections[i].getBoundingClientRect().top>innerHeight*.36)break;
+  if(sections[i].hidden||sections[i].getBoundingClientRect().top>innerHeight*.36)break;
   index=i
  }
  if(step!==index){step=index;nav()}
 }
-initHands();exam();nav();followReading();
+if(challenge)document.querySelector('.chapter-top small').textContent='每次学一个知识点。选好答案并确认，答对后向下滑动，答错可按提示重试。各章单独闯关。';
+initHands();exam();reveal();nav();followReading();
 let pending=false;
 function scheduleReading(){
  if(pending)return;
@@ -477,6 +645,7 @@ function scheduleReading(){
 window.addEventListener('scroll',scheduleReading,{passive:true});
 window.addEventListener('resize',scheduleReading);
 new ResizeObserver(scheduleReading).observe(el('stage'));
-if(/^#unit[1-7]$/.test(location.hash))requestAnimationFrame(()=>document.querySelector(location.hash).scrollIntoView());
+function visitUnit(){if(/^#unit[1-7]$/.test(location.hash)){const i=Number(location.hash.slice(-1))-1;requestAnimationFrame(()=>sections[openAt(i)?i:read.length].scrollIntoView())}}
+visitUnit();window.addEventListener('hashchange',visitUnit);
 </script>
 </html>
