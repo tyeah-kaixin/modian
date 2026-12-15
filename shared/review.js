@@ -15,8 +15,8 @@ function reviewCard(i){
 let body='';
 if(!i)body='<div id="flash"></div><p class="lead">先遮住答案，试着说出这类题的第一步。想不起来时，展开提醒回到对应例题。</p>'+list();
 if(i===1)body=contrasts.map(([h,p,c,u,d,v])=>'<section class="recap"><h3>'+h+'</h3><p>'+p+'</p>'+recall(c,u,'例题 A')+recall(d,v,'例题 B')+'</section>').join('');
-if(i>=2&&i<=4){let [title,type,problem,steps,rubric]=mixed[i-2];body='<div class="focus"><b>'+type+'</b>　综合模拟题 · 10 分</div><p class="problem">'+problem+'</p><details class="tryit worked"><summary>做完后展开分步解析与自评标准</summary><ol>'+steps.map(a=>'<li>'+a+'</li>').join('')+'</ol>'+(i===2&&typeof plot==='function'?plot():'')+'<p class="result"><b>自评　</b>'+rubric+'</p></details>'}
-if(i===5)body='<p class="lead">用刚才的三道综合题，逐项核对自己的答题纸。</p>'+checks.map(t=>'<label style="display:block;padding:12px 0;border-bottom:1px dashed #bdccc1"><input type="checkbox"> '+t+'</label>').join('');
+if(i>=2&&i<=4){let [title,type,problem,steps,rubric]=mixed[i-2];body='<div class="focus"><b>'+type+'</b>　综合模拟题 · 10 分</div><p class="problem">'+problem+'</p><details class="tryit worked"><summary>选做 · 展开分步解析与自评标准</summary><ol>'+steps.map(a=>'<li>'+a+'</li>').join('')+'</ol>'+(i===2&&typeof plot==='function'?plot():'')+'<p class="result"><b>自评　</b>'+rubric+'</p></details>'}
+if(i===5)body='<p class="lead">综合题可直接跳过。考前逐项核对这些易错点。</p>'+checks.map(t=>'<label style="display:block;padding:12px 0;border-bottom:1px dashed #bdccc1"><input type="checkbox"> '+t+'</label>').join('');
 return '<span class="pill">复习 0'+(i+1)+'</span><h1>'+(i>=2&&i<=4?mixed[i-2][0]:units[i])+'</h1>'+body+'<div class="foot studyfoot"><button class="plain" onclick="outline()">题型速查</button><button class="btn read" onclick="markRead('+i+')"></button></div>'
 }
 function markRead(i){

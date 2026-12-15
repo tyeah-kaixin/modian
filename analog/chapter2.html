@@ -123,11 +123,14 @@ nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;f
 @media(max-width:360px){.bar .circle{display:none}}
 </style>
 <link rel="stylesheet" href="../shared/search.css">
+<link rel="stylesheet" href="../shared/coach.css">
 <header><div class="bar"><div class="brand"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>模电期末速成<small>第二章 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
 <div class="course" role="navigation" aria-label="全部章节"><a href="index.html"  title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html" aria-current="page" title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html"  title="直流电源">07 直流电源</a><a href="review.html"  title="考前总复习">★ 总复习</a></div>
 <main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>双极型晶体管及其基本放大电路</h2><div id="nav"></div></div></aside>
-<div><div class="mobile row"><button id="menu">☰　第二章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第二章 · 双极型晶体管及其基本放大电路</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。每节有一道四选一练习，章末检测单独计分。</small></div><div id="stage"></div><div class="pager"><a class="btn" href="index.html">← 二极管</a><a class="btn primary" href="chapter3.html">下一章 · 场效应管 →</a></div><div class="under">第二章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=3" target="_blank" rel="noopener">速成课 P3–P8 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
+<div><div class="mobile row"><button id="menu">☰　第二章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第二章 · 双极型晶体管及其基本放大电路</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。小题可重试，大题看懂即可继续，章末选择题单独计分。</small></div><div id="stage"></div><div class="pager"><a class="btn" href="index.html">← 二极管</a><a class="btn primary" href="chapter3.html">下一章 · 场效应管 →</a></div><div class="under">第二章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=3" target="_blank" rel="noopener">速成课 P3–P8 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
+<script src="../shared/coach.js"></script>
+<script src="guides.js"></script>
 <script>
 const el=id=>document.getElementById(id), ink='#192f37', gold='#ffda55', blue='#62bbfb', red='#ff9983',green='#087964';
 const paths={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',next:'M4 12H20M13 5L20 12L13 19',arrow:'M9 5L16 12L9 19',hint:'M9 18H15M10 22H14M9 15C9 13 5 12 5 8A7 7 0 0 1 19 8C19 12 15 13 15 15Z',again:'M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10',hand:'M7 12V4A2 2 0 1 1 11 4V10V8Q13 6 15 9Q17 8 18 11Q22 10 21 15L20 19Q19 22 16 22H10L3 14Q2 10 5 11L7 13Z',check:'M4 12L10 18L21 6',off:'M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15',on:'M3 9H7L13 4V20L7 15H3ZM16 9Q19 12 16 15M19 5Q25 12 19 19',cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17'};
@@ -568,6 +571,7 @@ function reveal(){
  resume.innerHTML=(read.length===6?'去章末检测':'继续第 '+(read.length+1)+' 关')+icon('next');
  resume.onclick=()=>go(read.length)
 }
+applyGuides();
 function study(i){
  const t=topics[i];
  return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">速成课 P${t.p}
@@ -576,11 +580,11 @@ function study(i){
  ${i===0?'<div id="experiment">'+makeHands()+'</div>':i===3?experiment(i):studyFigure(i)}
  <p class="lead">${t.key}</p>
  <section class="focus"><div class="tagrow"><h3>可能怎么考</h3>${t.types.map(k=>'<span>'+k+'</span>').join('')}</div>
- <p>${t.ask}</p><p><b>审题要点　</b>${t.clue}</p></section>
- <section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
+ ${t.guide?guideFocus(t):'<p>'+t.ask+'</p><p><b>审题要点　</b>'+t.clue+'</p>'}</section>
+ ${t.guide?guideExample(i):`<section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
  <p class="problem">${t.problem}</p><h4>解题步骤</h4><ol>${t.steps.map(s=>'<li>'+s+'</li>').join('')}</ol>
- <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>
- ${quick(i)}
+ <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>`}
+ ${t.guide?'':quick(i)}
 
  <div class="foot studyfoot"><button class="plain" onclick="show(topics[${i}].name,note(${i}))">${icon('book')}考点回顾</button><button class="btn read" onclick="markRead(${i})"></button></div>`
 }
@@ -656,7 +660,7 @@ const quiz=topics.map(t=>t.test);
 
 // 六题在同一页依次展开，提交一题只更新该题。
 function exam(){
- el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 章末检测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 6 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>`;
+ el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 章末检测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 6 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>${bonusProblems()}`;
  quiz.forEach((_,i)=>question(i));stats()
 }
 function question(i){
@@ -707,7 +711,7 @@ function followReading(){
  }
  if(step!==index){step=index;nav()}
 }
-if(challenge)document.querySelector('.chapter-top small').textContent='每次学一个知识点。选好答案并确认，答对后向下滑动，答错可按提示重试。各章单独闯关。';
+document.querySelector('.chapter-top small').textContent=challenge?'先读讲义和考点。小题选对后解锁，大题跟着步骤看，点「我看懂了」就能继续。章末大题选做。':'整章自由下滑。小题可重试，大题可直接看步骤，只有章末选择题计分。';
 initHands();exam();reveal();nav();followReading();
 let pending=false;
 function scheduleReading(){

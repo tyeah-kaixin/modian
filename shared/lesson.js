@@ -50,6 +50,7 @@ function reveal(){
  resume.innerHTML=(read.length===6?'去章末检测':'继续第 '+(read.length+1)+' 关')+icon('next');
  resume.onclick=()=>go(read.length)
 }
+if(typeof chapterGuides!=='undefined')applyGuides();
 function study(i){
  const t=topics[i];
  return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small"><a class="video" href="https://www.bilibili.com/video/${document.body.dataset.video}/?p=${t.p}" target="_blank" rel="noopener">速成课 P${t.p} ↗</a></span></div>
@@ -58,11 +59,11 @@ function study(i){
  ${t.key?'<p class="lead">'+t.key+'</p>':''}
  ${t.extra?`<details class="extra"><summary>${t.extra[0]}</summary><p>${t.extra[1]}</p></details>`:""}
  <section class="focus"><div class="tagrow"><h3>可能怎么考</h3>${t.types.map(k=>'<span>'+k+'</span>').join('')}</div>
- <p>${t.ask}</p><p><b>审题要点　</b>${t.clue}</p></section>
- <section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
+ ${t.guide?guideFocus(t):t.problem?'<p>'+t.ask+'</p><p><b>审题要点　</b>'+t.clue+'</p>':'<p>'+t.ask+'</p>'}</section>
+ ${t.guide?guideExample(i):!t.problem?'':`<section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
  <p class="problem">${t.problem}</p><h4>解题步骤</h4><ol>${t.steps.map(s=>'<li>'+s+'</li>').join('')}</ol>
- <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>
- ${quick(i)}
+ <p class="result"><b>答案　</b>${t.answer}</p><p class="trap"><b>易错点　</b>${t.trap}</p></section>`}
+ ${t.guide?'':quick(i)}
 
  <div class="foot studyfoot"><button class="plain" onclick="show(topics[${i}].name,note(${i}))">${icon('book')}考点回顾</button><button class="btn read" onclick="markRead(${i})"></button></div>`
 }
@@ -95,7 +96,7 @@ const quiz=topics.map(t=>t.test);
 
 // 六题在同一页依次展开，提交一题只更新该题。
 function exam(){
- el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 章末检测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 6 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>`;
+ el('unit7').innerHTML=`<div class="row"><span class="pill">${icon('cup')} 章末检测</span><span id="answered" class="mono"></span></div><div id="bands" class="bands"></div><h2>独立试试这 6 道题</h2><div class="how">${icon('hand')}每题选一项，提交后就能看解析。全部提交后，在页尾查看成绩和错题。</div>${quiz.map((_,i)=>'<section class="question" id="q'+i+'"></section>').join('')}<div id="report" aria-live="polite"></div>${bonusProblems()}`;
  quiz.forEach((_,i)=>question(i));stats()
 }
 function stats(){
@@ -124,7 +125,7 @@ function followReading(){
  }
  if(step!==index){step=index;nav()}
 }
-if(challenge)document.querySelector('.chapter-top small').textContent='每次学一个知识点。选好答案并确认，答对后向下滑动，答错可按提示重试。各章单独闯关。';
+document.querySelector('.chapter-top small').textContent=challenge?'先读讲义和考点。小题选对后解锁，大题跟着步骤看，点「我看懂了」就能继续。章末大题选做。':'整章自由下滑。小题可重试，大题可直接看步骤，只有章末选择题计分。';
 exam();reveal();nav();followReading();
 
 function visitUnit(){if(/^#unit[1-7]$/.test(location.hash)){const i=Number(location.hash.slice(-1))-1;requestAnimationFrame(()=>sections[openAt(i)?i:read.length].scrollIntoView())}}

@@ -10,12 +10,19 @@
 | [大学物理](https://www.bilibili.com/video/BV1VS411A75c/) | [逐节练习](physics/index.html?mode=challenge) | [10 章讲义](physics/index.html?mode=all) | [考前复习](physics/review.html) |
 | [高等数学（上）](https://www.bilibili.com/video/BV1mN411r7VM/) | [逐节练习](calculus/index.html?mode=challenge) | [6 章讲义](calculus/index.html?mode=all) | [考前复习](calculus/review.html) |
 | [线性代数](https://www.bilibili.com/video/BV1kW421F7U3/) | [逐节练习](linear/index.html?mode=challenge) | [6 章讲义](linear/index.html?mode=all) | [考前复习](linear/review.html) |
+| [高等数学（下）](https://www.bilibili.com/video/BV16CNTesEFN/) | [逐节练习](calculus2/index.html?mode=challenge) | [6 章讲义](calculus2/index.html?mode=all) | [考前复习](calculus2/review.html) |
+| [概率论与数理统计](https://www.bilibili.com/video/BV1VHev6yEyf/) | [逐节练习](probability/index.html?mode=challenge) | [6 章讲义](probability/index.html?mode=all) | [考前复习](probability/review.html) |
+| [电路分析基础](https://www.bilibili.com/video/BV1xDCPYqEeA/) | [逐节练习](circuits/index.html?mode=challenge) | [7 章讲义](circuits/index.html?mode=all) | [考前复习](circuits/review.html) |
+| [C 语言程序设计](https://www.bilibili.com/video/BV1e44y1z7RG/) | [逐节练习](c-language/index.html?mode=challenge) | [6 章讲义](c-language/index.html?mode=all) | [考前复习](c-language/review.html) |
+| [自动控制原理](https://www.bilibili.com/video/BV1da4y1C7fJ/) | [逐节练习](control/index.html?mode=challenge) | [7 章讲义](control/index.html?mode=all) | [考前复习](control/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
 信号与系统按[速成课](https://www.bilibili.com/video/BV1xFCaYLEpu/)的分集与教学画面整理。时域对应 P1–5，频域对应 P6–9，复频域对应 P10–13，采样与恢复对应 P14–16。练习为课程模拟题。
 
-新增四门课依据分集目录和抽样画面编写，例题、自测均为模拟题。大学物理按主题合并重复分集，高数的微分方程可按考试范围选学。
+新课程依据分集目录和抽样画面编写，例题、自测均为模拟题。大学物理按主题合并重复分集，高数的微分方程可按考试范围选学。
+
+闯关模式下，小题答对解锁，大题看完步骤点「我看懂了」直接继续。章末大题和总复习综合题均选做。大题按常见题型编写，未按特定学校试卷校准。新课程在 topics 中设置 guide，原六门通过各自 guides.js 补充带练。
 
 ## 增加课程
 

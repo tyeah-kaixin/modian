@@ -1,0 +1,22 @@
+.stepping{display:flex;align-items:center;gap:8px;margin-top:12px}
+.stepping input{min-width:0;flex:1;accent-color:#087861}
+.stepping button{font-weight:bold;border:1px solid #192f37;background:white;border-radius:10px;padding:8px}
+.stepping button:disabled{opacity:.45}
+.trace{padding:10px;border-radius:12px;background:#203640;color:#fff}
+.trace div{padding:4px 10px;font-size:15px}
+.trace [aria-current]{border-radius:6px;background:#ffdb53;color:#192f37}
+.guided,.bonus{margin:22px 0 12px;padding:clamp(14px,3vw,24px);border:2px solid #192f37;border-radius:18px;background:#edfbf5;overflow-wrap:anywhere}
+.guided li,.bonus li{margin:12px 0}
+.paper{background:repeating-linear-gradient(#fffefa 0 31px,#d5e7df 31px 32px);border-left:4px solid #19836b;padding:10px 16px;margin:16px 0;line-height:32px;white-space:pre-wrap}
+.paper b{color:#086952}
+.understood{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;padding-top:14px;border-top:1px dashed #79ae9e}
+.understood span{font-size:14px;color:#366356}
+.guided~.studyfoot .read{display:none}
+.bonus summary{cursor:pointer;color:#056851;font-weight:bold}
+.bonus p{line-height:1.75}
+.guided pre,.bonus pre,.paper pre,.recap pre,.worked pre{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;background:#19323b;color:#fffdf4;padding:14px;border-radius:10px;font-size:15px}
+.guided table{border-collapse:collapse;margin:14px auto;text-align:center}
+.guided td,.guided th{padding:5px 10px;border:1px solid #718a84}
+.guided mark{background:#ffdf72;padding:2px 5px;border-radius:4px}
+.card,.formula,.gate,.recap{overflow-wrap:anywhere}
+@media(max-width:540px){.understood .btn{width:100%;justify-content:center}.guided td,.guided th{padding:4px}.guided .tagrow{flex-wrap:wrap}}
