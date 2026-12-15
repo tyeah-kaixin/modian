@@ -1,0 +1,29 @@
+.study-find{width:min(1180px,94%);margin:14px auto 0;color:#192f37;font-size:15px}
+.wrap>.study-find{width:100%;margin:24px 0 0}
+.wrap>.study-find+#catalog{margin-top:26px}
+.study-find [hidden],#catalog article[hidden]{display:none}
+.study-find .find-bar{display:flex;gap:11px;align-items:center;background:#fffef7;border:1.5px solid #829e97;border-radius:13px;padding:0 12px;min-height:44px}
+.wrap .find-bar{min-height:54px;border:2px solid #192f37;box-shadow:2px 3px #192f37;padding-inline:17px}
+.study-find .find-bar:focus-within{border-color:#087964;box-shadow:0 0 0 3px #93dbc4}
+.study-find input{flex:1;min-width:0;width:100%;height:42px;border:0;outline:0;margin:0;padding:0;background:transparent;font:inherit;font-size:16px;color:inherit}
+.study-find input::placeholder{color:#55706b;opacity:1}
+.study-find input::-webkit-search-cancel-button{display:none}
+.study-find svg{flex:none;color:#087964}
+.study-find .find-bar button{background:#e1f2e9;color:#19584c;font-size:15px;border-radius:50%;cursor:pointer;border:0;width:34px;height:34px;padding:0;flex:none}
+.find-status{margin:13px 0 8px;font-size:14px;font-weight:600;color:#315d54}
+.find-links:not(:empty){max-height:min(40vh,320px);overflow:auto;overscroll-behavior:contain;border-radius:14px;border:1px solid #aec7bd;background:#fffef7}
+.study-find .find-links a{display:grid;grid-template-columns:1fr auto;gap:1px 10px;align-items:center;text-align:left;padding:10px 16px;text-decoration:none;color:#192f37}
+.find-links a+a{border-top:1px solid #dbe5dd}
+.study-find .find-links a:is(:hover,:focus-visible){outline-offset:-3px;background:#dcf5e9}
+.find-links small{font-size:13px;color:#43615e;grid-column:1}
+.find-links span{grid-area:1/2/3/3;color:#087964;font-weight:700}
+.find-links .find-lock{background:#fff1bf;color:#74520b;padding:4px 8px;border-radius:7px;font-size:12px}
+dialog .study-find{width:100%;margin:6px 0 16px}
+@media(max-width:780px){
+  .wrap>.study-find{margin-top:17px}
+  .wrap .find-bar,.study-find .find-bar{gap:7px;min-height:44px;padding:0 9px}
+  .study-find .find-links a{padding:9px 10px}
+  .study-find{margin-top:11px}
+  .find-links small,.find-status{font-size:12px}
+  .find-links:not(:empty){max-height:32vh}
+}

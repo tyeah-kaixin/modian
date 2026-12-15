@@ -122,6 +122,7 @@ nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;f
 @media(max-width:500px){.bar .brand svg{display:none}.bar .tools{gap:7px}.bar{gap:4px}.bar .brand{font-size:15px}.bar .btn{padding-inline:6px}.bar .circle{padding:5px;min-height:34px}.bar .home{font-size:13px}}
 @media(max-width:360px){.bar .circle{display:none}}
 </style>
+<link rel="stylesheet" href="../shared/search.css">
 <header><div class="bar"><div class="brand"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>模电期末速成<small>第一章 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
 <div class="course" role="navigation" aria-label="全部章节"><a href="index.html" aria-current="page" title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html"  title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html"  title="直流电源">07 直流电源</a><a href="review.html"  title="考前总复习">★ 总复习</a></div>
 <main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>半导体二极管及其应用电路</h2><div id="nav"></div></div></aside>
@@ -652,4 +653,6 @@ new ResizeObserver(scheduleReading).observe(el('stage'));
 function visitUnit(){if(/^#unit[1-7]$/.test(location.hash)){const i=Number(location.hash.slice(-1))-1;requestAnimationFrame(()=>sections[openAt(i)?i:read.length].scrollIntoView())}}
 visitUnit();window.addEventListener('hashchange',visitUnit);
 </script>
+<script src="../shared/search-index.js"></script>
+<script src="../shared/search.js"></script>
 </html>

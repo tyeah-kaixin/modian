@@ -10,6 +10,7 @@ if(params.has('mode')||params.has('view')||/^#unit[1-7]$/.test(location.hash))
   location.replace('analog/index.html'+location.search+location.hash);
 </script>
 <link rel="stylesheet" href="catalog.css">
+<link rel="stylesheet" href="shared/search.css">
 <header><div class="wrap"><svg width="42" height="43" viewBox="0 0 44 44"><rect x="2" y="3" width="39" height="39" rx="12" fill="#192f37"/><rect x="2" y="1" width="39" height="38" rx="12" fill="#ffdb53" stroke="#192f37" stroke-width="2.5"/><path d="M26 5 10 23H20L17 35 33 16H23Z" fill="#192f37"/></svg>期末速成<span>课程目录</span></div></header>
 <main class="wrap">
 <h1>今天复习<span>哪一门？</span></h1>
@@ -19,4 +20,6 @@ if(params.has('mode')||params.has('view')||/^#unit[1-7]$/.test(location.hash))
 <footer>学习进度保存在当前浏览器中，两种模式分别记录。</footer>
 </main>
 <script src="catalog.js"></script>
+<script src="shared/search-index.js"></script>
+<script src="shared/search.js"></script>
 </html>

@@ -1,0 +1,29 @@
+// 从课程目录和现有讲义提取关键词，离线版不依赖数据库或网络。
+import {readFileSync, writeFileSync} from 'node:fs';
+const root = new URL('../', import.meta.url);
+const read = path => readFileSync(new URL(path, root), 'utf8');
+const catalog = read('catalog.js');
+const data = [];
+const clean = s => s.replace(/<[^>]*>/g,'').replace(/&[a-z]+;/g,' ').replace(/\s+/g,' ').trim();
+
+for (const [,folder,title,count,aliases] of catalog.matchAll(/folder:'([^']+)', title:'([^']+)', count:(\d+), aliases:'([^']*)'/g)) {
+  const chapters = [];
+  const links = [...read(folder+'/index.html').matchAll(/<a href="((?:index|chapter\d+)\.html)"[^>]*title="([^"]+)">(.+?)<\/a>/g)];
+  if (links.length !== Number(count)) throw Error(folder+' 的章节数与目录不一致');
+  for (const [,file,name,short] of links) {
+    const number = chapters.length+1;
+    const source = folder==='analog' ? read(folder+'/'+file) : read(folder+'/lessons/chapter'+number+'.js');
+    const block = source.match(/const topics\s*=\s*\[([\s\S]*?)\r?\n\];/)?.[1] || '';
+    const units = [];
+    for (const [,unit,question,intro] of block.matchAll(/"?name"?\s*:\s*['"]([^'"]+)['"],\s*"?title"?\s*:\s*['"]([^'"]+)['"][\s\S]*?"?intro"?\s*:\s*['"]([^'"]+)['"]/g)) {
+      units.push([clean(unit),clean(question+' '+intro)]);
+    }
+    if (units.length!==6) throw Error(folder+'/'+file+' 未能读取全部知识点');
+    chapters.push({file,name,short:clean(short).replace(/^\d+\s*/,''),units});
+  }
+  data.push({folder,title,aliases,chapters});
+}
+if (!data.length || data.length!==catalog.match(/folder:/g).length) throw Error('请检查课程名称、目录、章数和简称');
+const json = JSON.stringify(data).replaceAll('{"file":','\n    {"file":').replaceAll('{"folder":','\n  {"folder":');
+writeFileSync(new URL('shared/search-index.js',root),'// 自动生成，请运行 node tools/build-search.mjs 更新。\nconst studyIndex = '+json+';\n');
+console.log(data.map(d=>d.title+' '+d.chapters.length+' 章').join('，'));

@@ -22,7 +22,8 @@
 交互逻辑及样式见 `shared/`。各门课程的正文、分集、题目和复习数据见各自的 `lessons/`。
 
 1. 在根目录新建独立课程文件夹，放入封面 `cover.svg`、首章 `index.html`、后续各章 `chapter2.html` 等文件，以及 `review.html`。
-2. 在 `catalog.js` 的 `courses` 数组增加课程目录名、标题、章数、封面底色和简介。每章按六个知识点计算。
-3. 页面中的换课链接指向 `../index.html`。使用独立的进度键，包含课程、章节和学习模式。发布前检查两种模式、手机显示和章节跳转。
+2. 在 `catalog.js` 的 `courses` 数组增加课程目录名、标题、章数、简称（aliases）、封面底色和简介。每章按六个知识点计算。
+3. 按现有章节页引入 shared/search.css、shared/search-index.js 和 shared/search.js。添加学科或修改讲义后，在仓库根目录运行 `node tools/build-search.mjs`，提交更新后的搜索索引。
+4. 页面中的换课链接指向 `../index.html`。使用独立的进度键，包含课程、章节和学习模式。发布前检查两种模式、手机显示和章节跳转。
 
 根目录的旧章节和总复习页面用于兼容早期模电分享链接。下载后可解压并打开根目录的 `index.html`。
