@@ -52,12 +52,11 @@ function reveal(){
 }
 function study(i){
  const t=topics[i];
- return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">速成课 P${t.p}
-</span></div>
+ return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small"><a class="video" href="https://www.bilibili.com/video/${document.body.dataset.video}/?p=${t.p}" target="_blank" rel="noopener">速成课 P${t.p} ↗</a></span></div>
  <h1>${t.title}</h1><p class="lead">${t.intro}</p>
  ${studyFigure(i)}
- <p class="lead">${t.key}</p>
- <details class="extra"><summary>${t.extra[0]}</summary><p>${t.extra[1]}</p></details>
+ ${t.key?'<p class="lead">'+t.key+'</p>':''}
+ ${t.extra?`<details class="extra"><summary>${t.extra[0]}</summary><p>${t.extra[1]}</p></details>`:""}
  <section class="focus"><div class="tagrow"><h3>可能怎么考</h3>${t.types.map(k=>'<span>'+k+'</span>').join('')}</div>
  <p>${t.ask}</p><p><b>审题要点　</b>${t.clue}</p></section>
  <section class="worked"><div class="tagrow"><h3>例题 0${i+1} · ${t.kind}</h3><small>课程模拟题</small></div>
@@ -78,9 +77,9 @@ function refreshRead(){
  })
 }
 function outline(){
- show(chapterLabel+' · 题型速查','<p class="small">按速成课内容整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
+ show(chapterLabel+' · 题型速查','<p class="small">按速成课主题整理，点题型回看对应知识点和例题。</p>'+topics.map((t,i)=>!openAt(i)?'<div class="review blocknote">0'+(i+1)+'　'+t.name+' · 待解锁</div>':`<div class="review"><button onclick="go(${i})">0${i+1}　${t.name} ↗</button><p><b>${t.types.join(' / ')}</b></p><p>${t.ask}</p></div>`).join(''))
 }
-function note(i){let t=topics[i];return '<div class="note"><p>'+t.key+'</p><p style="margin:12px 0"><b>检查思路　</b>'+t.clue+'</p><p>'+t.trap+'</p><a href="https://www.bilibili.com/video/BV1xFCaYLEpu/?p='+t.p+'" target="_blank" rel="noopener">回看速成课 P'+t.p+' ↗</a></div>'}
+function note(i){let t=topics[i];return '<div class="note"><p>'+(t.key||t.intro)+'</p><p style="margin:12px 0"><b>检查思路　</b>'+t.clue+'</p><p>'+t.trap+'</p><a href="https://www.bilibili.com/video/'+document.body.dataset.video+'/?p='+t.p+'" target="_blank" rel="noopener">回看速成课 P'+t.p+' ↗</a></div>'}
 el('book').onclick=()=>show(chapterLabel+' · 复习手册','<p class="small">按知识点展开，查看解题要点与速成课分集。</p>'+topics.slice(0,challenge?read.length+1:6).map((t,i)=>'<details class="review" '+(step===i?'open':'')+'><summary>0'+(i+1)+'　'+t.name+'</summary>'+note(i)+'</details>').join(''));
 function nav(){
 const n=read.length;
@@ -113,7 +112,7 @@ const units=[...topics.map(t=>t.name),'章末检测'];
 el('stage').innerHTML=units.map((name,i)=>(i?`<button class="connector" onclick="go(${i})">${icon('next')}${i===6?'章末检测':'第 0'+(i+1)+' 节 · '+name}</button>`:'')+`<article tabindex="-1" id="unit${i+1}" aria-label="${name}" class="card"></article>`).join('');
 const sections=Array.from(document.querySelectorAll('#stage article'));
 topics.forEach((_,i)=>sections[i].innerHTML=study(i));
-topics.forEach((t,i)=>{if(labData[t.fig])redraw(i,labData[t.fig][6])});
+topics.forEach((t,i)=>{if(t.fig && labData[t.fig])redraw(i,labData[t.fig][6])});
 refreshRead();
 
 function go(i){el('modal').close();if(!openAt(i)){jump(el('practice'+read.length));return}jump(sections[i])}

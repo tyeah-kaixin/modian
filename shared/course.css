@@ -124,3 +124,16 @@ article{overflow-wrap:anywhere}
 .extra{margin:14px 0;padding:10px 14px;background:#edf5f9;border-radius:10px;font-size:15px}
 .extra summary{cursor:pointer;color:#235979;font-weight:bold}
 .extra p{margin-top:9px;line-height:1.85}
+/* 章节较多时保证换行后仍能看清所有入口 */
+.course[style]{grid-template-columns:repeat(var(--cols),minmax(0,1fr))}
+@media(max-width:960px){.course[style]{grid-template-columns:repeat(auto-fit,minmax(110px,1fr))}}
+@media(max-width:780px){.course[style]{grid-template-columns:repeat(4,minmax(0,1fr))}.course[style] a{font-size:12px;min-height:38px;padding:4px 0}.course[style] a span{font-size:11px}}
+.video{color:#146959;text-decoration:none;white-space:nowrap}
+.formula{margin:18px 0;padding:15px 10px;background:#e4f5ef;border:1px solid #b0d8ca;border-radius:16px;text-align:center}
+.formula b{color:#075846;font-size:clamp(17px,3vw,23px);display:block;line-height:1.5}
+.formula small{font-size:14px;display:block;margin:7px 0 0}
+.formula .board{max-width:440px}
+.matrix{display:inline-grid;grid-template-columns:auto auto;gap:1px 12px;vertical-align:middle;border-inline:2px solid;border-radius:6px;padding:2px 8px;margin:2px 5px;line-height:1.2;text-align:center}
+.formula .diagram{max-width:440px}
+.labread{display:block;text-align:center;font-variant-numeric:tabular-nums}
+@media(max-width:380px){.bar .brand{font-size:14px}.course[style] a{font-size:11px}}

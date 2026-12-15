@@ -7,6 +7,7 @@ document.body.classList.toggle('gated',challenge);
 paths.lock='M5 10H19V21H5ZM8 10V7A4 4 0 0 1 16 7V10M12 14V17';
 el('switchline').innerHTML='<div class="modes" role="group" aria-label="学习模式">'+['challenge','all'].map((mode,i)=>'<a href="?mode='+mode+'" '+(challenge===(i===0)?'aria-current="page"':'')+'>'+icon(i?'book':'cup')+(i?'全部展示':'闯关模式')+'</a>').join('')+'</div><button id="resume" hidden></button>';
 document.querySelectorAll('.course a,.pager a').forEach(a=>{a.href=a.getAttribute('href')+modeQuery});
+document.querySelector('.course [aria-current]')?.scrollIntoView({block:'nearest', inline:'center'});
 document.title=(challenge?'闯关 · ':'全部展示 · ')+document.title;
 const sv=(s,w=720,h=286,label='互动图解')=>`<svg class="board" viewBox="0 0 ${w} ${h}" aria-label="${label}" xmlns="http://www.w3.org/2000/svg" fill="${ink}">${s}</svg>`;
 const path=(d,f='none',s=ink,w=3,ext='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${ext}/>`,rect=(x,y,w,h,r,f,s=ink,sw=3)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" stroke="${s}" stroke-width="${sw}"/>`,circ=(x,y,r,f,s=ink,w=3)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" stroke="${s}" stroke-width="${w}"/>`,txt=(x,y,t,size=21,c=ink,weight=750)=>`<text x="${x}" y="${y}" fill="${c}" font-weight="${weight}" font-size="${size}" text-anchor="middle">${t}</text>`,g=(x,y,s,sc=1)=>`<g transform="translate(${x} ${y}) scale(${sc})">${s}</g>`;
@@ -22,9 +23,9 @@ el('cover').innerHTML=sv(path('M-10 110H47L70 87H192L222 117H300M-10 124H49L74 1
 function hands(title,content,reset="resetHands()"){
  return '<section class="hands"><div class="introline"><b>'+icon('hand')+'动手试试</b><span>'+title+'</span><button type="button" onclick="'+reset+'">重来 ↻</button></div>'+content+'</section>'
 }
-const progressKey='signals:'+document.body.dataset.label+modeQuery;
-let step=0, done=[],read=[],results=[],locked=Array(6).fill(false),complete=false,aud,enabled=false;
-try{let save=JSON.parse(localStorage.getItem(progressKey));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=save.locked??locked.map((_,i)=>complete||i<save.cur||(i===save.cur&&save.submitted));complete=locked.every(Boolean)}}catch{}
+const progressKey=document.body.dataset.subject+':'+document.body.dataset.label+modeQuery;
+let step=0, done=[],read=[],results=[],locked=Array(document.body.classList.contains("revision")?7:6).fill(false),complete=false,aud,enabled=false;
+try{let save=JSON.parse(localStorage.getItem(progressKey));if(save){read=save.read??[];done=save.done;results=save.results;complete=save.complete;locked=locked.map((_,i)=>save.locked?.[i]??(i<save.cur||(i===save.cur&&!!save.submitted)));complete=locked.every(Boolean)}}catch{}
 function saveProgress(){try{localStorage.setItem(progressKey,JSON.stringify({read,done,results,locked,complete}))}catch{}}
 function tone(win=false){if(!enabled||!window.AudioContext)return;aud??=new AudioContext();(win?[523,659,784]:[440]).forEach((hz,i)=>{let o=aud.createOscillator(),v=aud.createGain(),t=aud.currentTime+i*.095;o.frequency.value=hz;o.connect(v).connect(aud.destination);v.gain.setValueAtTime(.045,t);v.gain.exponentialRampToValueAtTime(.0001,t+.22);o.start(t);o.stop(t+.23)})}
 function yay(){tone(true);for(let i=0;i<25;i++){let a=document.createElement('i');a.className='spark';a.style.cssText='left:'+Math.random()*100+'%;background:'+[blue,red,green,gold][i%4]+';animation-delay:'+Math.random()*.35+'s';document.body.append(a);setTimeout(()=>a.remove(),1800)}}
