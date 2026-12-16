@@ -4,6 +4,22 @@
   const current = document.body.dataset.subject || (catalog ? '' : 'analog');
   const gated = document.body.classList.contains('gated');
   const cards = [...document.querySelectorAll('#catalog article')];
+  const categoriesBar=document.getElementById('categories');
+  let selected='';
+  function showCards(folders){
+    let visible=0;
+    for(const card of cards){
+      const folder=card.dataset.folder;
+      card.hidden=Boolean(selected && !categories[selected].includes(folder) || folders && !folders.has(folder));
+      if(!card.hidden)visible++;
+    }
+    if(catalog)document.getElementById('count').textContent=visible+' 门';
+  }
+  function choose(name){
+    selected=name;
+    for(const button of categoriesBar.children)button.setAttribute('aria-pressed',button.dataset.filter===selected);
+    update();
+  }
   const clean = s => s.normalize('NFKC').toLowerCase().replace(/[\s()·、，,。._\-]/g,'')
     .replaceAll('傅立叶','傅里叶').replaceAll('拉氏变换','拉普拉斯变换')
     .replaceAll('罗必达','洛必达');
@@ -30,8 +46,23 @@
   const panel=search.querySelector('#find-results'), status=search.querySelector('.find-status'), list=search.querySelector('.find-links');
   const anchor=catalog || document.querySelector('.course');
   if(catalog){
-    input.placeholder='搜学科、章节或知识点，如「高数」「卷积」';
-    anchor.before(search);
+    input.placeholder='搜科目或考点，如「线代」「卷积」';
+    document.getElementById('search-slot').append(search);
+    categoriesBar.after(panel);
+    categoriesBar.addEventListener('click',event=>{
+      const button=event.target.closest('button');
+      if(button)choose(button.dataset.filter);
+    });
+    // 老分享链接和浏览器前进、后退都能定位到被筛掉的课。
+    function revealCourse(){
+      const card=cards.find(c=>'#'+c.id===location.hash);
+      if(!card || !card.hidden)return;
+      input.value='';
+      choose('');
+      card.scrollIntoView();
+    }
+    window.addEventListener('hashchange',revealCourse);
+    window.addEventListener('pageshow',()=>{update();revealCourse()});
   }else{
     anchor.after(search);
     const modal=document.getElementById('modal');
@@ -63,10 +94,11 @@
     clear.hidden=!input.value;
     panel.hidden=!query;
     list.replaceChildren();
-    if(!query){cards.forEach(card=>card.hidden=false);return}
+    if(!query){showCards();return}
     const matches=[];
     for(const row of rows){
       const {course,chapter,words,body}=row;
+      if(selected && !categories[selected].includes(course.folder))continue;
       const prefix=course.keys.filter(k=>query.startsWith(k)).sort((a,b)=>b.length-a.length)[0];
       const term=prefix?query.slice(prefix.length):query;
       let rank;
@@ -81,9 +113,9 @@
     }
     matches.sort((a,b)=>a.rank-b.rank || Number(b.row.course.folder===current)-Number(a.row.course.folder===current));
     const folders=new Set(matches.map(m=>m.row.course.folder));
-    cards.forEach((card,i)=>card.hidden=!folders.has(studyIndex[i].folder));
+    showCards(folders);
     const links=matches.filter(m=>!catalog || m.row.chapter);
-    status.textContent=!matches.length?'没找到相关内容，试试「线代」「二极管」或「积分」':
+    status.textContent=!matches.length?(selected?'这个分类里没找到，选「全部课程」再试试。':'没找到相关内容，试试「线代」「二极管」或「积分」'):
       (catalog?'找到 '+folders.size+' 门课'+(links.length?' · '+links.length+' 条相关内容':''):'找到 '+links.length+' 条结果')+
       (links.length && !gated?' · 点击直达讲义':'');
     for(const {row} of links){
@@ -113,7 +145,7 @@
   function reset(){input.value='';update()}
   input.addEventListener('input',update);
   clear.addEventListener('click',()=>{reset();input.focus()});
-  search.addEventListener('keydown',event=>{
+  function navigateResults(event){
     if(event.isComposing)return;
     if(event.key==='Escape' && input.value){event.preventDefault();reset();input.focus()}
     if(event.target===input && event.key==='Enter'){
@@ -127,7 +159,23 @@
       const node=result?(next?result.nextElementSibling:result.previousElementSibling||input):next?list.firstElementChild:null;
       if(node){event.preventDefault();node.focus()}
     }
-  });
-  window.addEventListener('pageshow',update);
+  }
+  search.addEventListener('keydown',navigateResults);
+  if(catalog)panel.addEventListener('keydown',navigateResults);
+  else window.addEventListener('pageshow',update);
   update();
 })();
+
+// 所有讲义（含旧版模电）都使用同一搜索入口。仅从路线进入时才加载导航。
+if(!document.getElementById('catalog') && new URLSearchParams(location.search).has('sprint')){
+  const css=document.createElement('link');
+  css.rel='stylesheet';
+  css.href='../shared/sprint-lesson.css?v=34';
+  document.head.append(css);
+  for(const name of ['sprint','sprint-data','sprint-lesson']){
+    const script=document.createElement('script');
+    script.async=false;
+    script.src='../shared/'+name+'.js?v=34';
+    document.body.append(script);
+  }
+}

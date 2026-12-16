@@ -33,18 +33,58 @@ const courses=[
   {folder:'power', title:'电力电子技术', count:6, aliases:'电力电子 电力电子学 电力电子变换技术 电气', color:'#b6e8d4', topics:'器件、整流、逆变、直流斩波、交流调压与 PWM'},
   {folder:'java', title:'Java 语言程序设计', count:6, aliases:'Java程序设计 Java语言 Java编程 面向对象程序设计', color:'#fed6ad', topics:'数组、字符串、对象、继承、异常、集合与多线程'}
 ];
-const icons={cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17',book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21'};
-const icon=key=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[key]+'"/></svg>';
-document.getElementById('catalog').innerHTML=courses.map(({folder,title,count,color,topics})=>`
-  <article id="course-${folder}" aria-label="${title}">
-    <img width="490" height="180" style="background:${color}" src="${folder}/cover.svg" alt="">
+const categories = {
+  '数学与基础科学': ['calculus','calculus2','linear','probability','physics','complex','numerical','operations'],
+  '计算机与编程': ['c-language','python','java','structures','discrete','organization','os','network','database'],
+  '电子信息与通信': ['analog','digital','signals','dsp','communication','highfreq','fields','mcu'],
+  '电气与自动化': ['circuits','control','power'],
+  '机械与工程': ['mechanics','materials','design','drawing','fluids']
+};
+const catalog=document.getElementById('catalog');
+const subject=document.getElementById('subject');
+const planForm=document.getElementById('plan');
+const filters=document.getElementById('categories');
+const byId=new Map(courses.map(c=>[c.folder,c]));
+const saved=sprint.recent();
+const current=params.get('course');
+subject.innerHTML=Object.entries(categories).map(([name,ids])=>
+  '<optgroup label="'+name+'">'+ids.map(id=>'<option value="'+id+'">'+byId.get(id).title+'</option>').join('')+'</optgroup>'
+).join('');
+subject.value=byId.has(current)?current:byId.has(saved?.folder)?saved.folder:courses[0].folder;
+planForm.querySelector('.times').innerHTML=sprint.radios(saved?.time || '120');
+filters.innerHTML=['全部课程',...Object.keys(categories)].map((name,i)=>
+  '<button type="button" aria-pressed="'+(i===0)+'" data-filter="'+(i?name:'')+'">'+name+'</button>'
+).join('');
+const clockIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8.6"/><path d="M3 6l4-4m10 0 4 4m-9 2v5l3 2"/></svg>';
+catalog.innerHTML=courses.map(({folder,title,count,color,topics},i)=>`
+  <article id="course-${folder}" data-folder="${folder}" aria-label="${title}">
+    <img width="490" height="180" ${i>5?'loading="lazy"':''} style="background:${color}" src="${folder}/cover.svg" alt="">
     <section>
       <div class="meta"><span>${count} 章 · ${count*6} 个知识点</span><a href="${folder}/review.html?mode=all">考前总复习 ↗</a></div>
-      <h2>${title}</h2>
+      <h3>${title}</h3>
       <p>${topics}</p>
       <div class="actions">
-        <a href="${folder}/index.html?mode=challenge">${icon('cup')}闯关模式</a>
-        <a href="${folder}/index.html?mode=all">${icon('book')}全部展示</a>
+        <a class="fast">${clockIcon}明天就考</a>
+        <a href="${folder}/index.html?mode=challenge">闯关模式</a>
+        <a href="${folder}/index.html?mode=all">全部展示</a>
       </div>
     </section>
   </article>`).join('');
+
+function updateLinks(){
+  const time=planForm.elements.time.value;
+  for(const card of catalog.children)card.querySelector('.fast').href=sprint.url(card.dataset.folder,time);
+}
+function showRecent(){
+  const last=sprint.recent(), box=document.getElementById('recent');
+  box.hidden=!byId.has(last?.folder);
+  if(box.hidden)return;
+  const label=last.count===last.total?'回顾路线':'继续复习';
+  box.innerHTML='<b></b><a href="'+sprint.url(last.folder,last.time)+'">'+label+' →</a>';
+  box.firstChild.textContent=byId.get(last.folder).title+' · '+sprint.times[last.time][0]+' · 已完成 '+last.count+'/'+last.total;
+}
+planForm.addEventListener('change',updateLinks);
+window.addEventListener('pageshow',()=>{showRecent();updateLinks()});
+window.addEventListener('storage',showRecent);
+showRecent();
+updateLinks();

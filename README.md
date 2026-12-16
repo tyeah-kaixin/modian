@@ -2,6 +2,21 @@
 
 [打开课程目录](https://tyeah-kaixin.github.io/modian/)
 
+## 明天就考
+
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程分类。关键词搜索和分类可以一起用。33 门课提供 132 条复习路线，选择课程和时间即可开始。
+
+| 剩余时间 | 复习安排 | 以通信原理为例 |
+| --- | --- | --- |
+| 30 分钟 | 5 张速记卡、易混概念、交卷前检查 | [公式速记](https://tyeah-kaixin.github.io/modian/sprint.html?course=communication&time=30) |
+| 2 小时 | 5 张速记卡、4 道大题带练、1 道综合题和全课自测 | [大题带练](https://tyeah-kaixin.github.io/modian/sprint.html?course=communication&time=120) |
+| 5 小时 | 速记、互动、带练、两章检测、3 道综合题、全课自测和检查 | [练习自测](https://tyeah-kaixin.github.io/modian/sprint.html?course=communication&time=300) |
+| 1 天以上 | 逐章闯关、全课抽背与辨析、综合题、自测和检查 | [完整闯关](https://tyeah-kaixin.github.io/modian/sprint.html?course=communication&time=day) |
+
+用时为建议值，复习内容可按校内考试范围取舍。路线页勾选任务，或在讲义底部点「完成并继续」。勾选记录按科目和时间档保存在当前浏览器，首页可继续上次的路线。勾选任务不会代替原有闯关或修改检测成绩。
+
+## 课程目录
+
 | 课程 | 闯关模式 | 全部展示 | 总复习 |
 | --- | --- | --- | --- |
 | 模拟电子技术 | [逐节练习](analog/index.html?mode=challenge) | [七章讲义](analog/index.html?mode=all) | [考前复习](analog/review.html) |
@@ -57,8 +72,9 @@
 交互逻辑及样式见 `shared/`。各门课程的正文、分集、题目和复习数据见各自的 `lessons/`。
 
 1. 在根目录新建独立课程文件夹，放入封面 `cover.svg`、首章 `index.html`、后续各章 `chapter2.html` 等文件，以及 `review.html`。
-2. 在 `catalog.js` 的 `courses` 数组增加课程目录名、标题、章数、简称（aliases）、封面底色和简介。每章按六个知识点计算。
+2. 在 `catalog.js` 的 `courses` 数组增加课程目录名、标题、章数、简称（aliases）、封面底色和简介，并加入 `categories` 里的一个分类。每章按六个知识点计算。
 3. 新课可在各自的 lessons/workshops.js 中提供 courseWorkshops，键为课程目录名加章号。在 shared/workshops.js 前加载它。按现有章节页引入 shared/search.css、shared/search-index.js 和 shared/search.js。添加学科或修改讲义后，在仓库根目录运行 `node tools/build-search.mjs`，提交更新后的搜索索引。
-4. 页面中的换课链接指向 `../index.html`。使用独立的进度键，包含课程、章节和学习模式。发布前检查两种模式、手机显示和章节跳转。
+4. 在 `shared/sprint-data.js` 填写 5 张速记卡、4 个带练位置、2 个互动位置、3 道综合题的题名和两小时路线选用的综合题序号。位置用章号乘 10 加节号表示。前两道带练应来自不同章节，用于五小时路线的章末检测。运行 `node tools/check-sprint.mjs` 校验目录、时间和任务入口，再通过浏览器检查带练与互动的实际位置。
+5. 页面中的换课链接指向 `../index.html`。使用独立的进度键，包含课程、章节和学习模式。发布前检查两种模式、手机显示和章节跳转。
 
 根目录的旧章节和总复习页面用于兼容早期模电分享链接。下载后可解压并打开根目录的 `index.html`。
