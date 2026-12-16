@@ -9,7 +9,7 @@ const params=new URLSearchParams(location.search);
 if(params.has('mode')||params.has('view')||/^#unit[1-7]$/.test(location.hash))
   location.replace('analog/index.html'+location.search+location.hash);
 </script>
-<link rel="stylesheet" href="catalog.css?v=79">
+<link rel="stylesheet" href="catalog.css?v=80">
 <link rel="stylesheet" href="shared/search.css?v=34">
 <meta name="author" content="New_idea">
 <link rel="icon" type="image/png" href="shared/new-idea-icon.png">
@@ -38,41 +38,22 @@ if(params.has('mode')||params.has('view')||/^#unit[1-7]$/.test(location.hash))
   <div id="search-slot"></div>
 </div>
 <nav id="categories" aria-label="课程分类"></nav>
-<button type="button" id="support" aria-haspopup="dialog" aria-controls="thanks">
-  <svg width="40" height="40" viewBox="0 0 40 40" aria-hidden="true">
-    <path d="M20 35C15 30 3 23 3 13C3 4 14 1 20 10C26 1 37 4 37 13C37 23 25 30 20 35Z" fill="#ff9c90" stroke="currentColor" stroke-width="2.4"/>
-    <path d="M9 14Q9 10 13 10" fill="none" stroke="white" stroke-width="3" stroke-linecap="round"/>
-    <path d="M15 17v2m10-2v2m-8 3q3 4 6 0" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2"/>
-  </svg>
-  <span><strong>喜欢的话，支持一下吧</strong><small>全部课程免费开放，支持完全自愿。</small></span>
-  <b>支持 New_idea <span aria-hidden="true">↗</span></b>
-</button>
-<dialog id="thanks" aria-labelledby="thanks-title" aria-describedby="thanks-note">
-  <form method="dialog"><button aria-label="关闭" autofocus>×</button></form>
-  <h2 id="thanks-title">谢谢你支持 New_idea</h2>
-  <p id="thanks-note">如果这里的讲义和练习帮你弄懂了一道题，欢迎请我们喝杯奶茶。金额随心，所有课程都可以免费学。</p>
-  <img src="shared/new-idea-support.jpg" width="828" height="1128" alt="New_idea 微信收款码" loading="lazy">
-  <p>用微信扫一扫，或保存图片后从微信相册识别。</p>
-  <a href="shared/new-idea-support.jpg" download="New_idea.jpg">保存收款码</a>
-  <form method="dialog"><button class="go">继续复习 →</button></form>
-</dialog>
-<script>
-{
-  const popup=document.getElementById('thanks');
-  document.getElementById('support').onclick=()=>popup.showModal();
-  popup.onclick=event=>{
-    if(event.target!==popup)return;
-    const box=popup.getBoundingClientRect();
-    if(event.clientX<box.left||event.clientX>box.right||event.clientY<box.top||event.clientY>box.bottom)popup.close();
-  };
-}
-</script>
-<div id="catalog"></div>
+<div id="catalog">
+  <a id="letter-card" class="paper" href="letter.html">
+    <img width="490" height="180" src="shared/letter.svg" alt="">
+    <section>
+      <div class="meta"><span>第 0 章 · 置顶</span>约 1 分钟读完</div>
+      <h3>我们想说的话</h3>
+      <p>写给正在赶期末的你。哪怕只剩一个晚上，也有来得及弄懂的那道题。</p>
+      <span class="go">拆开这封信 →</span>
+    </section>
+  </a>
+</div>
 <noscript><a href="analog/index.html">模拟电子技术</a> · <a href="signals/index.html">信号与系统</a> · <a href="digital/index.html">数字电子技术</a> · <a href="physics/index.html">大学物理</a> · <a href="calculus/index.html">高等数学（上）</a> · <a href="linear/index.html">线性代数</a> · <a href="calculus2/index.html">高等数学（下）</a> · <a href="probability/index.html">概率论与数理统计</a> · <a href="circuits/index.html">电路分析基础</a> · <a href="c-language/index.html">C 语言程序设计</a> · <a href="control/index.html">自动控制原理</a> · <a href="structures/index.html">数据结构</a> · <a href="discrete/index.html">离散数学</a> · <a href="complex/index.html">复变函数与积分变换</a> · <a href="mechanics/index.html">理论力学</a> · <a href="dsp/index.html">数字信号处理</a> · <a href="organization/index.html">计算机组成原理</a> · <a href="os/index.html">操作系统</a> · <a href="network/index.html">计算机网络</a> · <a href="materials/index.html">材料力学</a> · <a href="communication/index.html">通信原理</a> · <a href="database/index.html">数据库系统概论</a> · <a href="design/index.html">机械设计基础</a> · <a href="numerical/index.html">数值分析</a> · <a href="mcu/index.html">单片机原理及应用</a> · <a href="drawing/index.html">工程制图</a> · <a href="python/index.html">Python 程序设计</a> · <a href="operations/index.html">运筹学</a> · <a href="highfreq/index.html">高频电子线路</a> · <a href="fluids/index.html">流体力学</a> · <a href="fields/index.html">电磁场与电磁波</a> · <a href="power/index.html">电力电子技术</a> · <a href="java/index.html">Java 语言程序设计</a> · <a href="micro/index.html">微观经济学</a> · <a href="macro/index.html">宏观经济学</a> · <a href="accounting/index.html">基础会计</a> · <a href="finance/index.html">财务管理</a> · <a href="econometrics/index.html">计量经济学</a> · <a href="statistics/index.html">统计学</a> · <a href="management/index.html">管理学</a> · <a href="intermediate/index.html">中级财务会计</a> · <a href="publicfinance/index.html">财政学</a> · <a href="marketing/index.html">市场营销学</a> · <a href="trade/index.html">国际经济学</a> · <a href="audit/index.html">审计学</a> · <a href="managerial/index.html">管理会计</a> · <a href="cost/index.html">成本会计</a> · <a href="banking/index.html">金融学</a> · <a href="marx/index.html">马克思主义基本原理</a> · <a href="history/index.html">中国近现代史纲要</a> · <a href="ethics/index.html">思想道德与法治</a> · <a href="mao/index.html">毛泽东思想和中国特色社会主义理论体系概论</a> · <a href="psychology/index.html">普通心理学</a> · <a href="edpsych/index.html">教育心理学</a> · <a href="anatomy/index.html">系统解剖学</a> · <a href="biochem/index.html">生物化学</a> · <a href="cell/index.html">细胞生物学</a> · <a href="criminal/index.html">刑法总论</a> · <a href="civil/index.html">民法学总论</a> · <a href="jurisprudence/index.html">法理学</a> · <a href="cpp/index.html">C++ 程序设计</a> · <a href="ml/index.html">机器学习</a> · <a href="gametheory/index.html">博弈论</a> · <a href="modern/index.html">现代汉语（上）</a> · <a href="ancient/index.html">古代汉语（上）</a> · <a href="media/index.html">传播学</a> · <a href="arts/index.html">艺术学概论</a> · <a href="education/index.html">教育学原理</a> · <a href="development/index.html">发展心理学</a> · <a href="sociology/index.html">社会学概论</a> · <a href="logic/index.html">逻辑学</a> · <a href="physiology/index.html">生理学</a> · <a href="pathology/index.html">病理学</a> · <a href="pharmacology/index.html">药理学</a> · <a href="inorganic/index.html">无机化学</a> · <a href="organic/index.html">有机化学</a> · <a href="analytical/index.html">分析化学</a> · <a href="physchem/index.html">物理化学</a></noscript>
 <footer>复习路线、闯关和全部展示的进度分别保存在当前浏览器中。</footer>
 </main>
 <script src="shared/sprint.js?v=78"></script>
-<script src="catalog.js?v=78"></script>
+<script src="catalog.js?v=80"></script>
 <script src="shared/search-index.js?v=78"></script>
 <script src="shared/search.js?v=78"></script>
 </html>

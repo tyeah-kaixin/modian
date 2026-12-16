@@ -110,7 +110,7 @@ filters.innerHTML=['全部课程',...Object.keys(categories)].map((name,i)=>
   '<button type="button" aria-pressed="'+(i===0)+'" data-filter="'+(i?name:'')+'">'+name+'</button>'
 ).join('');
 const clockIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8.6"/><path d="M3 6l4-4m10 0 4 4m-9 2v5l3 2"/></svg>';
-catalog.innerHTML=courses.map(({folder,title,count,color,topics,demo,action},i)=>`
+catalog.insertAdjacentHTML('beforeend',courses.map(({folder,title,count,color,topics,demo,action},i)=>`
   <article id="course-${folder}" data-folder="${folder}" aria-label="${title}">
     <img width="490" height="180" ${i>5?'loading="lazy"':''} style="background:${color}" src="${folder}/cover.svg" alt="">
     <section>
@@ -123,11 +123,11 @@ catalog.innerHTML=courses.map(({folder,title,count,color,topics,demo,action},i)=
         <a href="${folder}/index.html?mode=all">全部展示</a>
       </div>
     </section>
-  </article>`).join('');
+  </article>`).join(''));
 
 function updateLinks(){
   const time=planForm.elements.time.value;
-  for(const card of catalog.children)card.querySelector('.fast').href=sprint.url(card.dataset.folder,time);
+  for(const card of catalog.querySelectorAll("article[data-folder]"))card.querySelector('.fast').href=sprint.url(card.dataset.folder,time);
 }
 function showRecent(){
   const last=sprint.recent(), box=document.getElementById('recent');

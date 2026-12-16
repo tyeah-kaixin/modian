@@ -54,30 +54,10 @@ h2{font-size:28px;letter-spacing:-.03em;line-height:1.4}
 #categories button{background:var(--paper);border:1.5px solid #829e97;padding:7px 17px;font-weight:700;border-radius:50px;font-size:14px}
 #categories button[aria-pressed=true]{background:var(--ink);color:white;border-color:var(--ink)}
 #categories button:hover{border-color:var(--ink)}
-#support{display:flex;align-items:center;gap:15px;width:100%;margin:0 0 24px;padding:14px 20px;background:#fff2cc;text-align:left;border:2px solid;border-radius:17px;box-shadow:3px 4px var(--ink)}
-#support strong,#support small{display:block}
-#support strong{font-size:18px}
-#support small{color:var(--muted)}
-#support b{margin-left:auto;border:1.5px solid;border-radius:12px;background:var(--paper);padding:7px 15px;font-size:14px}
-#support:hover b{background:var(--sun)}
-#thanks{width:min(92vw,420px);max-height:92dvh;background:var(--paper);color:var(--ink);border-radius:22px;border:2px solid;padding:24px;text-align:center;box-shadow:4px 5px var(--ink);overscroll-behavior:contain}
-#thanks::backdrop{background:#142d38a8}
-body:has(#thanks[open]){overflow:hidden}
-#thanks h2{font-size:21px;padding-right:22px}
-#thanks p{font-size:14px;margin-top:10px}
-#thanks form:first-child button{position:absolute;right:9px;top:10px;border:none;background:none;font-size:25px;width:40px;height:40px;line-height:1}
-#thanks img{display:block;width:min(100%,278px,36dvh);height:auto;border-radius:12px;margin:16px auto 0}
-#thanks a{display:inline-block;padding:9px 0 14px;font-size:14px;text-decoration:underline}
-@media(max-width:600px){
-  #support{gap:9px;padding:12px}
-  #support svg{width:30px}
-  #support strong{font-size:16px}
-  #support small{font-size:12px}
-  #support b{font-size:0;padding:0;border:0;background:none}
-  #support b span{font-size:20px}
-  #thanks{padding:21px 16px}
-  #thanks h2{font-size:18px}
-}
+#letter-card{display:flex;flex-direction:column;color:var(--ink);text-decoration:none;border-radius:18px;box-shadow:3px 4px var(--ink);background:#fff9e9}
+#letter-card .meta span{background:#ffe093;color:var(--ink)}
+#letter-card .go{margin-top:auto;min-height:42px;font-size:15px;box-shadow:0 2px}
+#letter-card:hover .go{background:#ffe68b}
 #catalog{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px 23px;margin:0 0 26px}
 #catalog article{display:flex;flex-direction:column;scroll-margin-top:20px;border-radius:18px;box-shadow:3px 4px var(--ink)}
 #catalog article[hidden]{display:none}
