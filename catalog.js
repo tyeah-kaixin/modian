@@ -46,15 +46,34 @@ const courses=[
   {folder:'audit', title:'审计学', count:6, aliases:'审计 财务报表审计 审计实务 查账 风险评估 期末加油站', color:'#c9c7ff', topics:'审计认定、重要性、证据、抽样、业务循环与报告', demo:'chapter5.html?mode=all#unit3', action:'查账找错'},
   {folder:'managerial', title:'管理会计', count:6, aliases:'管理会计学 管会 本量利 盈亏平衡点 边际贡献 高数帮', color:'#bbebde', topics:'成本性态、变动成本法、保本分析与经营决策', demo:'chapter4.html?mode=all#unit3', action:'试算保本点'},
   {folder:'cost', title:'成本会计', count:6, aliases:'成本会计学 成本核算 约当产量 分步法 成会 绩满满', color:'#ffe59c', topics:'费用分配、约当产量、品种法、分批法与分步法', demo:'chapter3.html?mode=all#unit3', action:'分配生产成本'},
-  {folder:'banking', title:'金融学', count:6, aliases:'货币银行学 货币金融学 金融学原理 央行 存款准备金 期末加油站', color:'#b3e6e8', topics:'利率、信用、商业银行、货币创造与货币政策', demo:'chapter4.html?mode=all#unit3', action:'模拟货币创造'}
+  {folder:'banking', title:'金融学', count:6, aliases:'货币银行学 货币金融学 金融学原理 央行 存款准备金 期末加油站', color:'#b3e6e8', topics:'利率、信用、商业银行、货币创造与货币政策', demo:'chapter4.html?mode=all#unit3', action:'模拟货币创造'},
+  {folder:'marx', title:'马克思主义基本原理', count:6, aliases:'马原 马克思主义基本原理概论 马克思 马哲 番茄小詹学姐', color:'#ffd99f', topics:'辩证法、实践、社会历史、商品与剩余价值', demo:'chapter4.html?mode=all#unit5', action:'拆解工作日'},
+  {folder:'history', title:'中国近现代史纲要', count:6, aliases:'近代史 近现代史 史纲 中国近代史纲要 景天学长', color:'#fbc8b9', topics:'时间线、历史转折与材料题中的因果关系', demo:'chapter2.html?mode=all#unit3', action:'还原时间轴'},
+  {folder:'ethics', title:'思想道德与法治', count:6, aliases:'思修 思法 思想道德修养与法律基础 景天学长', color:'#bce5cf', topics:'人生观、理想信念、价值观、道德与法治', demo:'chapter4.html?mode=all#unit3', action:'给价值观分组'},
+  {folder:'mao', title:'毛泽东思想和中国特色社会主义理论体系概论', count:6, aliases:'毛概 毛中特 毛泽东思想 邓小平理论 景天学长', color:'#ffd0bc', topics:'理论形成、革命道路、社会主义建设与改革', demo:'chapter3.html?mode=all#unit3', action:'拼出一化三改'},
+  {folder:'psychology', title:'普通心理学', count:6, aliases:'普心 心理学 记忆力 数学建模老哥', color:'#e0d3ff', topics:'注意、感觉、知觉、记忆与想象', demo:'chapter5.html?mode=all#unit3', action:'挑战短时记忆'},
+  {folder:'edpsych', title:'教育心理学', count:6, aliases:'教心 教育学心理学 教心学 备考_期末加油站', color:'#b3e5f6', topics:'学习理论、动机、技能、问题解决与品德', demo:'chapter2.html?mode=all#unit3', action:'当一次班主任'},
+  {folder:'anatomy', title:'系统解剖学', count:6, aliases:'系解 解剖学 人体解剖学 血液循环 数学建模老哥', color:'#f9c3be', topics:'运动、内脏、脉管、感觉器与神经系统', demo:'chapter4.html?mode=all#unit6', action:'追踪血液循环'},
+  {folder:'biochem', title:'生物化学', count:6, aliases:'生化 医学生物化学 糖代谢 数学建模老哥', color:'#b3e6d7', topics:'蛋白质、核酸、酶与物质代谢', demo:'chapter3.html?mode=all#unit4', action:'调节酶促曲线'},
+  {folder:'cell', title:'细胞生物学', count:6, aliases:'细生 细胞生物 细胞器 数学建模老哥', color:'#c8e2ff', topics:'膜运输、细胞器、信号转导与细胞周期', demo:'chapter3.html?mode=all#unit3', action:'探索细胞'},
+  {folder:'criminal', title:'刑法总论', count:6, aliases:'刑法 刑总 刑法学 犯罪论 数学建模老哥', color:'#ffd9b2', topics:'犯罪构成、停止形态、共同犯罪与刑罚', demo:'chapter4.html?mode=all#unit3', action:'推演案件进程'},
+  {folder:'civil', title:'民法学总论', count:6, aliases:'民法 民总 民法总论 民法典 数学建模老哥', color:'#c4e8dc', topics:'民事主体、法律行为、代理、责任与时效', demo:'chapter3.html?mode=all#unit3', action:'判断交易效力'},
+  {folder:'jurisprudence', title:'法理学', count:6, aliases:'法理 法律基础 法学理论 数学建模老哥', color:'#d9d3fa', topics:'法的价值与效力、法律关系、解释与推理', demo:'chapter6.html?mode=all#unit6', action:'辨认解释方法'},
+  {folder:'cpp', title:'C++ 程序设计', count:6, aliases:'C++ C加加 CPP 面向对象程序设计 数学建模老哥', color:'#ace0f4', topics:'表达式、循环、数组、指针、类与多态', demo:'chapter2.html?mode=all#unit4', action:'单步运行循环'},
+  {folder:'ml', title:'机器学习', count:6, aliases:'ML Machine Learning 机器学习基础 聚类 数学建模老哥', color:'#bfebd2', topics:'分类指标、逻辑回归、决策树、支持向量机与聚类', demo:'chapter6.html?mode=all#unit3', action:'动手分簇'},
+  {folder:'gametheory', title:'博弈论', count:6, aliases:'博弈 纳什均衡 囚徒困境 数学建模老哥', color:'#ffe2a6', topics:'支付矩阵、混合策略、动态博弈与信念更新', demo:'chapter2.html?mode=all#unit4', action:'模拟价格战'}
 ];
 const categories = {
   '数学与基础科学': ['calculus','calculus2','linear','probability','physics','complex','numerical','operations'],
-  '计算机与编程': ['c-language','python','java','structures','discrete','organization','os','network','database'],
+  '计算机与编程': ['c-language','python','java','structures','discrete','organization','os','network','database','cpp', 'ml'],
   '电子信息与通信': ['analog','digital','signals','dsp','communication','highfreq','fields','mcu'],
   '电气与自动化': ['circuits','control','power'],
   '机械与工程': ['mechanics','materials','design','drawing','fluids'],
-  '经济与管理': ['micro','macro','accounting','finance','econometrics','statistics','management','intermediate','publicfinance','marketing','trade','audit','managerial','cost','banking']
+  '经济与管理': ['micro','macro','accounting','finance','econometrics','statistics','management','intermediate','publicfinance','marketing','trade','audit','managerial','cost','banking','gametheory'],
+  '公共必修': ['marx', 'history', 'ethics', 'mao'],
+  '教育与心理': ['psychology', 'edpsych'],
+  '医学与生命科学': ['anatomy', 'biochem', 'cell'],
+  '法学': ['criminal', 'civil', 'jurisprudence']
 };
 const catalog=document.getElementById('catalog');
 const subject=document.getElementById('subject');

@@ -175,7 +175,7 @@ if(!document.getElementById('catalog') && new URLSearchParams(location.search).h
   for(const name of ['sprint','sprint-data','sprint-lesson']){
     const script=document.createElement('script');
     script.async=false;
-    script.src='../shared/'+name+'.js?v=48';
+    script.src='../shared/'+name+'.js?v=63';
     document.body.append(script);
   }
 }

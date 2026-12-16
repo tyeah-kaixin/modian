@@ -1,0 +1,27 @@
+#studio{margin-top:12px;line-height:1.65;overflow-wrap:anywhere}
+#studio p{margin:8px 0 12px}
+#studio .tilebox,#studio .pay{display:flex;flex-wrap:wrap;justify-content:center;gap:9px;margin:14px 0}
+#studio button,#studio select,#studio .tilebox b{border:1.6px solid var(--ink);border-radius:12px;min-height:40px;background:#fffef7;color:var(--ink);font:inherit;font-weight:700;cursor:pointer;max-width:100%;padding:6px 11px;box-shadow:1px 2px var(--ink)}
+#studio button:active,#studio .lit,#studio .tilebox .lit{background:#ffdb53;transform:translateY(1px);box-shadow:none}
+#studio label{display:block;margin:12px 0;font-weight:700}
+#studio select{display:block;width:100%;margin-top:6px;font-size:15px}
+#studio output{float:right;color:#075846}
+#studio input{display:block;width:100%;accent-color:#087964;min-height:28px}
+#studio .resultbox,#studio pre{background:#fffef8;padding:12px 14px;border:1px solid #9cc7b9;border-radius:13px;font-size:15px}
+#studio pre{white-space:pre-wrap}
+#studio .bin{padding:6px 4px;border-top:1px dashed #74ab99}
+#studio .meter{background:#ffad91;border-radius:16px;overflow:hidden;margin:6px 0 10px}
+#studio .meter div{height:15px;background:#087964}
+#studio svg{width:100%;display:block;height:auto;background:#fffef8;border-radius:12px;margin:auto}
+#studio .pay{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;align-items:center}
+#studio .map{position:relative}
+#studio .pins button{position:absolute;min-height:0;opacity:0;transform:translate(-50%,-50%);width:11%;aspect-ratio:1;padding:0}
+#studio .pins button:focus-visible{opacity:1;background:transparent;outline:3px solid #ae4317}
+@media(max-width:520px){#studio,#studio .resultbox{font-size:14px}#studio button{padding:6px 8px}#studio .pay{gap:6px}.lesson .introline{flex-wrap:wrap}.lesson .card{overflow-wrap:anywhere}}
+.rebuild{padding:10px 12px;background:#fffef7;border-radius:12px;margin:14px 0;color:var(--ink)}
+.rebuild summary{cursor:pointer;color:#086352;font-weight:700}
+.rebuild button{font:inherit;text-align:left;background:#e4f5ef;border:1px solid #629b89;border-radius:9px;padding:9px 12px;margin:6px 0;color:inherit;display:block;width:100%}
+.rebuild button:hover{background:#fff1ac}
+.guided [hidden]{display:none}
+.lesson .formula .recall-line{font-size:14px;border:1px solid #64988f;background:#fffef7;color:#006552;padding:6px 14px;margin:8px auto 0;border-radius:16px;cursor:pointer}
+.lesson .formula [hidden],.lesson .lead[hidden]{display:none}

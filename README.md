@@ -4,7 +4,7 @@
 
 ## 明天就考
 
-首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理分类。关键词搜索和分类可以一起用。48 门课提供 192 条复习路线，选择课程和时间即可开始。
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理、公共必修、医学与生命科学、法学、教育与心理分类。关键词搜索和分类可以一起用。63 门课提供 252 条复习路线，选择课程和时间即可开始。
 
 | 剩余时间 | 复习安排 | 以通信原理为例 |
 | --- | --- | --- |
@@ -67,6 +67,21 @@
 | [管理会计](https://www.bilibili.com/video/BV1xL4y1A72H/) | [逐节练习](managerial/index.html?mode=challenge) | [6 章讲义](managerial/index.html?mode=all) | [考前复习](managerial/review.html) |
 | [成本会计](https://www.bilibili.com/video/BV1hB4y1S7wH/) | [逐节练习](cost/index.html?mode=challenge) | [6 章讲义](cost/index.html?mode=all) | [考前复习](cost/review.html) |
 | [金融学](https://www.bilibili.com/video/BV147421o7b2/) | [逐节练习](banking/index.html?mode=challenge) | [6 章讲义](banking/index.html?mode=all) | [考前复习](banking/review.html) |
+| [马克思主义基本原理](https://www.bilibili.com/video/BV11a4y1B75j/) | [逐节练习](marx/index.html?mode=challenge) | [6 章讲义](marx/index.html?mode=all) | [考前复习](marx/review.html) |
+| [中国近现代史纲要](https://www.bilibili.com/video/BV1UAreBCEWZ/) | [逐节练习](history/index.html?mode=challenge) | [6 章讲义](history/index.html?mode=all) | [考前复习](history/review.html) |
+| [思想道德与法治](https://www.bilibili.com/video/BV1vaiZBVE1x/) | [逐节练习](ethics/index.html?mode=challenge) | [6 章讲义](ethics/index.html?mode=all) | [考前复习](ethics/review.html) |
+| [毛泽东思想和中国特色社会主义理论体系概论](https://www.bilibili.com/video/BV1bTrPBbE2g/) | [逐节练习](mao/index.html?mode=challenge) | [6 章讲义](mao/index.html?mode=all) | [考前复习](mao/review.html) |
+| [普通心理学](https://www.bilibili.com/video/BV1BDCzYWEw8/) | [逐节练习](psychology/index.html?mode=challenge) | [6 章讲义](psychology/index.html?mode=all) | [考前复习](psychology/review.html) |
+| [教育心理学](https://www.bilibili.com/video/BV1i71cYJE4d/) | [逐节练习](edpsych/index.html?mode=challenge) | [6 章讲义](edpsych/index.html?mode=all) | [考前复习](edpsych/review.html) |
+| [系统解剖学](https://www.bilibili.com/video/BV1N3kuY1EBa/) | [逐节练习](anatomy/index.html?mode=challenge) | [6 章讲义](anatomy/index.html?mode=all) | [考前复习](anatomy/review.html) |
+| [生物化学](https://www.bilibili.com/video/BV1Hrq1YAE6Z/) | [逐节练习](biochem/index.html?mode=challenge) | [6 章讲义](biochem/index.html?mode=all) | [考前复习](biochem/review.html) |
+| [细胞生物学](https://www.bilibili.com/video/BV1xVLtzGEQu/) | [逐节练习](cell/index.html?mode=challenge) | [6 章讲义](cell/index.html?mode=all) | [考前复习](cell/review.html) |
+| [刑法总论](https://www.bilibili.com/video/BV1G7k9YJENj/) | [逐节练习](criminal/index.html?mode=challenge) | [6 章讲义](criminal/index.html?mode=all) | [考前复习](criminal/review.html) |
+| [民法学总论](https://www.bilibili.com/video/BV17gqYBLECF/) | [逐节练习](civil/index.html?mode=challenge) | [6 章讲义](civil/index.html?mode=all) | [考前复习](civil/review.html) |
+| [法理学](https://www.bilibili.com/video/BV12kikBnEnY/) | [逐节练习](jurisprudence/index.html?mode=challenge) | [6 章讲义](jurisprudence/index.html?mode=all) | [考前复习](jurisprudence/review.html) |
+| [C++ 程序设计](https://www.bilibili.com/video/BV1Up4y1R7AR/) | [逐节练习](cpp/index.html?mode=challenge) | [6 章讲义](cpp/index.html?mode=all) | [考前复习](cpp/review.html) |
+| [机器学习](https://www.bilibili.com/video/BV1eLz2YoExP/) | [逐节练习](ml/index.html?mode=challenge) | [6 章讲义](ml/index.html?mode=all) | [考前复习](ml/review.html) |
+| [博弈论](https://www.bilibili.com/video/BV1PqqYBoEPX/) | [逐节练习](gametheory/index.html?mode=challenge) | [6 章讲义](gametheory/index.html?mode=all) | [考前复习](gametheory/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -83,6 +98,8 @@
 本批 12 门课按上表所链接的 B 站公开分集主题重组。各门均有 6 章、36 个知识点、6 个互动图解及 1 页总复习。讲义和练习为独立编写的模拟内容，未逐句核对视频或特定学校试卷。未对应到分集的内容标为补充讲义。单片机以经典 12T 8051 为例，制图采用第一角画法。
 
 经管十五门课以公开速成课分集为参考，讲义、题目及交互独立编写。课程卡片可直达核心互动。图表采用简化的教学模型，会计经营模拟忽略税费，业务进度在当前页面内有效。各章互动配置见 shared/econ.js 与 shared/business.js。国际经济学参考视频侧重国际贸易。税率、风险比例和经营参数为教学假设。
+
+这 15 门新增课按上表 B 站公开分集主题自主编写，每门 6 章，每章有配套互动，第六节有分步带练。无对应分集处标为补充讲义。互动见 shared/studio.js。法学案例按中国大陆法学教学语境简化，生物和解剖图为示意图。题目未按具体学校试卷校准。
 
 ## 增加课程
 
