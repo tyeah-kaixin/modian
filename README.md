@@ -4,7 +4,7 @@
 
 ## 明天就考
 
-首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理、公共必修、医学与生命科学、法学、教育与心理、中文与传媒、艺术与设计、社会科学和化学分类。关键词搜索和分类可以一起用。78 门课提供 312 条复习路线，选择课程和时间即可开始。
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理、公共必修、医学与生命科学、法学、教育与心理、中文与传媒、艺术与设计、社会科学和化学分类。关键词搜索和分类可以一起用。99 门课提供 396 条复习路线，选择课程和时间即可开始。
 
 | 剩余时间 | 复习安排 | 以通信原理为例 |
 | --- | --- | --- |
@@ -98,6 +98,27 @@
 | [有机化学](https://www.bilibili.com/video/BV1ui421U7RW/) | [逐节练习](organic/index.html?mode=challenge) | [6 章讲义](organic/index.html?mode=all) | [考前复习](organic/review.html) |
 | [分析化学](https://www.bilibili.com/video/BV1YcNgeDEq7/) | [逐节练习](analytical/index.html?mode=challenge) | [6 章讲义](analytical/index.html?mode=all) | [考前复习](analytical/review.html) |
 | [物理化学](https://www.bilibili.com/video/BV1pHNgeTEyX/) | [逐节练习](physchem/index.html?mode=challenge) | [6 章讲义](physchem/index.html?mode=all) | [考前复习](physchem/review.html) |
+| [大学英语](https://www.bilibili.com/video/BV1zP411v7ve/) | [逐节练习](english/index.html?mode=challenge) | [6 章讲义](english/index.html?mode=all) | [考前复习](english/review.html) |
+| [大学计算机基础](https://www.bilibili.com/video/BV1ft411Q76N/) | [逐节练习](itbase/index.html?mode=challenge) | [6 章讲义](itbase/index.html?mode=all) | [考前复习](itbase/review.html) |
+| [现代汉语（下）](https://www.bilibili.com/video/BV1Jk756QE2J/) | [逐节练习](modern2/index.html?mode=challenge) | [6 章讲义](modern2/index.html?mode=all) | [考前复习](modern2/review.html) |
+| [古代汉语（下）](https://www.bilibili.com/video/BV1aF411T7UT/) | [逐节练习](ancient2/index.html?mode=challenge) | [6 章讲义](ancient2/index.html?mode=all) | [考前复习](ancient2/review.html) |
+| [中国古代文学史](https://www.bilibili.com/video/BV1Rz421z7xM/) | [逐节练习](literature/index.html?mode=challenge) | [6 章讲义](literature/index.html?mode=all) | [考前复习](literature/review.html) |
+| [新闻学概论](https://www.bilibili.com/video/BV1Yx4y1u7Ft/) | [逐节练习](news/index.html?mode=challenge) | [6 章讲义](news/index.html?mode=all) | [考前复习](news/review.html) |
+| [宪法学](https://www.bilibili.com/video/BV1gnUfY5Esk/) | [逐节练习](constitution/index.html?mode=challenge) | [6 章讲义](constitution/index.html?mode=all) | [考前复习](constitution/review.html) |
+| [民事诉讼法](https://www.bilibili.com/video/BV1K8i4B5EmY/) | [逐节练习](civpro/index.html?mode=challenge) | [6 章讲义](civpro/index.html?mode=all) | [考前复习](civpro/review.html) |
+| [刑事诉讼法](https://www.bilibili.com/video/BV1gyTQ6SE79/) | [逐节练习](crimpro/index.html?mode=challenge) | [6 章讲义](crimpro/index.html?mode=all) | [考前复习](crimpro/review.html) |
+| [医学免疫学](https://www.bilibili.com/video/BV1345C6yEJH/) | [逐节练习](immunity/index.html?mode=challenge) | [6 章讲义](immunity/index.html?mode=all) | [考前复习](immunity/review.html) |
+| [组织学与胚胎学](https://www.bilibili.com/video/BV1Cb2aB1Ea2/) | [逐节练习](histo/index.html?mode=challenge) | [6 章讲义](histo/index.html?mode=all) | [考前复习](histo/review.html) |
+| [遗传学](https://www.bilibili.com/video/BV1Q8896jE66/) | [逐节练习](genetics/index.html?mode=challenge) | [6 章讲义](genetics/index.html?mode=all) | [考前复习](genetics/review.html) |
+| [教育研究方法](https://www.bilibili.com/video/BV1Da4y1h7Rr/) | [逐节练习](edresearch/index.html?mode=challenge) | [6 章讲义](edresearch/index.html?mode=all) | [考前复习](edresearch/review.html) |
+| [社会心理学](https://www.bilibili.com/video/BV1enLB6TEVx/) | [逐节练习](socialpsych/index.html?mode=challenge) | [6 章讲义](socialpsych/index.html?mode=all) | [考前复习](socialpsych/review.html) |
+| [编译原理](https://www.bilibili.com/video/BV1ft4y1X7p6/) | [逐节练习](compiler/index.html?mode=challenge) | [6 章讲义](compiler/index.html?mode=all) | [考前复习](compiler/review.html) |
+| [软件工程](https://www.bilibili.com/video/BV1xNzRYiEkz/) | [逐节练习](software/index.html?mode=challenge) | [6 章讲义](software/index.html?mode=all) | [考前复习](software/review.html) |
+| [工程热力学](https://www.bilibili.com/video/BV15rVMzeEzL/) | [逐节练习](thermo/index.html?mode=challenge) | [6 章讲义](thermo/index.html?mode=all) | [考前复习](thermo/review.html) |
+| [电机学](https://www.bilibili.com/video/BV1Up4y1q7iH/) | [逐节练习](motors/index.html?mode=challenge) | [6 章讲义](motors/index.html?mode=all) | [考前复习](motors/review.html) |
+| [人力资源管理](https://www.bilibili.com/video/BV16SCCY6EEw/) | [逐节练习](hr/index.html?mode=challenge) | [6 章讲义](hr/index.html?mode=all) | [考前复习](hr/review.html) |
+| [经济法](https://www.bilibili.com/video/BV187ekz6E5e/) | [逐节练习](econlaw/index.html?mode=challenge) | [6 章讲义](econlaw/index.html?mode=all) | [考前复习](econlaw/review.html) |
+| [传热学](https://www.bilibili.com/video/BV1SsJgzyEng/) | [逐节练习](heat/index.html?mode=challenge) | [6 章讲义](heat/index.html?mode=all) | [考前复习](heat/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -118,6 +139,34 @@
 这 15 门新增课按上表 B 站公开分集主题自主编写，每门 6 章，每章有配套互动，第六节有分步带练。无对应分集处标为补充讲义。互动见 shared/studio.js。法学案例按中国大陆法学教学语境简化，生物和解剖图为示意图。题目未按具体学校试卷校准。
 
 本批15门课程根据已核验的 B 站公开分集标题整理，均为自主编写讲义与模拟题，未逐集观看或按特定学校试卷校准；对未能对应到公开视频分集的考点标注为补充讲义。互动为教学情境模型，涉及医学和化学的数值不用于临床或实验操作。
+
+## 第 79 至 99 门课的参考资料与互动
+
+首页可按学院或学科筛选，两种筛选均支持关键词搜索。课程按公开目录主题编写，未逐集观看，未按特定院校试卷校准。未匹配分集的内容标为补充讲义。收录时播放量、总时长及分集数来自公开视频信息，统计含导学等非教学分集。切片图为示意图。
+
+| 课程 | UP 主 | 播放量 | 总时长 | 分集数 | 互动 |
+|---|---|---:|---:|---:|---|
+| [大学英语](https://www.bilibili.com/video/BV1zP411v7ve/) | 慕课期末加油站 | 623,733 | 76 分 | 4 | [把疑问句放进句子里](english/chapter3.html?mode=all#unit5) |
+| [大学计算机基础](https://www.bilibili.com/video/BV1ft411Q76N/) | 计算机二级小黑课堂 | 2,910,193 | 50 分 | 3 | [八盏灯拼出一个字节](itbase/index.html?mode=all#unit5) |
+| [现代汉语（下）](https://www.bilibili.com/video/BV1Jk756QE2J/) | 期末心想事陈老师 | 50,062 | 90 分 | 4 | [一刀切开短语层次](modern2/chapter2.html?mode=all#unit5) |
+| [古代汉语（下）](https://www.bilibili.com/video/BV1aF411T7UT/) | 麦片学姐-自闭麦片 | 182,570 | 133 分 | 1 | [动手排一首五绝的平仄](ancient2/chapter6.html?mode=all#unit5) |
+| [中国古代文学史](https://www.bilibili.com/video/BV1Rz421z7xM/) | 青宁书生 | 260,467 | 234 分 | 47 | [把八部作品放回时间轴](literature/chapter6.html?mode=all#unit5) |
+| [新闻学概论](https://www.bilibili.com/video/BV1Yx4y1u7Ft/) | 高顿绩优 | 61,913 | 29 分 | 9 | [改出一条准确的新闻标题](news/chapter4.html?mode=all#unit5) |
+| [宪法学](https://www.bilibili.com/video/BV1gnUfY5Esk/) | 大学生自救指南 | 242,106 | 268 分 | 10 | [镇人大选举计票台](constitution/chapter2.html?mode=all#unit5) |
+| [民事诉讼法](https://www.bilibili.com/video/BV1K8i4B5EmY/) | 期末加油站 | 52,733 | 228 分 | 14 | [一笔货款走哪种程序](civpro/chapter5.html?mode=all#unit5) |
+| [刑事诉讼法](https://www.bilibili.com/video/BV1gyTQ6SE79/) | 期末心想事陈老师 | 18,262 | 214 分 | 8 | [模拟法庭的证据审查](crimpro/chapter3.html?mode=all#unit5) |
+| [医学免疫学](https://www.bilibili.com/video/BV1345C6yEJH/) | 数学建模老哥 | 83,867 | 221 分 | 10 | [派出免疫细胞](immunity/chapter2.html?mode=all#unit5) |
+| [组织学与胚胎学](https://www.bilibili.com/video/BV1Cb2aB1Ea2/) | 期末加油站 | 130,251 | 183 分 | 5 | [辨认上皮切片](histo/index.html?mode=all#unit5) |
+| [遗传学](https://www.bilibili.com/video/BV1Q8896jE66/) | 期末心想事陈老师 | 28,228 | 198 分 | 15 | [推演家系概率](genetics/chapter4.html?mode=all#unit5) |
+| [教育研究方法](https://www.bilibili.com/video/BV1Da4y1h7Rr/) | 教育学小羽学姐 | 22,698 | 71 分 | 2 | [给教学实验找漏洞](edresearch/chapter4.html?mode=all#unit5) |
+| [社会心理学](https://www.bilibili.com/video/BV1enLB6TEVx/) | 数学建模老哥 | 2,658 | 280 分 | 12 | [同样改选甲，动机有何不同](socialpsych/chapter4.html?mode=all#unit5) |
+| [编译原理](https://www.bilibili.com/video/BV1ft4y1X7p6/) | 废物点心v | 1,718,316 | 212 分 | 5 | [跟着输入串走自动机](compiler/chapter2.html?mode=all#unit5) |
+| [软件工程](https://www.bilibili.com/video/BV1xNzRYiEkz/) | 数学建模老哥 | 1,077,319 | 204 分 | 24 | [给选课类图标上多重性](software/chapter4.html?mode=all#unit5) |
+| [工程热力学](https://www.bilibili.com/video/BV15rVMzeEzL/) | 薪火能动考研 | 1,472,265 | 468 分 | 18 | [拖动终态，读出 p-V 图里的功](thermo/chapter3.html?mode=all#unit5) |
+| [电机学](https://www.bilibili.com/video/BV1Up4y1q7iH/) | 电分君考研 | 1,337,023 | 484 分 | 12 | [旋转磁场转一圈要多久](motors/chapter3.html?mode=all#unit5) |
+| [人力资源管理](https://www.bilibili.com/video/BV16SCCY6EEw/) | GUO_期末不挂科 | 108,376 | 203 分 | 7 | [客服招聘评分室](hr/chapter3.html?mode=all#unit5) |
+| [经济法](https://www.bilibili.com/video/BV187ekz6E5e/) | 考研你终硕 | 64,889 | 215 分 | 19 | [消费纠纷退赔账单](econlaw/chapter4.html?mode=all#unit5) |
+| [传热学](https://www.bilibili.com/video/BV1SsJgzyEng/) | 薪火能动考研 | 497,197 | 218 分 | 12 | [双层墙的温度降在哪里](heat/chapter2.html?mode=all#unit5) |
 
 ## 增加课程
 

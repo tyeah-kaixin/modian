@@ -5,6 +5,7 @@ function studyFigure(i){
  return tip+(i===labSlot-1?hands(studioTitle,'<div id="studio"></div>'):'')
 }
 const studio=(()=>{
+ if(typeof courseActivity!=="undefined")return courseActivity;
  const labs={};
  const add=(key,title,draw)=>labs[key]={title,draw};
  const btn=(s,i)=>'<button type="button" data-i="'+i+'">'+s+'</button>';

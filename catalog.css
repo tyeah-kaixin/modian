@@ -142,3 +142,8 @@ h2{font-size:28px;letter-spacing:-.03em;line-height:1.4}
 #catalog h3:has(.demo-link){display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
 .demo-link{font-size:13px;font-weight:700;letter-spacing:0;padding:7px 0 7px 4px;color:#006953;text-underline-offset:4px}
 .demo-link:hover{color:#193032}
+
+.school-filter{display:flex;align-items:center;gap:14px;font-weight:800;font-size:15px;margin-top:18px}
+.school-filter select{flex:1;max-width:240px;min-width:0;padding:9px 12px;font:inherit;border-radius:13px;border:2px solid var(--ink);color:var(--ink);background:var(--paper)}
+.school-filter select:focus-visible{outline:3px solid #26836d;outline-offset:3px}
+#catalog h3{flex-wrap:wrap;gap:6px}

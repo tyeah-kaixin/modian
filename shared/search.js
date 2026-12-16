@@ -6,18 +6,27 @@
   const cards = [...document.querySelectorAll('#catalog article')];
   const categoriesBar=document.getElementById('categories');
   let selected='';
+  const school=document.getElementById('school');
+  if(school){
+    for(const name of Object.keys(faculties))school.add(new Option(name,name));
+    school.onchange=()=>choose('');
+  }
+  function excluded(folder){
+    return (selected && !categories[selected].includes(folder)) ||
+      (school?.value && !faculties[school.value].includes(folder));
+  }
   function showCards(folders){
     let visible=0;
     for(const card of cards){
       const folder=card.dataset.folder;
-      card.hidden=Boolean(selected && !categories[selected].includes(folder) || folders && !folders.has(folder));
+      card.hidden=Boolean(excluded(folder) || folders && !folders.has(folder));
       if(!card.hidden)visible++;
     }
     if(catalog)document.getElementById('count').textContent=visible+' 门';
   }
   function choose(name){
     selected=name;
-    for(const button of categoriesBar.children)button.setAttribute('aria-pressed',button.dataset.filter===selected);
+    for(const button of categoriesBar.children)button.setAttribute('aria-pressed',!school?.value && button.dataset.filter===selected);
     update();
   }
   const clean = s => s.normalize('NFKC').toLowerCase().replace(/[\s()·、，,。._\-]/g,'')
@@ -51,13 +60,14 @@
     categoriesBar.after(panel);
     categoriesBar.addEventListener('click',event=>{
       const button=event.target.closest('button');
-      if(button)choose(button.dataset.filter);
+      if(button){if(school)school.value='';choose(button.dataset.filter)}
     });
     // 老分享链接和浏览器前进、后退都能定位到被筛掉的课。
     function revealCourse(){
       const card=cards.find(c=>'#'+c.id===location.hash);
       if(!card || !card.hidden)return;
       input.value='';
+      if(school)school.value='';
       choose('');
       card.scrollIntoView();
     }
@@ -98,7 +108,7 @@
     const matches=[];
     for(const row of rows){
       const {course,chapter,words,body}=row;
-      if(selected && !categories[selected].includes(course.folder))continue;
+      if(excluded(course.folder))continue;
       const prefix=course.keys.filter(k=>query.startsWith(k)).sort((a,b)=>b.length-a.length)[0];
       const term=prefix?query.slice(prefix.length):query;
       let rank;
@@ -115,7 +125,7 @@
     const folders=new Set(matches.map(m=>m.row.course.folder));
     showCards(folders);
     const links=matches.filter(m=>!catalog || m.row.chapter);
-    status.textContent=!matches.length?(selected?'这个分类里没找到，选「全部课程」再试试。':'没找到相关内容，试试「线代」「二极管」或「积分」'):
+    status.textContent=!matches.length?(school?.value?'这个学院里没找到，选「全部学院」再试试。':selected?'这个分类里没找到，选「全部课程」再试试。':'没找到相关内容，试试「线代」「二极管」或「积分」'):
       (catalog?'找到 '+folders.size+' 门课'+(links.length?' · '+links.length+' 条相关内容':''):'找到 '+links.length+' 条结果')+
       (links.length && !gated?' · 点击直达讲义':'');
     for(const {row} of links){
@@ -175,7 +185,7 @@ if(!document.getElementById('catalog') && new URLSearchParams(location.search).h
   for(const name of ['sprint','sprint-data','sprint-lesson']){
     const script=document.createElement('script');
     script.async=false;
-    script.src='../shared/'+name+'.js?v=78';
+    script.src='../shared/'+name+'.js?v=99';
     document.body.append(script);
   }
 }
