@@ -31,14 +31,20 @@ const courses=[
   {folder:'fluids', title:'流体力学', count:6, aliases:'流力 工程流体力学 流体力学基础', color:'#adddff', topics:'黏性、静水压强、连续性、伯努利方程、出流与相似准则'},
   {folder:'fields', title:'电磁场与电磁波', count:6, aliases:'电磁场 电磁波 场论 电磁场理论', color:'#cecbff', topics:'矢量分析、静电场、静磁场、麦克斯韦方程与电磁波'},
   {folder:'power', title:'电力电子技术', count:6, aliases:'电力电子 电力电子学 电力电子变换技术 电气', color:'#b6e8d4', topics:'器件、整流、逆变、直流斩波、交流调压与 PWM'},
-  {folder:'java', title:'Java 语言程序设计', count:6, aliases:'Java程序设计 Java语言 Java编程 面向对象程序设计', color:'#fed6ad', topics:'数组、字符串、对象、继承、异常、集合与多线程'}
+  {folder:'java', title:'Java 语言程序设计', count:6, aliases:'Java程序设计 Java语言 Java编程 面向对象程序设计', color:'#fed6ad', topics:'数组、字符串、对象、继承、异常、集合与多线程'},
+  {folder:'micro', title:'微观经济学', count:6, aliases:'微经 微观 西方经济学 供需曲线 消费者剩余', color:'#abe5d6', topics:'供求均衡、弹性、消费者选择、成本与市场结构', demo:'index.html?mode=all#unit4', action:'拖动供需曲线'},
+  {folder:'macro', title:'宏观经济学', count:6, aliases:'宏经 宏观 西方经济学 IS-LM GDP AD-AS', color:'#bcdfff', topics:'国民收入、乘数、IS-LM、总需求与总供给', demo:'chapter5.html?mode=all#unit2', action:'调节 IS-LM'},
+  {folder:'accounting', title:'基础会计', count:6, aliases:'基础会计学 会计学原理 会计基础 初级会计 借贷记账 会计分录', color:'#ffda9d', topics:'借贷记账、筹资、采购、生产、销售与结账', demo:'index.html?mode=all#unit6', action:'试填会计分录'},
+  {folder:'finance', title:'财务管理', count:6, aliases:'财管 财务管理学 货币时间价值 年金 复利 WACC', color:'#ffd2c6', topics:'现值与终值、年金、资本成本与财务比率', demo:'chapter2.html?mode=all#unit2', action:'试算现值和终值'},
+  {folder:'econometrics', title:'计量经济学', count:6, aliases:'计量 回归分析 OLS 最小二乘 散点图', color:'#d2cbff', topics:'线性回归、拟合优度、假设检验与模型诊断', demo:'chapter2.html?mode=all#unit3', action:'拖动回归散点'}
 ];
 const categories = {
   '数学与基础科学': ['calculus','calculus2','linear','probability','physics','complex','numerical','operations'],
   '计算机与编程': ['c-language','python','java','structures','discrete','organization','os','network','database'],
   '电子信息与通信': ['analog','digital','signals','dsp','communication','highfreq','fields','mcu'],
   '电气与自动化': ['circuits','control','power'],
-  '机械与工程': ['mechanics','materials','design','drawing','fluids']
+  '机械与工程': ['mechanics','materials','design','drawing','fluids'],
+  '经济与管理': ['micro','macro','accounting','finance','econometrics']
 };
 const catalog=document.getElementById('catalog');
 const subject=document.getElementById('subject');
@@ -56,12 +62,12 @@ filters.innerHTML=['全部课程',...Object.keys(categories)].map((name,i)=>
   '<button type="button" aria-pressed="'+(i===0)+'" data-filter="'+(i?name:'')+'">'+name+'</button>'
 ).join('');
 const clockIcon='<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="8.6"/><path d="M3 6l4-4m10 0 4 4m-9 2v5l3 2"/></svg>';
-catalog.innerHTML=courses.map(({folder,title,count,color,topics},i)=>`
+catalog.innerHTML=courses.map(({folder,title,count,color,topics,demo,action},i)=>`
   <article id="course-${folder}" data-folder="${folder}" aria-label="${title}">
     <img width="490" height="180" ${i>5?'loading="lazy"':''} style="background:${color}" src="${folder}/cover.svg" alt="">
     <section>
       <div class="meta"><span>${count} 章 · ${count*6} 个知识点</span><a href="${folder}/review.html?mode=all">考前总复习 ↗</a></div>
-      <h3>${title}</h3>
+      <h3>${title}${demo?`<a class="demo-link" href="${folder}/${demo}">${action} ↗</a>`:''}</h3>
       <p>${topics}</p>
       <div class="actions">
         <a class="fast">${clockIcon}明天就考</a>

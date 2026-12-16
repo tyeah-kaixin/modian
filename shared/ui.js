@@ -75,7 +75,8 @@ let pending=false;
 function scheduleReading(){
  if(pending)return;
  pending=true;
- requestAnimationFrame(()=>{followReading();pending=false})
+ // 章节导航可能在讲义或复习脚本载入之前触发滚动。
+ requestAnimationFrame(()=>{pending=false;if(typeof followReading==='function')followReading()})
 }
 window.addEventListener('scroll',scheduleReading,{passive:true});
 window.addEventListener('resize',scheduleReading);

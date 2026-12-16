@@ -134,3 +134,7 @@ h2{font-size:28px;letter-spacing:-.03em;line-height:1.4}
 #find-results:not([hidden]){margin:0 0 18px}
 #find-results .find-links a{display:grid;grid-template-columns:1fr auto;gap:1px 10px;align-items:center;padding:9px 14px;text-decoration:none;color:var(--ink)}
 #find-results .find-links a:is(:hover,:focus-visible){outline-offset:-3px;background:#dcf5e9}
+
+#catalog h3:has(.demo-link){display:flex;align-items:center;justify-content:space-between;gap:4px;flex-wrap:wrap}
+.demo-link{font-size:13px;font-weight:700;letter-spacing:0;padding:7px 0 7px 4px;color:#006953;text-underline-offset:4px}
+.demo-link:hover{color:#193032}

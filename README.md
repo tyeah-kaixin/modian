@@ -4,7 +4,7 @@
 
 ## 明天就考
 
-首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程分类。关键词搜索和分类可以一起用。33 门课提供 132 条复习路线，选择课程和时间即可开始。
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理分类。关键词搜索和分类可以一起用。38 门课提供 152 条复习路线，选择课程和时间即可开始。
 
 | 剩余时间 | 复习安排 | 以通信原理为例 |
 | --- | --- | --- |
@@ -52,6 +52,11 @@
 | [电磁场与电磁波](https://www.bilibili.com/video/BV1Jc6TYoEzQ/) | [逐节练习](fields/index.html?mode=challenge) | [6 章讲义](fields/index.html?mode=all) | [考前复习](fields/review.html) |
 | [电力电子技术](https://www.bilibili.com/video/BV1VPksYiEEE/) | [逐节练习](power/index.html?mode=challenge) | [6 章讲义](power/index.html?mode=all) | [考前复习](power/review.html) |
 | [Java 语言程序设计](https://www.bilibili.com/video/BV1yw411E7Db/) | [逐节练习](java/index.html?mode=challenge) | [6 章讲义](java/index.html?mode=all) | [考前复习](java/review.html) |
+| [微观经济学](https://www.bilibili.com/video/BV1LK411g7SS/) | [逐节练习](micro/index.html?mode=challenge) | [6 章讲义](micro/index.html?mode=all) | [考前复习](micro/review.html) |
+| [宏观经济学](https://www.bilibili.com/video/BV1Kw411f7W3/) | [逐节练习](macro/index.html?mode=challenge) | [6 章讲义](macro/index.html?mode=all) | [考前复习](macro/review.html) |
+| [基础会计](https://www.bilibili.com/video/BV1paqrYXEKv/) | [逐节练习](accounting/index.html?mode=challenge) | [6 章讲义](accounting/index.html?mode=all) | [考前复习](accounting/review.html) |
+| [财务管理](https://www.bilibili.com/video/BV1iT6TYXEQR/) | [逐节练习](finance/index.html?mode=challenge) | [6 章讲义](finance/index.html?mode=all) | [考前复习](finance/review.html) |
+| [计量经济学](https://www.bilibili.com/video/BV1QJ411h7YX/) | [逐节练习](econometrics/index.html?mode=challenge) | [6 章讲义](econometrics/index.html?mode=all) | [考前复习](econometrics/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -66,6 +71,8 @@
 计算机组成原理、操作系统、计算机网络、材料力学和通信原理各有六章。计组参考绩满满 6 小时期末速成，另附小憨啵啵啵的题型讲解。操作系统、计网和通原参考数学建模老哥的期末速成系列。材力参考猴博士爱讲课，公开目录中第 4、5 个视频均只有 22 秒，故仅将前三集作为对应章节的延伸阅读。讲义、模拟题及演示独立编写，未逐段核对视频，补充考点单独标注。
 
 本批 12 门课按上表所链接的 B 站公开分集主题重组。各门均有 6 章、36 个知识点、6 个互动图解及 1 页总复习。讲义和练习为独立编写的模拟内容，未逐句核对视频或特定学校试卷。未对应到分集的内容标为补充讲义。单片机以经典 12T 8051 为例，制图采用第一角画法。
+
+经管五门课以公开速成课分集为参考，讲义、题目及交互独立编写。课程卡片可直达核心互动。图表采用简化的教学模型，会计经营模拟忽略税费，业务进度在当前页面内有效。各章互动配置见 shared/econ.js。
 
 ## 增加课程
 

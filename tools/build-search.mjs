@@ -2,7 +2,8 @@
 import {readFileSync, writeFileSync} from 'node:fs';
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
-const catalog = read('catalog.js');
+// 只解析课程数组，避免把首页逻辑中的 saved.folder: 等表达式也算成课程。
+const catalog = read('catalog.js').split('const categories')[0];
 const data = [];
 const clean = s => s.replace(/<[^>]*>/g,'').replace(/&[a-z]+;/g,' ').replace(/\s+/g,' ').trim();
 

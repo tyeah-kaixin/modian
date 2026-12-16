@@ -1,0 +1,39 @@
+#econ-lab{margin:12px auto 0;max-width:640px;font-size:14px;font-variant-numeric:tabular-nums}
+.ec-stats,.ec-controls{display:flex;gap:8px;flex-wrap:wrap}
+.ec-stats>div{flex:1;min-width:0;text-align:center;padding:8px 2px;background:#fffef8;border:1px solid #b1d5ca;border-radius:12px;color:#405f5c;font-size:13px}
+.ec-stats b{display:block;color:#056550;font-size:clamp(15px,2.1vw,21px);line-height:1.4;overflow-wrap:anywhere}
+.ec-plot{background:#fffef8;width:100%;max-width:525px;margin:12px auto 6px;border:1px solid #b1d5ca;border-radius:14px;user-select:none;-webkit-user-select:none}
+.ec-plot text{font:600 11px "Microsoft YaHei UI",sans-serif;pointer-events:none}
+.ec-plot [data-grab]{cursor:grab;touch-action:none}
+.ec-plot:active{cursor:grabbing}
+.ec-legend,.ec-points,.ec-cta,.ec-books>div{display:flex;align-items:center;justify-content:space-between;gap:6px;flex-wrap:wrap}
+.ec-legend,.ec-points{justify-content:center;column-gap:12px;font-size:13px}
+.ec-legend b:first-child{color:#006750}
+.ec-legend b:nth-child(2){color:#ae3b21}
+.ec-controls{margin-top:12px;gap:8px 18px}
+.ec-controls label{flex:1 1 152px;font-weight:700}
+.ec-controls output{float:right;color:#006851}
+.ec-controls input{display:block;width:100%;margin:1px 0;height:30px;accent-color:#087964;cursor:pointer}
+.ec-result{margin:8px 0 0;padding:10px 12px;background:#ffffffbf;border-left:4px solid #11836d;border-radius:4px 11px 11px 4px;color:#24534c;overflow-wrap:anywhere}
+.ec-points{gap:4px}
+.ec-points button{flex:1;min-width:36px;font-size:13px;padding:7px 0;background:#fffef8;border-radius:8px;border:1px solid #91b9af}
+.ec-points button[aria-pressed=true]{background:var(--sun);border-color:var(--ink)}
+.ec-receipt{padding:12px 14px;background:#fffcec;border:1px solid #eadc97;border-radius:12px;margin:10px 0}
+.ec-receipt strong{display:block;font-size:13px;color:#77500e;border-bottom:1px dashed #cbba75;margin-bottom:6px;padding-bottom:5px}
+.ec-entry{display:grid;grid-template-columns:20px 1.4fr 1fr;gap:8px;align-items:center;margin-bottom:8px}
+.ec-entry input,.ec-entry select{width:100%;min-width:0;height:42px;border-radius:9px;padding:0 6px;color:inherit;background:#fff;border:1px solid #82aa9f;font:inherit;font-size:16px}
+.ec-entry input:disabled,.ec-entry select:disabled{opacity:1;color:#076556;background:#f3fff2}
+.ec-cta{margin-top:12px}
+.ec-result.incorrect{border-color:#b23a19;color:#942e10}
+#econ-lab summary{cursor:pointer;margin-top:8px;color:#006851;font-weight:700}
+.ec-books{padding:10px 16px;background:white;border-radius:8px}
+.ec-books>div+div{border-top:1px dotted #bdcfc9}
+@media(max-width:540px){
+  .ec-stats{gap:4px}
+  .ec-controls label{flex-basis:100%}
+  .ec-stats>div,.ec-legend{font-size:12px}
+  .ec-entry{gap:4px;grid-template-columns:17px minmax(112px,1.3fr) minmax(85px,1fr)}
+  .ec-entry input,.ec-entry select{padding:0 2px}
+  .ec-entry input::placeholder{font-size:13px}
+  .ec-legend{column-gap:7px}
+}
