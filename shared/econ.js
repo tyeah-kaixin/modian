@@ -250,7 +250,9 @@ const econ = (() => {
   if(subject==='accounting'){
     labs[code]=[[6,2,3,4,2,4][chapter-1],['经营一家文具厂','出资与借款','赊购与付款','领料与入库','赊销与收款','费用与结账'][chapter-1],(chapter===1?'从零开始，完成 13 笔业务。':'接着前面的业务练习，可查看期初带入的余额。')+'本例忽略税费，每笔按一借一贷填写。',ledger];
   }
-  const [unit,title,goal,draw]=labs[code];
+  const [unit,title,goal,draw]=labs[code] || businessLab(code,{
+    fmt,stats,grid,controls,draggable,frame,calculator,line,dot,label,sea,coral,navy
+  });
   function init(){draw(document.getElementById('econ-lab'))}
   function figure(i){
     const rule='<div class="formula"><b>'+topics[i].formula+'</b></div>';

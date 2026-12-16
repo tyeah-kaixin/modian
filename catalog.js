@@ -36,7 +36,17 @@ const courses=[
   {folder:'macro', title:'宏观经济学', count:6, aliases:'宏经 宏观 西方经济学 IS-LM GDP AD-AS', color:'#bcdfff', topics:'国民收入、乘数、IS-LM、总需求与总供给', demo:'chapter5.html?mode=all#unit2', action:'调节 IS-LM'},
   {folder:'accounting', title:'基础会计', count:6, aliases:'基础会计学 会计学原理 会计基础 初级会计 借贷记账 会计分录', color:'#ffda9d', topics:'借贷记账、筹资、采购、生产、销售与结账', demo:'index.html?mode=all#unit6', action:'试填会计分录'},
   {folder:'finance', title:'财务管理', count:6, aliases:'财管 财务管理学 货币时间价值 年金 复利 WACC', color:'#ffd2c6', topics:'现值与终值、年金、资本成本与财务比率', demo:'chapter2.html?mode=all#unit2', action:'试算现值和终值'},
-  {folder:'econometrics', title:'计量经济学', count:6, aliases:'计量 回归分析 OLS 最小二乘 散点图', color:'#d2cbff', topics:'线性回归、拟合优度、假设检验与模型诊断', demo:'chapter2.html?mode=all#unit3', action:'拖动回归散点'}
+  {folder:'econometrics', title:'计量经济学', count:6, aliases:'计量 回归分析 OLS 最小二乘 散点图', color:'#d2cbff', topics:'线性回归、拟合优度、假设检验与模型诊断', demo:'chapter2.html?mode=all#unit3', action:'拖动回归散点'},
+  {folder:'statistics', title:'统计学', count:6, aliases:'经管统计 统计学原理 描述统计 数据分析 统计推断 我家陈生生', color:'#afe5d5', topics:'数据描述、抽样估计、假设检验、方差分析与回归', demo:'chapter2.html?mode=all#unit3', action:'拖动样本点'},
+  {folder:'management', title:'管理学', count:6, aliases:'管理学原理 管理学基础 马工程 管理决策 组织行为 数学建模老哥', color:'#ffd79d', topics:'决策、组织设计、领导、激励、控制与创新', demo:'chapter4.html?mode=all#unit3', action:'当一周经理'},
+  {folder:'intermediate', title:'中级财务会计', count:6, aliases:'中财 中级会计 中级财会 财务会计学 固定资产 数学建模老哥', color:'#c8dfff', topics:'存货计价、应收款、长期投资、固定资产与利润', demo:'chapter4.html?mode=all#unit3', action:'试算折旧和减值'},
+  {folder:'publicfinance', title:'财政学', count:6, aliases:'公共财政概论 公共财政学 公共经济学 政府预算 初坠_', color:'#ffcfc7', topics:'公共品、支出分类、税收、公债与财政政策', demo:'chapter5.html?mode=all#unit3', action:'分配预算'},
+  {folder:'marketing', title:'市场营销学', count:6, aliases:'市场营销 营销学 营销管理 4P STP 奶茶店 顾朗清_Sandrine', color:'#ffd3ae', topics:'消费者行为、市场定位、产品、定价、渠道与促销', demo:'chapter5.html?mode=all#unit3', action:'经营奶茶店'},
+  {folder:'trade', title:'国际经济学', count:6, aliases:'国际贸易理论 国经 比较优势 关税 国际经济学贸易部分 数学建模老哥', color:'#b8e4ff', topics:'侧重国际贸易，涵盖比较优势、关税与经济一体化', demo:'chapter5.html?mode=all#unit3', action:'模拟两国贸易'},
+  {folder:'audit', title:'审计学', count:6, aliases:'审计 财务报表审计 审计实务 查账 风险评估 期末加油站', color:'#c9c7ff', topics:'审计认定、重要性、证据、抽样、业务循环与报告', demo:'chapter5.html?mode=all#unit3', action:'查账找错'},
+  {folder:'managerial', title:'管理会计', count:6, aliases:'管理会计学 管会 本量利 盈亏平衡点 边际贡献 高数帮', color:'#bbebde', topics:'成本性态、变动成本法、保本分析与经营决策', demo:'chapter4.html?mode=all#unit3', action:'试算保本点'},
+  {folder:'cost', title:'成本会计', count:6, aliases:'成本会计学 成本核算 约当产量 分步法 成会 绩满满', color:'#ffe59c', topics:'费用分配、约当产量、品种法、分批法与分步法', demo:'chapter3.html?mode=all#unit3', action:'分配生产成本'},
+  {folder:'banking', title:'金融学', count:6, aliases:'货币银行学 货币金融学 金融学原理 央行 存款准备金 期末加油站', color:'#b3e6e8', topics:'利率、信用、商业银行、货币创造与货币政策', demo:'chapter4.html?mode=all#unit3', action:'模拟货币创造'}
 ];
 const categories = {
   '数学与基础科学': ['calculus','calculus2','linear','probability','physics','complex','numerical','operations'],
@@ -44,7 +54,7 @@ const categories = {
   '电子信息与通信': ['analog','digital','signals','dsp','communication','highfreq','fields','mcu'],
   '电气与自动化': ['circuits','control','power'],
   '机械与工程': ['mechanics','materials','design','drawing','fluids'],
-  '经济与管理': ['micro','macro','accounting','finance','econometrics']
+  '经济与管理': ['micro','macro','accounting','finance','econometrics','statistics','management','intermediate','publicfinance','marketing','trade','audit','managerial','cost','banking']
 };
 const catalog=document.getElementById('catalog');
 const subject=document.getElementById('subject');

@@ -4,7 +4,7 @@
 
 ## 明天就考
 
-首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理分类。关键词搜索和分类可以一起用。38 门课提供 152 条复习路线，选择课程和时间即可开始。
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理分类。关键词搜索和分类可以一起用。48 门课提供 192 条复习路线，选择课程和时间即可开始。
 
 | 剩余时间 | 复习安排 | 以通信原理为例 |
 | --- | --- | --- |
@@ -57,6 +57,16 @@
 | [基础会计](https://www.bilibili.com/video/BV1paqrYXEKv/) | [逐节练习](accounting/index.html?mode=challenge) | [6 章讲义](accounting/index.html?mode=all) | [考前复习](accounting/review.html) |
 | [财务管理](https://www.bilibili.com/video/BV1iT6TYXEQR/) | [逐节练习](finance/index.html?mode=challenge) | [6 章讲义](finance/index.html?mode=all) | [考前复习](finance/review.html) |
 | [计量经济学](https://www.bilibili.com/video/BV1QJ411h7YX/) | [逐节练习](econometrics/index.html?mode=challenge) | [6 章讲义](econometrics/index.html?mode=all) | [考前复习](econometrics/review.html) |
+| [统计学](https://www.bilibili.com/video/BV1yw4m1e7Qg/) | [逐节练习](statistics/index.html?mode=challenge) | [6 章讲义](statistics/index.html?mode=all) | [考前复习](statistics/review.html) |
+| [管理学](https://www.bilibili.com/video/BV1FPz2YNEN3/) | [逐节练习](management/index.html?mode=challenge) | [6 章讲义](management/index.html?mode=all) | [考前复习](management/review.html) |
+| [中级财务会计](https://www.bilibili.com/video/BV1UyT6zFEqJ/) | [逐节练习](intermediate/index.html?mode=challenge) | [6 章讲义](intermediate/index.html?mode=all) | [考前复习](intermediate/review.html) |
+| [财政学](https://www.bilibili.com/video/BV1DrxSeEEfY/) | [逐节练习](publicfinance/index.html?mode=challenge) | [6 章讲义](publicfinance/index.html?mode=all) | [考前复习](publicfinance/review.html) |
+| [市场营销学](https://www.bilibili.com/video/BV1Hr4y1C7G7/) | [逐节练习](marketing/index.html?mode=challenge) | [6 章讲义](marketing/index.html?mode=all) | [考前复习](marketing/review.html) |
+| [国际经济学](https://www.bilibili.com/video/BV16M63YBEEq/) | [逐节练习](trade/index.html?mode=challenge) | [6 章讲义](trade/index.html?mode=all) | [考前复习](trade/review.html) |
+| [审计学](https://www.bilibili.com/video/BV1VHxrecErX/) | [逐节练习](audit/index.html?mode=challenge) | [6 章讲义](audit/index.html?mode=all) | [考前复习](audit/review.html) |
+| [管理会计](https://www.bilibili.com/video/BV1xL4y1A72H/) | [逐节练习](managerial/index.html?mode=challenge) | [6 章讲义](managerial/index.html?mode=all) | [考前复习](managerial/review.html) |
+| [成本会计](https://www.bilibili.com/video/BV1hB4y1S7wH/) | [逐节练习](cost/index.html?mode=challenge) | [6 章讲义](cost/index.html?mode=all) | [考前复习](cost/review.html) |
+| [金融学](https://www.bilibili.com/video/BV147421o7b2/) | [逐节练习](banking/index.html?mode=challenge) | [6 章讲义](banking/index.html?mode=all) | [考前复习](banking/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -72,7 +82,7 @@
 
 本批 12 门课按上表所链接的 B 站公开分集主题重组。各门均有 6 章、36 个知识点、6 个互动图解及 1 页总复习。讲义和练习为独立编写的模拟内容，未逐句核对视频或特定学校试卷。未对应到分集的内容标为补充讲义。单片机以经典 12T 8051 为例，制图采用第一角画法。
 
-经管五门课以公开速成课分集为参考，讲义、题目及交互独立编写。课程卡片可直达核心互动。图表采用简化的教学模型，会计经营模拟忽略税费，业务进度在当前页面内有效。各章互动配置见 shared/econ.js。
+经管十五门课以公开速成课分集为参考，讲义、题目及交互独立编写。课程卡片可直达核心互动。图表采用简化的教学模型，会计经营模拟忽略税费，业务进度在当前页面内有效。各章互动配置见 shared/econ.js 与 shared/business.js。国际经济学参考视频侧重国际贸易。税率、风险比例和经营参数为教学假设。
 
 ## 增加课程
 
