@@ -251,7 +251,8 @@ const workshops={
    's₄s₂s₁ = '+s.join('')+'，'+(k?'第 '+parseInt(s.join(''),2)+' 位出错，翻回即可。':'全部通过，本次没有引入错误。')]
  }],
 };
-const [workUnit,workLabel,workMax,workTask,workDraw]=workshops[workshopKey];
+const [workUnit,workLabel,workMax,workTask,workDraw]=
+ (typeof courseWorkshops==='undefined' ? workshops : courseWorkshops)[workshopKey];
 function workView(k){
  const [fig,reading]=workDraw(k);
  return '<div class="diagram">'+sv(fig,400,186,workLabel+'，教学示意')+'</div><output class="labread">'+reading+'</output>'

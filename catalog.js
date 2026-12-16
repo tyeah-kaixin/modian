@@ -19,12 +19,24 @@ const courses=[
   {folder:'os', title:'操作系统', count:6, aliases:'操作系统原理 OS 408 进程调度', color:'#ffd89e', topics:'进程调度、同步互斥、银行家算法、页面置换与文件管理'},
   {folder:'network', title:'计算机网络', count:6, aliases:'计网 网络原理 408 TCP/IP CN', color:'#bbdeff', topics:'分层、链路、子网划分、路由、TCP 与应用层'},
   {folder:'materials', title:'材料力学', count:6, aliases:'材力 材料力学 工程力学 材料力学基础', color:'#ffccbd', topics:'轴向拉压、扭转、剪力图、弯矩图、梁变形与压杆稳定'},
-  {folder:'communication', title:'通信原理', count:6, aliases:'通原 通信 通讯原理 数字通信', color:'#d7d3ff', topics:'信息熵、信道容量、PCM、复用、基带、数字调制与纠错'}
+  {folder:'communication', title:'通信原理', count:6, aliases:'通原 通信 通讯原理 数字通信', color:'#d7d3ff', topics:'信息熵、信道容量、PCM、复用、基带、数字调制与纠错'},
+  {folder:'database', title:'数据库系统概论', count:6, aliases:'数据库原理 DBMS SQL 关系数据库 计科', color:'#afe6d3', topics:'关系代数、SQL 查询、范式分解、事务调度与 ER 图'},
+  {folder:'design', title:'机械设计基础', count:6, aliases:'机设 机械原理 机械设计基础 机原', color:'#ffd699', topics:'机构自由度、四杆、凸轮、齿轮、带传动、轴与轴承'},
+  {folder:'numerical', title:'数值分析', count:6, aliases:'计算方法 数值计算 数分计算 数值方法', color:'#c4deff', topics:'误差、方程组、插值与拟合、数值积分、迭代和微分方程'},
+  {folder:'mcu', title:'单片机原理及应用', count:6, aliases:'单片机 51单片机 8051 MCS-51 MCU 汇编', color:'#ffd3bf', topics:'经典 8051、汇编跟踪、中断、定时器、串口、键盘与显示'},
+  {folder:'drawing', title:'工程制图', count:6, aliases:'工程图学 机械制图 工图 制图 三视图', color:'#ccc9ff', topics:'正投影、曲面立体、截交线、组合体、剖视图与零件图'},
+  {folder:'python', title:'Python 程序设计', count:6, aliases:'Python语言 Python编程 Python程序设计 py', color:'#ffe3a0', topics:'基本语法、容器、循环、函数、模块、异常与文件'},
+  {folder:'operations', title:'运筹学', count:6, aliases:'运筹 最优化 OR 规划论', color:'#a9e5d6', topics:'线性规划、单纯形法、对偶、运输、动态规划与网络分析'},
+  {folder:'highfreq', title:'高频电子线路', count:6, aliases:'高频 高频电子电路 通信电子线路 高频电路 高频电子技术', color:'#f6c7b7', topics:'LC 谐振、功率放大、振荡、调幅、角度调制与变频'},
+  {folder:'fluids', title:'流体力学', count:6, aliases:'流力 工程流体力学 流体力学基础', color:'#adddff', topics:'黏性、静水压强、连续性、伯努利方程、出流与相似准则'},
+  {folder:'fields', title:'电磁场与电磁波', count:6, aliases:'电磁场 电磁波 场论 电磁场理论', color:'#cecbff', topics:'矢量分析、静电场、静磁场、麦克斯韦方程与电磁波'},
+  {folder:'power', title:'电力电子技术', count:6, aliases:'电力电子 电力电子学 电力电子变换技术 电气', color:'#b6e8d4', topics:'器件、整流、逆变、直流斩波、交流调压与 PWM'},
+  {folder:'java', title:'Java 语言程序设计', count:6, aliases:'Java程序设计 Java语言 Java编程 面向对象程序设计', color:'#fed6ad', topics:'数组、字符串、对象、继承、异常、集合与多线程'}
 ];
 const icons={cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17',book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21'};
 const icon=key=>'<svg aria-hidden="true" viewBox="0 0 24 24"><path d="'+icons[key]+'"/></svg>';
 document.getElementById('catalog').innerHTML=courses.map(({folder,title,count,color,topics})=>`
-  <article aria-label="${title}">
+  <article id="course-${folder}" aria-label="${title}">
     <img width="490" height="180" style="background:${color}" src="${folder}/cover.svg" alt="">
     <section>
       <div class="meta"><span>${count} 章 · ${count*6} 个知识点</span><a href="${folder}/review.html?mode=all">考前总复习 ↗</a></div>

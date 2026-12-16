@@ -40,7 +40,8 @@
       update();
     });
     modal.addEventListener('close',()=>{
-      if(modal.contains(search)){anchor.after(search);reset()}
+      // 快速切换弹窗时，前一次关闭事件可能晚于本次打开。
+      if(!modal.open && modal.contains(search)){anchor.after(search);reset()}
     });
   }
 

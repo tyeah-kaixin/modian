@@ -25,6 +25,18 @@
 | [计算机网络](https://www.bilibili.com/video/BV1H4kwYHEcR/) | [逐节练习](network/index.html?mode=challenge) | [6 章讲义](network/index.html?mode=all) | [考前复习](network/review.html) |
 | [材料力学](https://www.bilibili.com/video/BV1TW411p7E6/) | [逐节练习](materials/index.html?mode=challenge) | [6 章讲义](materials/index.html?mode=all) | [考前复习](materials/review.html) |
 | [通信原理](https://www.bilibili.com/video/BV13ngDzMEm4/) | [逐节练习](communication/index.html?mode=challenge) | [6 章讲义](communication/index.html?mode=all) | [考前复习](communication/review.html) |
+| [数据库系统概论](https://www.bilibili.com/video/BV1Bq4y1Y7GC/) | [逐节练习](database/index.html?mode=challenge) | [6 章讲义](database/index.html?mode=all) | [考前复习](database/review.html) |
+| [机械设计基础](https://www.bilibili.com/video/BV1XTrrYyEJU/) | [逐节练习](design/index.html?mode=challenge) | [6 章讲义](design/index.html?mode=all) | [考前复习](design/review.html) |
+| [数值分析](https://www.bilibili.com/video/BV12G411M7JK/) | [逐节练习](numerical/index.html?mode=challenge) | [6 章讲义](numerical/index.html?mode=all) | [考前复习](numerical/review.html) |
+| [单片机原理及应用](https://www.bilibili.com/video/BV1pDkjYwE8v/) | [逐节练习](mcu/index.html?mode=challenge) | [6 章讲义](mcu/index.html?mode=all) | [考前复习](mcu/review.html) |
+| [工程制图](https://www.bilibili.com/video/BV14SQFB6ECb/) | [逐节练习](drawing/index.html?mode=challenge) | [6 章讲义](drawing/index.html?mode=all) | [考前复习](drawing/review.html) |
+| [Python 程序设计](https://www.bilibili.com/video/BV1p94y1T7j5/) | [逐节练习](python/index.html?mode=challenge) | [6 章讲义](python/index.html?mode=all) | [考前复习](python/review.html) |
+| [运筹学](https://www.bilibili.com/video/BV1jvNgetEkU/) | [逐节练习](operations/index.html?mode=challenge) | [6 章讲义](operations/index.html?mode=all) | [考前复习](operations/review.html) |
+| [高频电子线路](https://www.bilibili.com/video/BV1K54y1x7Nn/) | [逐节练习](highfreq/index.html?mode=challenge) | [6 章讲义](highfreq/index.html?mode=all) | [考前复习](highfreq/review.html) |
+| [流体力学](https://www.bilibili.com/video/BV1kw4m1e7TU/) | [逐节练习](fluids/index.html?mode=challenge) | [6 章讲义](fluids/index.html?mode=all) | [考前复习](fluids/review.html) |
+| [电磁场与电磁波](https://www.bilibili.com/video/BV1Jc6TYoEzQ/) | [逐节练习](fields/index.html?mode=challenge) | [6 章讲义](fields/index.html?mode=all) | [考前复习](fields/review.html) |
+| [电力电子技术](https://www.bilibili.com/video/BV1VPksYiEEE/) | [逐节练习](power/index.html?mode=challenge) | [6 章讲义](power/index.html?mode=all) | [考前复习](power/review.html) |
+| [Java 语言程序设计](https://www.bilibili.com/video/BV1yw411E7Db/) | [逐节练习](java/index.html?mode=challenge) | [6 章讲义](java/index.html?mode=all) | [考前复习](java/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -38,13 +50,15 @@
 
 计算机组成原理、操作系统、计算机网络、材料力学和通信原理各有六章。计组参考绩满满 6 小时期末速成，另附小憨啵啵啵的题型讲解。操作系统、计网和通原参考数学建模老哥的期末速成系列。材力参考猴博士爱讲课，公开目录中第 4、5 个视频均只有 22 秒，故仅将前三集作为对应章节的延伸阅读。讲义、模拟题及演示独立编写，未逐段核对视频，补充考点单独标注。
 
+本批 12 门课按上表所链接的 B 站公开分集主题重组。各门均有 6 章、36 个知识点、6 个互动图解及 1 页总复习。讲义和练习为独立编写的模拟内容，未逐句核对视频或特定学校试卷。未对应到分集的内容标为补充讲义。单片机以经典 12T 8051 为例，制图采用第一角画法。
+
 ## 增加课程
 
 交互逻辑及样式见 `shared/`。各门课程的正文、分集、题目和复习数据见各自的 `lessons/`。
 
 1. 在根目录新建独立课程文件夹，放入封面 `cover.svg`、首章 `index.html`、后续各章 `chapter2.html` 等文件，以及 `review.html`。
 2. 在 `catalog.js` 的 `courses` 数组增加课程目录名、标题、章数、简称（aliases）、封面底色和简介。每章按六个知识点计算。
-3. 按现有章节页引入 shared/search.css、shared/search-index.js 和 shared/search.js。添加学科或修改讲义后，在仓库根目录运行 `node tools/build-search.mjs`，提交更新后的搜索索引。
+3. 新课可在各自的 lessons/workshops.js 中提供 courseWorkshops，键为课程目录名加章号。在 shared/workshops.js 前加载它。按现有章节页引入 shared/search.css、shared/search-index.js 和 shared/search.js。添加学科或修改讲义后，在仓库根目录运行 `node tools/build-search.mjs`，提交更新后的搜索索引。
 4. 页面中的换课链接指向 `../index.html`。使用独立的进度键，包含课程、章节和学习模式。发布前检查两种模式、手机显示和章节跳转。
 
 根目录的旧章节和总复习页面用于兼容早期模电分享链接。下载后可解压并打开根目录的 `index.html`。
