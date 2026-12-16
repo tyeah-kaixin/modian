@@ -20,6 +20,11 @@
 | [复变函数与积分变换](https://www.bilibili.com/video/BV13b4y1q7yg/) | [逐节练习](complex/index.html?mode=challenge) | [6 章讲义](complex/index.html?mode=all) | [考前复习](complex/review.html) |
 | [理论力学](https://www.bilibili.com/video/BV1U6T7zeEAA/) | [逐节练习](mechanics/index.html?mode=challenge) | [7 章讲义](mechanics/index.html?mode=all) | [考前复习](mechanics/review.html) |
 | [数字信号处理](https://www.bilibili.com/video/BV1T7VB6pEgU/) | [逐节练习](dsp/index.html?mode=challenge) | [7 章讲义](dsp/index.html?mode=all) | [考前复习](dsp/review.html) |
+| [计算机组成原理](https://www.bilibili.com/video/BV1JvNszPEA4/) | [逐节练习](organization/index.html?mode=challenge) | [6 章讲义](organization/index.html?mode=all) | [考前复习](organization/review.html) |
+| [操作系统](https://www.bilibili.com/video/BV1ju6TYHEKU/) | [逐节练习](os/index.html?mode=challenge) | [6 章讲义](os/index.html?mode=all) | [考前复习](os/review.html) |
+| [计算机网络](https://www.bilibili.com/video/BV1H4kwYHEcR/) | [逐节练习](network/index.html?mode=challenge) | [6 章讲义](network/index.html?mode=all) | [考前复习](network/review.html) |
+| [材料力学](https://www.bilibili.com/video/BV1TW411p7E6/) | [逐节练习](materials/index.html?mode=challenge) | [6 章讲义](materials/index.html?mode=all) | [考前复习](materials/review.html) |
+| [通信原理](https://www.bilibili.com/video/BV13ngDzMEm4/) | [逐节练习](communication/index.html?mode=challenge) | [6 章讲义](communication/index.html?mode=all) | [考前复习](communication/review.html) |
 
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
@@ -30,6 +35,8 @@
 闯关模式下，小题答对解锁，大题看完步骤点「我看懂了」直接继续。章末大题和总复习综合题均选做。大题按常见题型编写，未按特定学校试卷校准。新课程在 topics 中设置 guide，原六门通过各自 guides.js 补充带练。
 
 数据结构第 4–6 章、复变函数与积分变换第 4–6 章为补充讲义。五门新课按公开分集与抽样画面整理，模拟题为自主编写。每章含互动演示、六题自测及选做大题。
+
+计算机组成原理、操作系统、计算机网络、材料力学和通信原理各有六章。计组参考绩满满 6 小时期末速成，另附小憨啵啵啵的题型讲解。操作系统、计网和通原参考数学建模老哥的期末速成系列。材力参考猴博士爱讲课，公开目录中第 4、5 个视频均只有 22 秒，故仅将前三集作为对应章节的延伸阅读。讲义、模拟题及演示独立编写，未逐段核对视频，补充考点单独标注。
 
 ## 增加课程
 
