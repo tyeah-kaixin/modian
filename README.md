@@ -4,7 +4,7 @@
 
 ## 明天就考
 
-首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理、公共必修、医学与生命科学、法学、教育与心理分类。关键词搜索和分类可以一起用。63 门课提供 252 条复习路线，选择课程和时间即可开始。
+首页按数学与基础科学、计算机与编程、电子信息与通信、电气与自动化、机械与工程、经济与管理、公共必修、医学与生命科学、法学、教育与心理、中文与传媒、艺术与设计、社会科学和化学分类。关键词搜索和分类可以一起用。78 门课提供 312 条复习路线，选择课程和时间即可开始。
 
 | 剩余时间 | 复习安排 | 以通信原理为例 |
 | --- | --- | --- |
@@ -83,6 +83,22 @@
 | [机器学习](https://www.bilibili.com/video/BV1eLz2YoExP/) | [逐节练习](ml/index.html?mode=challenge) | [6 章讲义](ml/index.html?mode=all) | [考前复习](ml/review.html) |
 | [博弈论](https://www.bilibili.com/video/BV1PqqYBoEPX/) | [逐节练习](gametheory/index.html?mode=challenge) | [6 章讲义](gametheory/index.html?mode=all) | [考前复习](gametheory/review.html) |
 
+| [现代汉语（上）](https://www.bilibili.com/video/BV16ej46QECH/) | [逐节练习](modern/index.html?mode=challenge) | [6 章讲义](modern/index.html?mode=all) | [考前复习](modern/review.html) |
+| [古代汉语（上）](https://www.bilibili.com/video/BV1DHTj6mEcJ/) | [逐节练习](ancient/index.html?mode=challenge) | [6 章讲义](ancient/index.html?mode=all) | [考前复习](ancient/review.html) |
+| [传播学](https://www.bilibili.com/video/BV1zvYr6KEy8/) | [逐节练习](media/index.html?mode=challenge) | [6 章讲义](media/index.html?mode=all) | [考前复习](media/review.html) |
+| [艺术学概论](https://www.bilibili.com/video/BV1v6a2zWEJH/) | [逐节练习](arts/index.html?mode=challenge) | [6 章讲义](arts/index.html?mode=all) | [考前复习](arts/review.html) |
+| [教育学原理](https://www.bilibili.com/video/BV1RsoSBBENz/) | [逐节练习](education/index.html?mode=challenge) | [6 章讲义](education/index.html?mode=all) | [考前复习](education/review.html) |
+| [发展心理学](https://www.bilibili.com/video/BV1RiEy6wEjC/) | [逐节练习](development/index.html?mode=challenge) | [6 章讲义](development/index.html?mode=all) | [考前复习](development/review.html) |
+| [社会学概论](https://www.bilibili.com/video/BV1CdPYzZEjE/) | [逐节练习](sociology/index.html?mode=challenge) | [6 章讲义](sociology/index.html?mode=all) | [考前复习](sociology/review.html) |
+| [逻辑学](https://www.bilibili.com/video/BV16t8X6fEPB/) | [逐节练习](logic/index.html?mode=challenge) | [6 章讲义](logic/index.html?mode=all) | [考前复习](logic/review.html) |
+| [生理学](https://www.bilibili.com/video/BV1R4BsBsEiy/) | [逐节练习](physiology/index.html?mode=challenge) | [6 章讲义](physiology/index.html?mode=all) | [考前复习](physiology/review.html) |
+| [病理学](https://www.bilibili.com/video/BV1v4qbYBE7x/) | [逐节练习](pathology/index.html?mode=challenge) | [6 章讲义](pathology/index.html?mode=all) | [考前复习](pathology/review.html) |
+| [药理学](https://www.bilibili.com/video/BV1HDmxBcE7o/) | [逐节练习](pharmacology/index.html?mode=challenge) | [6 章讲义](pharmacology/index.html?mode=all) | [考前复习](pharmacology/review.html) |
+| [无机化学](https://www.bilibili.com/video/BV1XANgeJEwo/) | [逐节练习](inorganic/index.html?mode=challenge) | [6 章讲义](inorganic/index.html?mode=all) | [考前复习](inorganic/review.html) |
+| [有机化学](https://www.bilibili.com/video/BV1ui421U7RW/) | [逐节练习](organic/index.html?mode=challenge) | [6 章讲义](organic/index.html?mode=all) | [考前复习](organic/review.html) |
+| [分析化学](https://www.bilibili.com/video/BV1YcNgeDEq7/) | [逐节练习](analytical/index.html?mode=challenge) | [6 章讲义](analytical/index.html?mode=all) | [考前复习](analytical/review.html) |
+| [物理化学](https://www.bilibili.com/video/BV1pHNgeTEyX/) | [逐节练习](physchem/index.html?mode=challenge) | [6 章讲义](physchem/index.html?mode=all) | [考前复习](physchem/review.html) |
+
 每章一个页面，闯关模式按知识点逐节解锁。全部展示模式可以直接跳到任意例题。两者的学习进度分别保存在当前浏览器中。
 
 信号与系统按[速成课](https://www.bilibili.com/video/BV1xFCaYLEpu/)的分集与教学画面整理。时域对应 P1–5，频域对应 P6–9，复频域对应 P10–13，采样与恢复对应 P14–16。练习为课程模拟题。
@@ -100,6 +116,8 @@
 经管十五门课以公开速成课分集为参考，讲义、题目及交互独立编写。课程卡片可直达核心互动。图表采用简化的教学模型，会计经营模拟忽略税费，业务进度在当前页面内有效。各章互动配置见 shared/econ.js 与 shared/business.js。国际经济学参考视频侧重国际贸易。税率、风险比例和经营参数为教学假设。
 
 这 15 门新增课按上表 B 站公开分集主题自主编写，每门 6 章，每章有配套互动，第六节有分步带练。无对应分集处标为补充讲义。互动见 shared/studio.js。法学案例按中国大陆法学教学语境简化，生物和解剖图为示意图。题目未按具体学校试卷校准。
+
+本批15门课程根据已核验的 B 站公开分集标题整理，均为自主编写讲义与模拟题，未逐集观看或按特定学校试卷校准；对未能对应到公开视频分集的考点标注为补充讲义。互动为教学情境模型，涉及医学和化学的数值不用于临床或实验操作。
 
 ## 增加课程
 

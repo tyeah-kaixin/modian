@@ -61,7 +61,22 @@ const courses=[
   {folder:'jurisprudence', title:'法理学', count:6, aliases:'法理 法律基础 法学理论 数学建模老哥', color:'#d9d3fa', topics:'法的价值与效力、法律关系、解释与推理', demo:'chapter6.html?mode=all#unit6', action:'辨认解释方法'},
   {folder:'cpp', title:'C++ 程序设计', count:6, aliases:'C++ C加加 CPP 面向对象程序设计 数学建模老哥', color:'#ace0f4', topics:'表达式、循环、数组、指针、类与多态', demo:'chapter2.html?mode=all#unit4', action:'单步运行循环'},
   {folder:'ml', title:'机器学习', count:6, aliases:'ML Machine Learning 机器学习基础 聚类 数学建模老哥', color:'#bfebd2', topics:'分类指标、逻辑回归、决策树、支持向量机与聚类', demo:'chapter6.html?mode=all#unit3', action:'动手分簇'},
-  {folder:'gametheory', title:'博弈论', count:6, aliases:'博弈 纳什均衡 囚徒困境 数学建模老哥', color:'#ffe2a6', topics:'支付矩阵、混合策略、动态博弈与信念更新', demo:'chapter2.html?mode=all#unit4', action:'模拟价格战'}
+  {folder:'gametheory', title:'博弈论', count:6, aliases:'博弈 纳什均衡 囚徒困境 数学建模老哥', color:'#ffe2a6', topics:'支付矩阵、混合策略、动态博弈与信念更新', demo:'chapter2.html?mode=all#unit4', action:'模拟价格战'},
+  {folder:'modern', title:'现代汉语（上）', count:6, aliases:'现汉 现代汉语上 汉语言文学 语音 词汇 期末心想事陈老师', color:'#b9dfef', topics:'语音、文字、构词、词义与词汇辨析', demo:'chapter2.html?mode=all#unit5', action:'拼出音节结构'},
+  {folder:'ancient', title:'古代汉语（上）', count:6, aliases:'古汉 古代汉语上 文言文 断句 翻译 期末心想事陈老师', color:'#f6d0ae', topics:'古今词义、汉字、句式、活用与翻译', demo:'chapter6.html?mode=all#unit5', action:'辨认词类活用'},
+  {folder:'media', title:'传播学', count:6, aliases:'传播 传播学教程 郭庆光 新传 绩满满', color:'#bce6d5', topics:'传播过程、受众、媒介效果与研究方法', demo:'chapter3.html?mode=all#unit5', action:'区分传播噪声'},
+  {folder:'arts', title:'艺术学概论', count:6, aliases:'艺术概论 艺概 艺术学 彭吉象 马工程 桃子美术考研', color:'#e0d0ef', topics:'艺术特征、创作、作品与鉴赏论述', demo:'chapter5.html?mode=all#unit5', action:'拆解作品分析'},
+  {folder:'education', title:'教育学原理', count:6, aliases:'教育学 教原 教育基础 教师 备考_期末加油站', color:'#ffe1a3', topics:'教育目的、制度、课程、教学与德育', demo:'chapter4.html?mode=all#unit5', action:'处理课堂情境'},
+  {folder:'development', title:'发展心理学', count:6, aliases:'发心 儿童发展 心理发展 毕生发展 数学建模老哥', color:'#c8d9fa', topics:'研究设计、认知、人格与毕生发展', demo:'chapter3.html?mode=all#unit5', action:'辨认发展线索'},
+  {folder:'sociology', title:'社会学概论', count:6, aliases:'社会学 社概 社会角色 社会调查 梁佑白', color:'#b9e7de', topics:'社会化、群体、分层、变迁与调查', demo:'chapter6.html?mode=all#unit5', action:'设计分层抽样'},
+  {folder:'logic', title:'逻辑学', count:6, aliases:'逻辑学导论 形式逻辑 真值表 三段论 绩满满', color:'#ffd3ba', topics:'概念、直言命题、命题逻辑与推理', demo:'chapter5.html?mode=all#unit5', action:'检验蕴涵真值'},
+  {folder:'physiology', title:'生理学', count:6, aliases:'生理 医学生理学 反馈调节 医学小诗酒', color:'#fccac1', topics:'膜电位、循环、呼吸、肾脏与内分泌', demo:'chapter3.html?mode=all#unit5', action:'计算心输出量'},
+  {folder:'pathology', title:'病理学', count:6, aliases:'病理 病变 炎症 肿瘤 医学 乐智教学', color:'#e6d0f4', topics:'细胞损伤、血流障碍、炎症与肿瘤', demo:'chapter4.html?mode=all#unit5', action:'推演炎症过程'},
+  {folder:'pharmacology', title:'药理学', count:6, aliases:'药理 药物代谢动力学 量效关系 医学小诗酒', color:'#c3e5d6', topics:'药代、药效、自主神经与常见药物机制', demo:'chapter2.html?mode=all#unit5', action:'观察一级消除'},
+  {folder:'inorganic', title:'无机化学', count:6, aliases:'无机 普通无机化学 化学平衡 配位 蜂考', color:'#bbdcf4', topics:'热化学、平衡、结构、电化学与元素', demo:'chapter3.html?mode=all#unit5', action:'判断平衡方向'},
+  {folder:'organic', title:'有机化学', count:6, aliases:'有机 官能团 反应机理 有机合成 小小米晨o', color:'#ffd9a7', topics:'结构、立体化学、取代消除与合成', demo:'chapter3.html?mode=all#unit5', action:'拼出加成步骤'},
+  {folder:'analytical', title:'分析化学', count:6, aliases:'分析 滴定 定量分析 酸碱滴定 蜂考', color:'#b6e7d4', topics:'误差、四类滴定、重量与吸光分析', demo:'chapter2.html?mode=all#unit5', action:'完成滴定计算'},
+  {folder:'physchem', title:'物理化学', count:6, aliases:'物化 热力学 相图 电化学 动力学 蜂考', color:'#d6d3fa', topics:'热力学、化学平衡、相平衡与动力学', demo:'chapter5.html?mode=all#unit5', action:'操作杠杆规则'}
 ];
 const categories = {
   '数学与基础科学': ['calculus','calculus2','linear','probability','physics','complex','numerical','operations'],
@@ -71,9 +86,13 @@ const categories = {
   '机械与工程': ['mechanics','materials','design','drawing','fluids'],
   '经济与管理': ['micro','macro','accounting','finance','econometrics','statistics','management','intermediate','publicfinance','marketing','trade','audit','managerial','cost','banking','gametheory'],
   '公共必修': ['marx', 'history', 'ethics', 'mao'],
-  '教育与心理': ['psychology', 'edpsych'],
-  '医学与生命科学': ['anatomy', 'biochem', 'cell'],
-  '法学': ['criminal', 'civil', 'jurisprudence']
+  '教育与心理': ['psychology', 'edpsych', 'education', 'development'],
+  '医学与生命科学': ['anatomy', 'biochem', 'cell', 'physiology', 'pathology', 'pharmacology'],
+  '法学': ['criminal', 'civil', 'jurisprudence'],
+  '中文与传媒': ['modern', 'ancient', 'media'],
+  '艺术与设计': ['arts'],
+  '社会科学': ['sociology', 'logic'],
+  '化学': ['inorganic', 'organic', 'analytical', 'physchem']
 };
 const catalog=document.getElementById('catalog');
 const subject=document.getElementById('subject');
