@@ -3,9 +3,16 @@ function tutorialFor(i) {
   const row = window.courseTutorial?.[Number(document.querySelector('script[data-tutorial]').dataset.tutorial)-1]?.[i];
   if (!row) return '';
   const [, concept, question, steps, transfer, reason] = row;
-  const escape = str => str.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;')
-    .replace(/([A-Za-zΑ-ω])_([A-Za-z0-9]+)/g,'$1<sub>$2</sub>')
-    .replace(/([a-zA-Z0-9)])\^\(([^()]+)\)/g,'$1<sup>$2</sup>');
+  const math = ['analog','signals','digital','physics','calculus','linear','calculus2','probability','circuits'].includes(document.body.dataset.subject || 'analog');
+  const escape = str => {
+    const text = str.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
+    if (document.body.dataset.subject==='c-language' && text.includes('\n')) {
+      const [lead,...lines] = text.split('\n');
+      return lead+'<code class="tutorial-code">'+lines.join('\n')+'</code>';
+    }
+    return math ? text.replace(/([A-Za-zΑ-ω])_([A-Za-z0-9]+)/g,'$1<sub>$2</sub>')
+      .replace(/([a-zA-Z0-9)])\^\(([^()]+)\)/g,'$1<sup>$2</sup>') : text;
+  };
   const parts = concept.split(/(?<=。)/).filter(Boolean);
   let paragraphs = [''];
   for (const part of parts) {

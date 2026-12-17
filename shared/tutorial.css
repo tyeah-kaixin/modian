@@ -23,3 +23,5 @@
 .tutorial-primer strong{color:var(--green)}
 .tutorial-primer p{margin:3px 0}
 .tutorial sub,.tutorial sup,.tutorial-primer sub{font-size:.76em;line-height:0}
+.tutorial p,.tutorial li{white-space:pre-wrap}
+.tutorial-code{display:block;white-space:pre-wrap;font:14px/1.7 Consolas,monospace;color:white;background:#192f37;padding:12px;border-radius:10px;margin:8px 0}
