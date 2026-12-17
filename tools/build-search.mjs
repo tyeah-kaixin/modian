@@ -28,11 +28,16 @@ for (const [,folder,title,count,aliases] of catalog.matchAll(/folder:'([^']+)', 
     if (lessons) {
       const rows=lessons[number-1];
       if(rows.length!==units.length)throw Error(folder+'/'+file+' 自学讲义不完整');
-      rows.forEach(([label,concept,question,steps,transfer,answer],i)=>{
+      rows.forEach(([label,concept,question,steps,transfer,answer,extra={}],i)=>{
         if(label!==units[i][0] || !Array.isArray(steps) || steps.length<3 ||
            ![concept,question,...steps,transfer,answer].every(v=>typeof v==='string' && v.trim()))
           throw Error(folder+'/'+file+' 自学讲义不匹配：'+units[i][0]);
-        fullText[folder].push([concept,question,...steps,transfer,answer].join(' '));
+        const {choices=[],correct,review=[]}=extra;
+        if((choices.length && (choices.length!==2 || new Set(choices).size!==2 ||
+            !Number.isInteger(correct) || !choices[correct] || !answer.startsWith('应选「'+choices[correct]+'」。'))) ||
+           review.length!==(i===5?2:0) || ![...review,...choices].every(s=>typeof s==='string' && s.trim()))
+          throw Error(folder+'/'+file+' 易错题或变式答案不匹配：'+label);
+        fullText[folder].push([concept,question,...steps,transfer,...choices,answer,...review].join(' '));
       });
     }
     chapters.push({file,name,short:clean(short).replace(/^\d+\s*/,''),units});

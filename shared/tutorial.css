@@ -40,3 +40,12 @@
 .py-trace button:disabled{color:#566562;background:#eee;border-color:#ddd;cursor:default}
 .py-trace div p{font:14px/1.65 Consolas,monospace;padding:6px;background:#f0f6f6;border-radius:6px}
 .tutorial-code mark{color:#1a292a;background:#ffdd91}
+.tutorial-tools,.tutorial-choices{display:flex;flex-wrap:wrap;gap:8px;margin:10px 0}
+.tutorial-tools button,.tutorial-choices button{background:white;color:#12644f;border:1px solid #96cbbc;border-radius:10px;padding:8px 12px;font:inherit;font-size:14px;text-align:left;max-width:100%;white-space:normal;overflow-wrap:anywhere;cursor:pointer}
+.tutorial-tools [hidden],.tutorial-solution li[hidden]{display:none}
+.tutorial-choices button[aria-pressed=true]{background:#fff2e3;border-color:#c88d4b;color:#863e12}
+.tutorial-choices button[data-answer=true][aria-pressed=true]{background:#126f60;border-color:#126f60;color:white}
+.tutorial-feedback:not(:empty){font-weight:600;margin:6px 0;font-size:14px}
+.tutorial-review{border-top:1px solid #c1ded6;margin-top:14px;padding-top:15px}
+.tutorial-review h3{color:var(--green)}
+.tutorial-method summary{color:#086754;font-size:15px;cursor:pointer;font-weight:600;padding:6px 0}
