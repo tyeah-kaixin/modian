@@ -8,7 +8,7 @@ function tutorialFor(i) {
     'highfreq','fields','power','micro','macro','statistics','econometrics','thermo','heat','motors'].includes(document.body.dataset.subject || 'analog');
   const escape = str => {
     const text = str.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
-    if (document.body.dataset.subject==='c-language' && text.includes('\n')) {
+    if (['c-language','database','mcu','python','java','cpp'].includes(document.body.dataset.subject) && text.includes('\n')) {
       const [lead,...lines] = text.split('\n');
       return lead+'<code class="tutorial-code">'+lines.join('\n')+'</code>';
     }
@@ -24,6 +24,7 @@ function tutorialFor(i) {
   return '<section class="tutorial" aria-label="自学讲义"><div class="tutorial-basics">'+
     paragraphs.map(s=>'<p>'+escape(s)+'</p>').join('')+'</div>'+
     '<div class="tutorial-example"><h3>跟着做一遍</h3><p class="tutorial-question">'+escape(question)+'</p>'+
+    (window.tutorialDemo?.(row[0]) || '')+
     '<ol>'+steps.map(step=>'<li>'+escape(step)+'</li>').join('')+'</ol></div>'+
     '<div class="tutorial-transfer"><h3>换个条件试试</h3><p>'+escape(transfer)+'</p>'+
     '<details><summary>核对答案和思路</summary><p>'+escape(reason)+'</p></details></div></section>';
