@@ -8,17 +8,20 @@
 <link rel="icon" type="image/png" href="../shared/new-idea-icon.png">
 <link rel="stylesheet" href="../shared/brand.css">
 <link rel="stylesheet" href="../shared/coach.css">
+<link rel="stylesheet" href="../shared/tutorial.css?v=t2">
 <body data-subject="mechanics" data-video="BV1U6T7zeEAA" class="lesson" data-label="第二章">
 <header><div class="bar"><div class="brand"><img class="site-logo" src="../shared/new-idea.png" width="480" height="200" alt="New_idea"><div class="site-name">理论力学<div class="creator">小红书 <b>@New_idea</b> 制作</div></div><small>第二章 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
 <div class="course" role="navigation" aria-label="全部章节" style="--cols:8"><a href="index.html" title="静力学基础与受力图"><span>01</span> 受力图</a><a href="chapter2.html" aria-current="page" title="平面力系与支座反力"><span>02</span> 平衡</a><a href="chapter3.html" title="桁架内力与空间力系"><span>03</span> 桁架</a><a href="chapter4.html" title="摩擦与临界平衡"><span>04</span> 摩擦</a><a href="chapter5.html" title="点与刚体的运动学"><span>05</span> 运动学</a><a href="chapter6.html" title="动量、动量矩与刚体动力学"><span>06</span> 动量</a><a href="chapter7.html" title="动能定理与分析力学初步"><span>07</span> 能量</a><a href="review.html" title="考前总复习"><span>★</span> 总复习</a></div>
 <main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>平面力系与支座反力</h2><div id="nav"></div></div></aside>
-<div><div class="mobile row"><button id="menu">☰　第二章 · 章节目录</button><span id="mprogress" class="small"></span> </div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第二章 · 平面力系与支座反力</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。小题可重试，大题看懂即可继续，章末选择题单独计分。</small></div><div id="stage"></div><div class="pager"><a class="btn" href="index.html">← 受力图</a><a class="btn primary" href="chapter3.html">下一章 · 桁架 →</a></div><div class="under">第二章 · 课程练习版　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=6" target="_blank" rel="noopener">速成课 P6 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=7" target="_blank" rel="noopener">速成课 P7 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=8" target="_blank" rel="noopener">速成课 P8 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=9" target="_blank" rel="noopener">速成课 P9 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=10" target="_blank" rel="noopener">速成课 P10 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=11" target="_blank" rel="noopener">速成课 P11 ↗</a>　·　按分集主题编写，练习为模拟题</div></div></main>
+<div><div class="mobile row"><button id="menu">☰　第二章 · 章节目录</button><span id="mprogress" class="small"></span> </div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第二章 · 平面力系与支座反力</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。小题可重试，大题看懂即可继续，章末选择题单独计分。</small></div><div class="tutorial-primer"><strong>读懂这一章，先记住</strong><p>在纸上规定向右、向上为坐标正向，再约定逆时针力矩为正。计算力矩用转动中心到作用线的垂直距离。若力的作用线通过中心，无论力有多大，对该点的力矩都为零。</p></div><div id="stage"></div><div class="pager"><a class="btn" href="index.html">← 受力图</a><a class="btn primary" href="chapter3.html">下一章 · 桁架 →</a></div><div class="under">第二章 · 课程练习版　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=6" target="_blank" rel="noopener">速成课 P6 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=7" target="_blank" rel="noopener">速成课 P7 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=8" target="_blank" rel="noopener">速成课 P8 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=9" target="_blank" rel="noopener">速成课 P9 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=10" target="_blank" rel="noopener">速成课 P10 ↗</a>　<a href="https://www.bilibili.com/video/BV1U6T7zeEAA/?p=11" target="_blank" rel="noopener">速成课 P11 ↗</a>　·　按分集主题编写，练习为模拟题</div></div></main>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
 <script src="lessons/chapter2.js"></script>
 <script src="../shared/ui.js"></script>
 <script src="../shared/workshops.js"></script>
 <script src="../shared/coach.js"></script>
-<script src="../shared/lesson.js"></script>
-<script src="../shared/search-index.js"></script>
+<script src="tutorial.js" data-tutorial="2"></script>
+<script src="../shared/tutorial.js?v=t2"></script>
+<script src="../shared/lesson.js?v=t1"></script>
+<script src="../shared/search-index.js?v=t3"></script>
 <script src="../shared/search.js"></script>
 </body></html>
