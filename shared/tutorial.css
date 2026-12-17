@@ -1,0 +1,25 @@
+.tutorial{margin:0 0 22px;line-height:1.85;overflow-wrap:anywhere;font-size:16px;letter-spacing:.01em}
+.tutorial p{margin:0 0 .65em;line-height:inherit;font-size:inherit}
+.tutorial h3{color:var(--green);font-size:16px;margin:0 0 6px}
+.tutorial-basics{margin-bottom:18px}
+.tutorial-example{padding:18px 21px 15px;background:#f0faf6;border:1px solid #a6d7c8;border-radius:16px 16px 0 0}
+.tutorial .tutorial-question{font-weight:700}
+.tutorial-example ol{padding:0;list-style:none;counter-reset:step;margin:12px 0 0}
+.tutorial-example li{position:relative;padding:0 0 0 36px;margin:0 0 12px;counter-increment:step;line-height:inherit}
+.tutorial-example li:last-child{margin-bottom:0}
+.tutorial-example li::before{content:counter(step);position:absolute;inset:2px auto auto 0;background:#126f60;color:white;border-radius:50%;width:24px;height:24px;text-align:center;font:bold 14px/24px system-ui}
+.tutorial-transfer{border:1px solid #a6d7c8;border-top:0;border-radius:0 0 16px 16px;background:#fff;padding:15px 21px 10px}
+.tutorial-transfer h3{color:var(--ink)}
+.tutorial-transfer details{border-top:1px dashed #b9d8d0;margin:0;padding:0}
+.tutorial-transfer summary{color:#086754;font-weight:bold;cursor:pointer;padding:10px 0 5px;font-size:15px}
+.tutorial-transfer details p{margin-top:6px}
+@media(max-width:600px){
+ .tutorial{font-size:15.5px;line-height:1.8}
+ .tutorial-example,.tutorial-transfer{padding:14px 13px}
+ .tutorial-example li{padding-left:29px}
+ .tutorial-example li::before{width:21px;height:21px;line-height:21px;font-size:13px}
+}
+.tutorial-primer{margin:12px 0 20px;border-left:4px solid var(--green);padding:10px 15px;background:#fffef9;border-radius:0 12px 12px 0;font-size:15px;line-height:1.75;overflow-wrap:anywhere}
+.tutorial-primer strong{color:var(--green)}
+.tutorial-primer p{margin:3px 0}
+.tutorial sub,.tutorial sup,.tutorial-primer sub{font-size:.76em;line-height:0}

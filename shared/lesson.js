@@ -59,6 +59,7 @@ function study(i){
  const t=topics[i];
  return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">${lessonLink(t)}</span></div>
  <h1>${t.title}</h1><p class="lead">${t.intro}</p>
+ ${typeof tutorialFor==="function"?tutorialFor(i):""}
  ${studyFigure(i)}
  ${t.key?'<p class="lead">'+t.key+'</p>':''}
  ${t.extra?`<details class="extra"><summary>${t.extra[0]}</summary><p>${t.extra[1]}</p></details>`:""}

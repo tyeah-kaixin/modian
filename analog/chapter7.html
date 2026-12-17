@@ -127,13 +127,16 @@ nav button:disabled .num .icon{margin:auto;width:16px}.blocknote{color:#58716b;f
 <link rel="icon" type="image/png" href="../shared/new-idea-icon.png">
 <link rel="stylesheet" href="../shared/brand.css">
 <link rel="stylesheet" href="../shared/coach.css">
+<link rel="stylesheet" href="../shared/tutorial.css">
 <header><div class="bar"><div class="brand"><img class="site-logo" src="../shared/new-idea.png" width="480" height="200" alt="New_idea"><div class="site-name">模电期末速成<div class="creator">小红书 <b>@New_idea</b> 制作</div></div><small>第七章 · 复习讲义</small></div><div class="tools"><a class="home" href="../index.html">换课 ↗</a><button class="circle" id="sound" aria-label="开启音效"></button><button class="btn" id="book"></button></div></div></header>
 <div class="course" role="navigation" aria-label="全部章节"><a href="index.html"  title="半导体二极管及其应用电路">01 二极管</a><a href="chapter2.html"  title="双极型晶体管及其基本放大电路">02 三极管</a><a href="chapter3.html"  title="场效应管及其基本放大电路">03 场效应管</a><a href="chapter4.html"  title="集成运算放大器的单元电路">04 运放单元</a><a href="chapter5.html"  title="集成运算放大器的应用电路">05 运放应用</a><a href="chapter6.html"  title="放大电路的反馈">06 反馈</a><a href="chapter7.html" aria-current="page" title="直流电源">07 直流电源</a><a href="review.html"  title="考前总复习">★ 总复习</a></div>
 <main><aside class="card"><div class="cover" id="cover"></div><div class="sidebody"><h2>直流电源</h2><div id="nav"></div></div></aside>
-<div><div class="mobile row"><button id="menu">☰　第七章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第七章 · 直流电源</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。小题可重试，大题看懂即可继续，章末选择题单独计分。</small></div><div id="stage"></div><div class="pager"><a class="btn" href="chapter6.html">← 反馈</a><a class="btn primary" href="review.html">进入总复习 →</a></div><div class="under">第七章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=20" target="_blank" rel="noopener">速成课 P20 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
+<div><div class="mobile row"><button id="menu">☰　第七章 · 章节目录</button><span id="mprogress" class="small"></span></div><div class="switchline" id="switchline"></div><div class="chapter-top"><strong>第七章 · 直流电源</strong><button onclick="outline()">题型速查 ↗</button><small>整章可以自由下滑。小题可重试，大题看懂即可继续，章末选择题单独计分。</small></div><div class="tutorial-primer"><strong>读懂这一章，先记住</strong><p>交流电压会换方向，直流电源要让负载两端极性稳定。读波形时横轴看时间，纵轴看电压。峰值是最高点，有效值描述等效发热能力，平均值则是一个周期内带符号面积除以周期。</p></div><div id="stage"></div><div class="pager"><a class="btn" href="chapter6.html">← 反馈</a><a class="btn primary" href="review.html">进入总复习 →</a></div><div class="under">第七章 · 课程练习版　<a href="https://www.bilibili.com/video/BV15d6EYSEKa/?p=20" target="_blank" rel="noopener">速成课 P20 ↗</a>　·　教学示意与模拟题，未对照校内试卷</div></div></main>
 <dialog id="modal"><div class="row"><h2 id="mt"></h2><button class="circle" aria-label="关闭" onclick="el('modal').close()">✕</button></div><div id="body"></div></dialog>
 <script src="../shared/coach.js"></script>
 <script src="guides.js"></script>
+<script src="tutorial.js" data-tutorial="7"></script>
+<script src="../shared/tutorial.js"></script>
 <script>
 const el=id=>document.getElementById(id), ink='#192f37', gold='#ffda55', blue='#62bbfb', red='#ff9983',green='#087964';
 const paths={book:'M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21',next:'M4 12H20M13 5L20 12L13 19',arrow:'M9 5L16 12L9 19',hint:'M9 18H15M10 22H14M9 15C9 13 5 12 5 8A7 7 0 0 1 19 8C19 12 15 13 15 15Z',again:'M4 10A8.5 8.5 0 1 1 5 17M4 4V10H10',hand:'M7 12V4A2 2 0 1 1 11 4V10V8Q13 6 15 9Q17 8 18 11Q22 10 21 15L20 19Q19 22 16 22H10L3 14Q2 10 5 11L7 13Z',check:'M4 12L10 18L21 6',off:'M3 9H7L13 4V20L7 15H3ZM17 10L22 15M22 10L17 15',on:'M3 9H7L13 4V20L7 15H3ZM16 9Q19 12 16 15M19 5Q25 12 19 19',cup:'M6 3H18V9A6 6 0 0 1 6 9ZM6 5H2Q2 12 7 12M18 5H22Q22 12 17 12M12 15V20M7 21H17'};
@@ -568,6 +571,7 @@ function study(i){
  return `<div class="top"><span class="pill">知识点 0${i+1}　${t.name}</span><span class="small">速成课 P${t.p}
 </span></div>
  <h1>${t.title}</h1><p class="lead">${t.intro}</p>
+ ${typeof tutorialFor==="function"?tutorialFor(i):""}
  ${i===0?'<div id="experiment">'+makeHands()+'</div>':studyFigure(i)}
  <p class="lead">${t.key}</p>
  ${experiment(i)}
@@ -713,6 +717,6 @@ new ResizeObserver(scheduleReading).observe(el('stage'));
 function visitUnit(){if(/^#unit[1-7]$/.test(location.hash)){const i=Number(location.hash.slice(-1))-1;requestAnimationFrame(()=>sections[openAt(i)?i:read.length].scrollIntoView())}}
 visitUnit();window.addEventListener('hashchange',visitUnit);
 </script>
-<script src="../shared/search-index.js"></script>
+<script src="../shared/search-index.js?v=t1"></script>
 <script src="../shared/search.js"></script>
 </html>
