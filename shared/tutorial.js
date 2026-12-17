@@ -3,7 +3,9 @@ function tutorialFor(i) {
   const row = window.courseTutorial?.[Number(document.querySelector('script[data-tutorial]').dataset.tutorial)-1]?.[i];
   if (!row) return '';
   const [, concept, question, steps, transfer, reason] = row;
-  const math = ['analog','signals','digital','physics','calculus','linear','calculus2','probability','circuits'].includes(document.body.dataset.subject || 'analog');
+  const math = ['analog','signals','digital','physics','calculus','linear','calculus2','probability','circuits',
+    'control','mechanics','complex','dsp','materials','communication','design','numerical','fluids','operations',
+    'highfreq','fields','power','micro','macro','statistics','econometrics','thermo','heat','motors'].includes(document.body.dataset.subject || 'analog');
   const escape = str => {
     const text = str.replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;');
     if (document.body.dataset.subject==='c-language' && text.includes('\n')) {

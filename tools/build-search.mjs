@@ -5,12 +5,14 @@ const read = path => readFileSync(new URL(path, root), 'utf8');
 // 只解析课程数组，避免把首页逻辑中的 saved.folder: 等表达式也算成课程。
 const catalog = read('catalog.js').split('const categories')[0];
 const data = [];
+const fullText = {};
 const clean = s => s.replace(/<[^>]*>/g,'').replaceAll('&gt;','>').replaceAll('&lt;','<').replace(/&[a-z]+;/g,' ').replace(/\s+/g,' ').trim();
 
 for (const [,folder,title,count,aliases] of catalog.matchAll(/folder:'([^']+)', title:'([^']+)', count:(\d+), aliases:'([^']*)'/g)) {
   const chapters = [];
   const path=folder+'/tutorial.js';
   const lessons=existsSync(new URL(path,root)) ? JSON.parse(read(path).replace(/^\s*window\.courseTutorial\s*=\s*/,'').replace(/;\s*$/,'')) : null;
+  if(lessons)fullText[folder]=[];
   if(lessons && lessons.length!==Number(count)) throw Error(folder+' 自学讲义章数不正确');
   const links = [...read(folder+'/index.html').matchAll(/<a href="((?:index|chapter\d+)\.html)"[^>]*title="([^"]+)">(.+?)<\/a>/g)];
   if (links.length !== Number(count)) throw Error(folder+' 的章节数与目录不一致');
@@ -30,7 +32,7 @@ for (const [,folder,title,count,aliases] of catalog.matchAll(/folder:'([^']+)', 
         if(label!==units[i][0] || !Array.isArray(steps) || steps.length<3 ||
            ![concept,question,...steps,transfer,answer].every(v=>typeof v==='string' && v.trim()))
           throw Error(folder+'/'+file+' 自学讲义不匹配：'+units[i][0]);
-        units[i][1]+=' '+[concept,question,...steps,transfer,answer].join(' ');
+        fullText[folder].push([concept,question,...steps,transfer,answer].join(' '));
       });
     }
     chapters.push({file,name,short:clean(short).replace(/^\d+\s*/,''),units});
@@ -40,4 +42,5 @@ for (const [,folder,title,count,aliases] of catalog.matchAll(/folder:'([^']+)', 
 if (!data.length || data.length!==catalog.match(/folder:/g).length) throw Error('请检查课程名称、目录、章数和简称');
 const json = JSON.stringify(data).replaceAll('{"file":','\n    {"file":').replaceAll('{"folder":','\n  {"folder":');
 writeFileSync(new URL('shared/search-index.js',root),'// 自动生成，请运行 node tools/build-search.mjs 更新。\nconst studyIndex = '+json+';\n');
+writeFileSync(new URL('shared/tutorial-index.js',root),'// 输入搜索词后再加载讲义全文。\nwindow.tutorialIndex = '+JSON.stringify(fullText).replaceAll('],"','],\n"')+';\n');
 console.log(data.map(d=>d.title+' '+d.chapters.length+' 章').join('，'));

@@ -34,6 +34,27 @@
     .replaceAll('罗必达','洛必达');
   const nums = '一二三四五六七八九十';
   const rows = [];
+  const scriptURL = new URL(document.currentScript.src);
+  let loading = false;
+  // 课程目录和知识点标题可以立即搜索，讲义正文只在使用搜索时读取。
+  function loadTutorials(){
+    if(loading)return;
+    loading=true;
+    const script=document.createElement('script');
+    script.src=new URL('tutorial-index.js'+scriptURL.search,scriptURL).href;
+    script.onload=()=>{
+      for(const row of rows){
+        if(!row.unit)continue;
+        const content=window.tutorialIndex?.[row.course.folder]?.[(row.chapter-1)*6+row.unit-1];
+        if(content)row.body+=' '+clean(content);
+      }
+      delete window.tutorialIndex;
+      script.remove();
+      if(input.value)update();
+    };
+    script.onerror=()=>{loading=false;script.remove()};
+    document.head.append(script);
+  }
   const add = (course,chapter,unit,label,context,words='',body='')=>{
     rows.push({course,chapter,unit,label,context,words:clean(label+' '+words),body:clean(body)});
   };
@@ -105,6 +126,7 @@
     panel.hidden=!query;
     list.replaceChildren();
     if(!query){showCards();return}
+    if(query.length>=2)loadTutorials();
     const matches=[];
     for(const row of rows){
       const {course,chapter,words,body}=row;
