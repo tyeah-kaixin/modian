@@ -32,3 +32,11 @@
 .sql-trace th,.sql-trace td{padding:3px;text-align:center;border:1px solid #d3e5df}
 .sql-trace th{background:#ecf7f3}
 .sql-trace p{margin-bottom:0}
+.views-demo{background:#fff;border-radius:12px;padding:12px;margin:12px 0;font-size:14px}
+.views-demo label{display:grid;grid-template-columns:1em 1fr 3.7em;align-items:center;gap:10px;margin:6px 0}
+.views-demo input[type=range]{width:100%;min-width:0;accent-color:#126f60;padding:0;height:30px;margin:0}
+.views-demo svg{display:block;max-width:420px;margin:0 auto}
+.views-demo p:last-child{margin:0}
+.py-trace button:disabled{color:#566562;background:#eee;border-color:#ddd;cursor:default}
+.py-trace div p{font:14px/1.65 Consolas,monospace;padding:6px;background:#f0f6f6;border-radius:6px}
+.tutorial-code mark{color:#1a292a;background:#ffdd91}
