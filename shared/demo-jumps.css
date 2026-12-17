@@ -1,0 +1,5 @@
+.demo-jumps{display:flex;gap:7px;flex-wrap:wrap;margin:10px 0 14px}
+.demo-jumps button{background:#103442;color:#85f3db;border:1px solid #103442;padding:10px 14px;font:700 14px/1.5 system-ui;border-radius:12px;cursor:pointer;text-align:left}
+.demo-jumps button:hover{background:#085c50;color:white}
+.demo-jumps button:disabled{background:#eee;color:#536360;border-color:#bbb;cursor:default}
+#stage :is(.xp,.motion-note){scroll-margin-top:100px}

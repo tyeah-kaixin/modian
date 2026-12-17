@@ -1,0 +1,17 @@
+.xp{box-sizing:border-box;border-radius:21px;padding:clamp(14px,3vw,26px);background:#102939;color:#f4fbff;font:15px/1.65 system-ui,sans-serif;margin:20px 0;overflow-wrap:anywhere}
+.xp:fullscreen{overflow:auto;margin:0;border-radius:0;padding:20px max(16px,calc(50vw - 420px))}
+.xp h3{font-size:clamp(21px,3vw,29px);margin:10px 0;color:white}
+.xp p{font-size:15px;color:#cbdde7;margin:8px 0 14px}
+.xp-top,.xp-bar,.xp label{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.xp .xp-top,.xp label{justify-content:space-between;color:#6aebd2}
+.xp canvas{width:100%;height:auto;display:block;background:#091f2e;border-radius:14px}
+.xp output{display:block;padding:10px 0;color:#ffdb77;font-weight:650;font-variant-numeric:tabular-nums}
+.xp-fields{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,165px),1fr));gap:5px 20px}
+.xp label:first-child{grid-column:1/-1}
+.xp input[type=range]{width:100%;min-width:0;accent-color:#57e7ca;height:22px;margin:0;cursor:pointer}
+.xp button{background:#234358;color:white;border:1px solid #4c7187;border-radius:11px;font:600 14px system-ui;padding:9px 15px;cursor:pointer}
+.xp-bar{margin:14px 0}
+.xp-bar button:first-child,.xp button:hover{color:#102939;background:#61e8ca}
+.xp details{background:transparent;color:white;border:0;border-top:1px solid #456072;padding:12px 0 0;border-radius:0}
+.xp summary{cursor:pointer;color:white}
+@media(max-width:540px){.xp-fields{grid-template-columns:repeat(2,minmax(0,1fr));font-size:14px}.xp label{gap:4px}.xp label:last-child:nth-child(even){grid-column:1/-1}}

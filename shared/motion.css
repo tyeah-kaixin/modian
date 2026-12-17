@@ -1,0 +1,13 @@
+.motion-note{margin:20px 0;padding:clamp(14px,3vw,25px);border-radius:20px;background:#112b3c;color:#eef9ff;font-size:15px;line-height:1.65;overflow-wrap:anywhere}
+.motion-note:fullscreen{overflow:auto;border-radius:0;margin:0;padding:24px max(16px,calc(50vw - 390px))}
+.motion-note .motion-head,.motion-note label{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;color:#63e4ca;font-weight:700}
+.motion-note h3{font-size:clamp(18px,3vw,23px);color:white;margin:10px 0}
+.motion-note p{font-size:15px;color:#d3e2ed;margin:8px 0}
+.motion-note canvas{width:100%;height:auto;display:block;background:#102537;border-radius:12px;margin-top:14px}
+.motion-note output{display:block;color:#ffda66;font-weight:700;margin:8px 0 14px;font-variant-numeric:tabular-nums}
+.motion-note input[type=range]{width:100%;margin:4px 0 10px;accent-color:#5ce7ce;height:28px;cursor:pointer}
+.motion-note button{cursor:pointer;color:white;font:inherit;font-weight:600;background:#203e51;padding:6px 14px;border:1px solid #587182;border-radius:10px;margin-right:6px}
+.motion-note button:hover,.motion-note button[aria-pressed=true],.motion-controls button:first-child{background:#68e6cb;color:#112b3c}
+.motion-note .motion-test{border-top:1px solid #476173;margin:16px 0 10px;padding-top:14px}
+.motion-test div{display:flex;gap:6px;flex-wrap:wrap;margin-top:10px}
+.motion-note a{color:#83eedc;font-size:14px;text-decoration:underline;text-underline-offset:4px}
