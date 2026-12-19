@@ -21,8 +21,15 @@ mark{color:inherit;background:linear-gradient(transparent 60%,#ffe58a 60%);font-
 .thanks h2{font-size:clamp(19px,4vw,24px);margin-bottom:12px}
 .thanks p{color:var(--muted);font-size:15px}
 .thanks img{display:block;width:min(100%,310px);height:auto;margin:0 auto 12px;border-radius:14px}
-.thanks a{display:inline-block;text-decoration:underline;text-underline-offset:4px;padding:8px}
-.thanks small{display:block;color:var(--muted);font-size:13px}
+.thanks .support-code{display:block;width:min(100%,420px);margin:0 auto 12px;padding:0;border:0;border-radius:14px;background:white;cursor:zoom-in}
+.thanks .support-code img{width:100%;margin:0}
+.thanks .support-open{padding:11px 22px;margin:8px 0;background:var(--green);color:white;border:0;border-radius:12px;font:700 16px inherit;cursor:pointer}
+.thanks button:focus-visible{outline:3px solid var(--ink);outline-offset:4px}
+#support-modal{width:min(90vw,520px);max-height:94dvh;overflow:auto;padding:18px;border:2px solid var(--ink);border-radius:18px;text-align:center;color:var(--ink)}
+#support-modal::backdrop{background:#102d3acc}
+#support-modal img{display:block;width:100%;height:auto}
+#support-modal button{display:block;margin-left:auto;padding:8px 14px;cursor:pointer}
+#support-modal h2{font-size:22px;margin:8px 0}
 .message .go{margin-top:28px}
 @media(max-width:600px){main.wrap{margin-top:18px}.message{padding:22px 18px}.message p{line-height:1.85}}
 </style>
@@ -49,13 +56,19 @@ mark{color:inherit;background:linear-gradient(transparent 60%,#ffe58a 60%);font-
       <section class="thanks" aria-labelledby="support-title">
         <h2 id="support-title">如果喜欢的话，就支持一下吧</h2>
         <p>把这封信转给一起复习的同学，或是考完回来报个喜，我们都会很开心。想请我们喝杯奶茶的话，也可以用下面的微信码，金额随心，完全自愿。</p>
-        <img src="shared/new-idea-support.jpg" alt="New_idea 微信收款码" width="828" height="1128" loading="lazy">
-        <small>用微信扫一扫，或保存图片后在微信扫一扫里从相册选择。</small>
-        <a href="shared/new-idea-support.jpg" download="New_idea.jpg">保存收款码</a>
+        <button class="support-code" type="button" onclick="document.getElementById('support-modal').showModal()" aria-label="放大微信收款码"><img src="shared/new-idea-support-code.png" alt="New_idea 微信收款码，点击放大扫码" width="512" height="558" loading="lazy"></button>
+        <button class="support-open" type="button" onclick="document.getElementById('support-modal').showModal()">放大收款码</button>
+        <small>打开微信扫一扫，对准上面的收款码。金额随心，完全自愿。</small>
       </section>
       <a class="go" href="index.html#library">读完了，去选课 →</a>
     </div>
   </article>
 </main>
+<dialog id="support-modal" aria-labelledby="support-modal-title">
+  <button type="button" onclick="this.closest('dialog').close()">关闭 ×</button>
+  <h2 id="support-modal-title">微信扫码支持 New_idea</h2>
+  <img src="shared/new-idea-support-code.png" alt="微信收款码" width="512" height="558">
+  <p>用微信扫一扫，扫码后核对收款人。</p>
+</dialog>
 </body>
 </html>
